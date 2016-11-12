@@ -21,6 +21,7 @@ protected override void LoadContent()
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
+	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
 
 	Window.AllowUserResizing = true;
 			
@@ -30,6 +31,10 @@ protected override void LoadContent()
 ```
 
 In the line `MyraEnvironment.Game = this;` we pass reference to our Game to the Myra. That has to be done before accessing any Myra functionaly as Myra will use to access the Game services(such as GraphicsDevice).
+
+Line `// MyraEnvironment.IsWindowsDX = true;` should be uncommented if MonoGame for Windows DirectX is used
+
+_**Note**. It looks ugly. However different MonoGame versions produce different results in Texture2D.FromStream. Most significant different is WindowsDX version premultiplies alpha. Hopefully that ugly hack will get fixed in future somehow._
 
 In the line `_font = DefaultAssets.Font;` we initialize our font reference by the font from Myra's default assets. Later I'll show how to load a custom font. But for now we'll use default one.
 
