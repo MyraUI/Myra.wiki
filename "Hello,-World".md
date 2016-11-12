@@ -56,5 +56,41 @@
   ```
 
 6. Run the application and observe the result:
+### Custom Font
+1. Right now, Myra can load only fonts in AngelCode BMFont FNT format. And only when it is in the Text version. And only with single image file. Hopefully those constraints will be removed in future.
+So run AngelCode BMFont and select say 'Mistral' font and mark "Latin + Latin Supplement":
 
+  Save it. It should generate two files: minstral.fnt and mistral_0.png(or tga depending on image output type).
 
+2. Add generated files to the project. The easiest way to do so is to create folder Assets in the project. Then copy generated files there. Finally add files to the project with "Build Action" set to "None" and with "Copy to Output Directory" set to "Copy if newer".
+
+3. Change LoadContent method. It should have following code now:
+  ```c#
+  protected override void LoadContent()
+  {
+	base.LoadContent();
+
+	MyraEnvironment.Game = this;
+	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
+
+	_batch = new SpriteBatch(GraphicsDevice);
+
+	using (var stream = File.OpenRead("Assets/mistral_0.png"))
+	{
+		var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);
+		var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));
+
+		using (var fontReader = File.OpenText("Assets/mistral.fnt"))
+		{
+			_font = BitmapFont.CreateFromFNT(fontReader, region);
+		}
+	}
+}
+
+In the line `var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);` we're loading texture and performing alpha premultiplying if the platform hasn't done it already.
+
+In the line `var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));` we're creating texture region that covers the entire texture.
+
+In the line `_font = BitmapFont.CreateFromFNT(fontReader, region);` we're actually loading our font, passing previously created region as bitmap.
+
+4. Run the application and you should following result:
