@@ -1,6 +1,7 @@
 ##### Table of Contents  
-[Default Font](#defaultFont)
-[Custom Font](#customFont)
+[Default Font](#default-font)
+
+[Custom Font](#custom-font)
 
 ## Default Font
 1. Create MonoGame project.
