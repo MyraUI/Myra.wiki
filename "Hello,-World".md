@@ -10,6 +10,7 @@ private SpriteBatch _batch;
 private BitmapFont _font;
 ```
 BitmapFont is Myra's class for the font storage and text rendering.
+
 _**Note**. Myra doesnt use MonoGame's SpriteFont due to it's closeness. I.e. you can't create SpriteFont in the runtime, but it has to pass the Content Pipeline. While one of the Myra's design principles is to avoid the Content Pipeline as much as possible and try to load everything during the runtime)._
 
 4. Override LoadContext method of your Game class and add the following code:
