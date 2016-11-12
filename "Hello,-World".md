@@ -1,3 +1,4 @@
+### Default Font
 1. Create MonoGame project.
 2. Add reference to Myra.
   
@@ -53,3 +54,7 @@
 	_batch.End();
   }
   ```
+
+6. Run the application and observe the result:
+
+
