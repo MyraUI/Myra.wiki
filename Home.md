@@ -1,2 +1,3 @@
-Welcome to the Myra wiki!
+Myra Documentation
+
 [["Hello, World"]]
