@@ -1,9 +1,9 @@
-##### Table of Contents  
+### Table of Contents  
 [Default Font](#default-font)
 
 [Custom Font](#custom-font)
 
-## Default Font
+### Default Font
 1. Create MonoGame project.
 2. Add reference to Myra.
   
@@ -63,7 +63,7 @@
 6. Run the application and observe the result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/HelloWorldSample1.png)
 
-## Custom Font
+### Custom Font
 1. Right now, Myra can load only fonts in AngelCode BMFont FNT format. And only when it is in the Text version. And only with single image file. Hopefully those constraints will be removed in future.
 So run AngelCode BMFont and select say 'Mistral' font and mark "Latin + Latin Supplement":
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/BMFont.png)
