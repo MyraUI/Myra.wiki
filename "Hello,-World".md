@@ -38,9 +38,9 @@
   In the line `_font = DefaultAssets.Font;` we initialize our font reference by the font from Myra's default assets. Later I'll show how to load a custom font. But for now we'll use default one.
 
 5. Override Draw method and add the following code:
-```csharp
-protected override void Draw(GameTime gameTime)
-{
+  ```csharp
+  protected override void Draw(GameTime gameTime)
+  {
 	base.Draw(gameTime);
 
 	var device = GraphicsDevice;
@@ -51,5 +51,5 @@ protected override void Draw(GameTime gameTime)
 	_font.Draw(_batch, "Hello, World!", Point.Zero, Color.White);
 
 	_batch.End();
-}
-```
+  }
+  ```
