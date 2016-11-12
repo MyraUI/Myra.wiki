@@ -10,7 +10,6 @@ private SpriteBatch _batch;
 private BitmapFont _font;
 ```
 BitmapFont is Myra's class for the font storage and text rendering.
-
 _**Note**. Myra doesnt use MonoGame's SpriteFont due to it's closeness. I.e. you can't create SpriteFont in the runtime, but it has to pass the Content Pipeline. While one of the Myra's design principles is to avoid the Content Pipeline as much as possible and try to load everything during the runtime)._
 
 4. Override LoadContext method of your Game class and add the following code:
@@ -28,11 +27,8 @@ protected override void LoadContent()
 	_font = DefaultAssets.Font;
 }
 ```
-
 In the line `MyraEnvironment.Game = this;` we pass reference to our Game to the Myra. That has to be done before accessing any Myra functionaly as Myra will use to access the Game services(such as GraphicsDevice).
-
 Line `// MyraEnvironment.IsWindowsDX = true;` should be uncommented if MonoGame for Windows DirectX is used
-
 _**Note**. It looks ugly. However different MonoGame versions produce different results in Texture2D.FromStream. Most significant different is WindowsDX version premultiplies alpha. Hopefully that ugly hack will get fixed in future somehow._
 
 In the line `_font = DefaultAssets.Font;` we initialize our font reference by the font from Myra's default assets. Later I'll show how to load a custom font. But for now we'll use default one.
