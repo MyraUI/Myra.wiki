@@ -86,7 +86,7 @@ So run AngelCode BMFont and select say 'Mistral' font and mark "Latin + Latin Su
 			_font = BitmapFont.CreateFromFNT(fontReader, region);
 		}
 	}
-}
+  }```
 
 In the line `var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);` we're loading texture and performing alpha premultiplying if the platform hasn't done it already.
 
