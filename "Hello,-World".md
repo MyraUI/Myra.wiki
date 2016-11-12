@@ -88,13 +88,17 @@ So run AngelCode BMFont and select say 'Mistral' font and mark "Latin + Latin Su
 			_font = BitmapFont.CreateFromFNT(fontReader, region);
 		}
 	}
-  }```
+  }
+  ```
 
-In the line `var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);` we're loading texture and performing alpha premultiplying if the platform hasn't done it already.
+  In the line `var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);` we're loading texture and performing alpha premultiplying if the platform hasn't done it already.
 
-In the line `var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));` we're creating texture region that covers the entire texture.
+  In the line `var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));` we're creating texture region that covers the entire texture.
 
-In the line `_font = BitmapFont.CreateFromFNT(fontReader, region);` we're actually loading our font, passing previously created region as bitmap.
+  In the line `_font = BitmapFont.CreateFromFNT(fontReader, region);` we're actually loading our font, passing previously created region as bitmap.
 
 4. Run the application and you should following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/HelloWorldSample2.png)
+
+The full sample code is available here:
+[https://github.com/rds1983/Myra/blob/master/Myra.Samples/HelloWorldSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/HelloWorldSample.cs)
