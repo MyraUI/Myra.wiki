@@ -29,3 +29,28 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 	};
   }
   ```
+
+  Notice that Text field has color declaration like `[Green]` brackets are used to specify which color to switch to. Color can be specified either by name (`[Green]`) or by value in RGBA form (`[#AAAAAAAA]`). Coloring can be turned off by setting FormattedText's IsColored field to false. Then color declarations would be treated as ordinary text.
+
+ Also notice that we're set Width to 500. It'll turn on the wrapping. Setting Width to null will turn off the wrapping and make text render as single line.
+
+4. Override Draw method with the following code:
+  ```csharp
+  protected override void Draw(GameTime gameTime)
+  {
+	var device = GraphicsDevice;
+	device.Clear(Color.Black);
+
+	_batch.Begin();
+
+	_formattedText.Draw(_batch, Point.Zero, Color.LightBlue);
+
+	_batch.End();
+  }
+  ```
+
+5. Run the application and observe the following result:
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/FormattedTextSample.png)
+
+The full sample code is available here:
+[https://github.com/rds1983/Myra/blob/master/Myra.Samples/FormattedTextSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/FormattedTextSample.cs) 
