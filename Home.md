@@ -2,4 +2,4 @@
 
 [[Tutorial: "Hello, World"]]
 
-[[Tutorial: Formatted Text"]]
+[[Tutorial: Formatted Text]]
