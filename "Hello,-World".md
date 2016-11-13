@@ -7,8 +7,7 @@
 1. Create MonoGame project.
 2. Add reference to Myra.
   
-  _**Note**. Probably the easiest way to do it is thought the NuGet: `Install-Package Myra`
-  However you can also download latest binary distribution._
+  _**Note**. Probably the easiest way to do it is thought the NuGet by executing `Install-Package Myra` in the console. However you can also download latest binary distribution._
 
 3. Add following fields to your Game class:
   ```c#
@@ -34,7 +33,7 @@
 	_font = DefaultAssets.Font;
   }
   ```
-  In the line `MyraEnvironment.Game = this;` we pass reference to our Game to the Myra. That has to be done before    accessing any Myra functionaly as Myra will use to access the Game services(such as GraphicsDevice).
+  In the line `csharp MyraEnvironment.Game = this;` we pass reference to our Game to the Myra. That has to be done before    accessing any Myra functionaly as Myra will use to access the Game services(such as GraphicsDevice).
 
   Line `// MyraEnvironment.IsWindowsDX = true;` should be uncommented if MonoGame for Windows DirectX is used
 
