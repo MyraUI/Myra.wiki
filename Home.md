@@ -1,3 +1,3 @@
 Myra Documentation
 
-[["Hello, World"]]
+[[Tutorial: "Hello, World"]]
