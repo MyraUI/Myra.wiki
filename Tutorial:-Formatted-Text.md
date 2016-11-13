@@ -6,7 +6,6 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 2. Declare following fields in the Game class:
   ```csharp
   private SpriteBatch _batch;
-  private BitmapFont _font;
   private FormattedText _formattedText;
   ```
 
