@@ -33,11 +33,13 @@
 	_font = DefaultAssets.Font;
   }
   ```
-  In the line ```csharp MyraEnvironment.Game = this;``` we pass reference to our Game to the Myra. That has to be done before    accessing any Myra functionaly as Myra will use to access the Game services(such as GraphicsDevice).
+  The line `MyraEnvironment.Game = this;` should be called before accessing any Myra functionaly.
+
+  _**Note**. Myra assumes that there's only one Game during the entire game cycle. Therefore Myra stores it as singleton and accesses all its services(such as GraphicsDevice)._
 
   Line `// MyraEnvironment.IsWindowsDX = true;` should be uncommented if MonoGame for Windows DirectX is used
 
-  _**Note**. Myra does need to know whether the platform is Windows DX as different MonoGame versions produce different results in Texture2D.FromStream. Most significant different is WindowsDX version premultiplies alpha._
+  _**Note**. Myra needs to know whether the platform is Windows DX as different MonoGame versions produce different results in Texture2D.FromStream. Most significant different is WindowsDX version premultiplies alpha._
 
   In the line `_font = DefaultAssets.Font;` we initialize our font reference by the font from Myra's default assets. Later I'll show how to load a custom font. But for now we'll use default one.
 
