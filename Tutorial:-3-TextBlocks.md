@@ -13,7 +13,7 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
   ```csharp
   protected override void LoadContent()
   {
-  	base.LoadContent();
+ 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
 	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
@@ -26,10 +26,9 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
 	{
 		Text = "Hello, World!",
 		TextColor = Color.Red,
+		XHint = 100,
+		YHint = 50
 	};
-
-	textBlock1.LayoutInfo.XHint = 100;
-	textBlock1.LayoutInfo.YHint = 50;
 
 	var textBlock2 = new TextBlock
 	{
@@ -52,10 +51,10 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
 		Text = "Hello, [Red]World!",
 		TextColor = Color.Blue,
 		HorizontalAlignment = HorizontalAlignment.Right,
-	    VerticalAlignment = VerticalAlignment.Bottom
+		VerticalAlignment = VerticalAlignment.Bottom,
+		WidthHint = 50
 	};
 
-	textBlock3.LayoutInfo.WidthHint = 50;
 	_host.Widgets.Add(textBlock1);
 	_host.Widgets.Add(textBlock2);
 	_host.Widgets.Add(textBlock3);
