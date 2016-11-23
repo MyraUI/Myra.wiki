@@ -52,7 +52,7 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
 		Text = "Hello, [Red]World!",
 		TextColor = Color.Blue,
 		HorizontalAlignment = HorizontalAlignment.Right,
-	        VerticalAlignment = VerticalAlignment.Bottom
+	    VerticalAlignment = VerticalAlignment.Bottom
 	};
 
 	textBlock3.LayoutInfo.WidthHint = 50;
