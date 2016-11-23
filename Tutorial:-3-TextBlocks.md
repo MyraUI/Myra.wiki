@@ -1,3 +1,67 @@
+### Overview
+In this tutorial we'll introduce the UI framework by rendering 3 different text blocks.
+
+### Tutorial
+1. Create new MonoGame project and reference Myra.
+2. Declare following field in the Game class:
+  ```csharp
+  private Desktop _host;
+  ```
+  
+  Desktop is sort of UI hub class.
+3. Override LoadContent method with following code:
+  ```csharp
+  protected override void LoadContent()
+  {
+  	base.LoadContent();
+
+	MyraEnvironment.Game = this;
+	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
+
+	Widget.DrawFrames = true;
+
+	_host = new Desktop();
+
+	var textBlock1 = new TextBlock
+	{
+		Text = "Hello, World!",
+		TextColor = Color.Red,
+	};
+
+	textBlock1.LayoutInfo.XHint = 100;
+	textBlock1.LayoutInfo.YHint = 50;
+
+	var textBlock2 = new TextBlock
+	{
+		Text = "Hello, World!",
+		TextColor = Color.Green,
+		HorizontalAlignment = HorizontalAlignment.Center,
+		VerticalAlignment = VerticalAlignment.Center,
+		Font = DefaultAssets.FontSmall,
+		Padding = new PaddingInfo
+		{
+			Left = 16,
+			Right = 8,
+			Top = 16,
+			Bottom = 8
+		},
+	};
+
+	var textBlock3 = new TextBlock
+	{
+		Text = "Hello, [Red]World!",
+		TextColor = Color.Blue,
+		HorizontalAlignment = HorizontalAlignment.Right,
+	        VerticalAlignment = VerticalAlignment.Bottom
+	};
+
+	textBlock3.LayoutInfo.WidthHint = 50;
+	_host.Widgets.Add(textBlock1);
+	_host.Widgets.Add(textBlock2);
+	_host.Widgets.Add(textBlock3);
+  }
+  ```
+
 5. Run the application and observe the following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/TextBlocksSample.png)
 
