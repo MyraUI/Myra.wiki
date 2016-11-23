@@ -62,6 +62,18 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
   }
   ```
 
+4. Override Draw method with the following code:
+  ```csharp
+  protected override void Draw(GameTime gameTime)
+  {
+	base.Draw(gameTime);
+	GraphicsDevice.Clear(Color.Black);
+
+	_host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, GraphicsDevice.PresentationParameters.BackBufferHeight);
+	_host.Render();
+  }
+  ```
+
 5. Run the application and observe the following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/TextBlocksSample.png)
 
