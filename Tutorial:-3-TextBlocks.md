@@ -22,7 +22,7 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
   private Desktop _host;
   ```
   
-  Desktop is sort of UI hub class.
+  Desktop is central UI object and top container.
 3. Override LoadContent method with following code:
   ```csharp
   protected override void LoadContent()
@@ -75,7 +75,7 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
   }
   ```
 
-
+  The code is quite obvious here. Probably only textBlock3 creation may be confusing. There we made it so the initial color is blue(TextColor = Color.Blue). And it is switched to red ([Red]) before the word 'World!'. Also textBlock has it's width set explicity(WidthHint = 50). Therefore it takes two lines as the text doesnt fit in that width.
 
 4. Override Draw method with the following code:
   ```csharp
@@ -88,6 +88,8 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
 	_host.Render();
   }
   ```
+
+  Every draw we update the Desktop bounds(though it isn't required to be updated every draw) and perform the drawing.
 
 5. Run the application and observe the following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/TextBlocksSample.png)
