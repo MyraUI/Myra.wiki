@@ -7,9 +7,13 @@ XHint|int|0|X Addition
 YHint|int|0|Y Addition
 WidthHint|int?|null|Width of the widget, if set to null, then it is automatically calculated
 WidthHint|int?|null|Height of the widget, if set to null, then it is automatically calculated
-HorizontalAlignment|HorizontalAlignment(enum)|Depends on a widget, it's either Stretch or Left|How control is horizontally aligned in the container
-VerticalAlignment|VerticalAlignment(enum)|Depends on a widget, it's either Stretch or Top|How control is horizontally aligned in the container
+HorizontalAlignment|enum|Depends on a widget, it's either Stretch or Left|How control is horizontally aligned in the container
+VerticalAlignment|enum|Depends on a widget, it's either Stretch or Top|How control is horizontally aligned in the container
+Padding|PaddingInfo|PaddingInfo.Zero|Padding
+GridPosition|Point|Point.Zero|Position in the grid *
+GridSpan|Point|Point(1, 1)|Span in the grid *
 
+* Last two properties are valid only when the container is Grid(will be demonstrated in the next tutorial).
 
 ### Tutorial
 1. Create new MonoGame project and reference Myra.
