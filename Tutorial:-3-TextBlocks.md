@@ -1,5 +1,9 @@
 ### Overview
-In this tutorial we'll introduce the UI framework by rendering 3 different text blocks.
+In this tutorial we'll introduce the UI framework by rendering 3 different text blocks. More specifically we'll introduce Desktop object, which is central UI hub. Then the TextBlock widget, which is simple widget for rendering text. Finally we'll demonstrate manipulation with different layout properties. Every widget in the Myra is derived from the Widget class. And it has following properties related to the layout:
+|Name |Type|Description|
+|-----|----|-----------|
+|XHint|int |X Addition |
+|YHint|int |Y Addition |
 
 ### Tutorial
 1. Create new MonoGame project and reference Myra.
@@ -60,6 +64,8 @@ In this tutorial we'll introduce the UI framework by rendering 3 different text 
 	_host.Widgets.Add(textBlock3);
   }
   ```
+
+
 
 4. Override Draw method with the following code:
   ```csharp
