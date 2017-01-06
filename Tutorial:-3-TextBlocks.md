@@ -7,6 +7,9 @@ XHint|int|0|X Addition
 YHint|int|0|Y Addition
 WidthHint|int?|null|Width of the widget, if set to null, then it is automatically calculated
 WidthHint|int?|null|Height of the widget, if set to null, then it is automatically calculated
+HorizontalAlignment|HorizontalAlignment(enum)|Depends on a widget, it's either Stretch or Left|How control is horizontally aligned in the container
+VerticalAlignment|VerticalAlignment(enum)|Depends on a widget, it's either Stretch or Top|How control is horizontally aligned in the container
+
 
 ### Tutorial
 1. Create new MonoGame project and reference Myra.
