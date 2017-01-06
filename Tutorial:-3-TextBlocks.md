@@ -1,10 +1,12 @@
 ### Overview
 In this tutorial we'll introduce the UI framework by rendering 3 different text blocks. More specifically we'll introduce Desktop object, which is central UI hub. Then the TextBlock widget, which is simple widget for rendering text. Finally we'll demonstrate manipulation with different layout properties. Every widget in the Myra is derived from the Widget class. And it has following properties related to the layout:
 
-Name|Type|Description
-----|----|-----------
-XHint|int|X Addition
-YHint|int|Y Addition
+Name|Type|Default|Description
+----|----|-------|-----------
+XHint|int|0|X Addition
+YHint|int|0|Y Addition
+WidthHint|int?|null|Width of the widget, if set to null, then it is automatically calculated
+WidthHint|int?|null|Height of the widget, if set to null, then it is automatically calculated
 
 ### Tutorial
 1. Create new MonoGame project and reference Myra.
