@@ -9,3 +9,7 @@ Pixels|The column/row has fixed size in pixels specified by the Value property
 Part|The column/row size is calculated by following formula: size=(Value*availableSpace)/totalParts. Where availableSpace is space left after processing Auto and Pixels columns/rows. And totalParts is sum of all columns/rows' Value where Type is Part. totalParts could be explicity set by setting Grid.TotalColProportionPart/Grid.TotalRowProportionPart
 Fill|The column/row takes all unused space
 
+Also every Widget contains two properties that are used only in the Grid: GridPosition, GridSpan. The first one specifies column and row of the widget. And the second it's span.
+
+In this tutorial we'll try to demonstrate all possible Grid.Proportion Type as well as all basic widgets: Button, CheckBox, ComboBox, Image, TextBlock.
+
