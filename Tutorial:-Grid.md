@@ -1,0 +1,11 @@
+### Overview
+In this tutorial we'll introduce the Grid container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either Rows or Columns.
+Grid.Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
+
+Name|Description
+----|-----------
+Auto|The column/row is sized automatically based on the widget with the biggest width/height
+Pixels|The column/row has fixed size in pixels specified by the Value property
+Part|The column/row size is calculated by following formula: size = (Value * availableSpace)/totalParts. Where availableSpace is actually space after processing Auto and Pixels columns/rows. And totalParts and sum of all Value where Type is Part. totalParts could be explicity set by setting Grid.TotalColProportionPart/Grid.TotalRowProportionPart
+Fill|The column/row takes all unused space
+
