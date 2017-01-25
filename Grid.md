@@ -1,5 +1,5 @@
 ### Overview
-In this tutorial we'll introduce the Grid container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either Rows or Columns.
+The grid is a container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either Rows or Columns.
 Grid.Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
 
 Name|Description
