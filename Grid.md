@@ -11,12 +11,11 @@ Fill|The column/row takes all unused space
 
 Also every Widget contains two properties that are used only in the Grid: GridPosition, GridSpan. The first one specifies column and row of the widget. And the second it's span.
 
-In this tutorial we'll try to demonstrate all possible Grid.Proportion Type as well as all basic widgets: Button, CheckBox, ComboBox, Image, TextBlock.
-
 ### Sample Description
 Following sample demonstrates the grid capabilities:
 [https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs) 
 
 Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox.
+If any of buttons is clicked, the MessageBox widget will show up.
 Screenshot:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample.png)
