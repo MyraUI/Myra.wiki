@@ -17,6 +17,6 @@ In this tutorial we'll try to demonstrate all possible Grid.Proportion Type as w
 Following sample demonstrates the grid capabilities:
 [https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs) 
 
-Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox
+Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox.
 Screenshot:
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample_26_01_2017.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample.png)
