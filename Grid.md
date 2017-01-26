@@ -19,4 +19,4 @@ Following sample demonstrates the grid capabilities:
 
 Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox
 Screenshot:
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample_26_01_2017.png)
