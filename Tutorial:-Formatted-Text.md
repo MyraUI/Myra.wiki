@@ -16,7 +16,7 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
+	// MyraEnvironment.IsWindowsDX = true;	// Uncomment this line if MonoGame for Windows DirectX is used
 
 	_batch = new SpriteBatch(GraphicsDevice);
 
