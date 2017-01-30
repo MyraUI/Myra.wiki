@@ -25,7 +25,7 @@
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
+	// MyraEnvironment.IsWindowsDX = true;	// Uncomment this line if MonoGame for Windows DirectX is used
 
 	Window.AllowUserResizing = true;
 			
