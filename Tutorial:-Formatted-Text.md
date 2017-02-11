@@ -16,7 +16,6 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	// Uncomment this line if MonoGame for Windows DirectX is used
 
 	_batch = new SpriteBatch(GraphicsDevice);
 
@@ -31,7 +30,7 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 
   Notice that Text field has color declaration like `[Green]` brackets are used to specify which color to switch to. Color can be specified either by name (`[Green]`) or by value in RGBA form (`[#AAAAAAAA]`). Coloring can be turned off by setting FormattedText's IsColored field to false. Then color declarations would be treated as ordinary text.
 
- Also notice that we're set Width to 500. It'll turn on the wrapping. Setting Width to null will turn off the wrapping and make text render as single line.
+ Also notice that we've set Width to 500. It'll turn on the wrapping. Setting Width to null will turn off the wrapping and make text render as single line.
 
 4. Override Draw method with the following code:
   ```csharp
