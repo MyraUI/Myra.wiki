@@ -25,8 +25,6 @@
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	// Uncomment this line if MonoGame for Windows DirectX is used
-
 	Window.AllowUserResizing = true;
 			
 	_batch = new SpriteBatch(GraphicsDevice);
@@ -36,10 +34,6 @@
   The line `MyraEnvironment.Game = this;` should be called before accessing any Myra functionaly.
 
   _**Note**. Myra assumes that there's only one Game during the entire game cycle. Therefore Myra stores it as singleton and accesses all its services(such as GraphicsDevice)._
-
-  Line `// MyraEnvironment.IsWindowsDX = true;` should be uncommented if MonoGame for Windows DirectX is used
-
-  _**Note**. Myra needs to know whether the platform is Windows DX as different MonoGame versions produce different results in Texture2D.FromStream. Most significant difference is that WindowsDX version premultiplies alpha._
 
   In the line `_font = DefaultAssets.Font;` we initialize our font reference by the font from Myra's default assets. Later I'll show how to load a custom font. But for now we'll use default one.
 
