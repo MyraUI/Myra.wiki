@@ -30,8 +30,6 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
  	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
-
 	Widget.DrawFrames = true;
 
 	_host = new Desktop();
