@@ -10,4 +10,6 @@
 
 [[Tutorial: 3 TextBlocks]]
 
+[[Widgets Overview]]
+
 [[Grid]]
