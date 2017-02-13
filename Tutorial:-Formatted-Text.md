@@ -2,7 +2,7 @@
 In this tutorial we'll introduce the FormattedText class. It performs text rendering with wrapping & coloring.
 
 ### Tutorial
-1. Create new MonoGame project and reference Myra.
+1. Create new MonoGame project and [reference Myra](Adding Reference to Myra).
 2. Declare following fields in the Game class:
   ```csharp
   private SpriteBatch _batch;
