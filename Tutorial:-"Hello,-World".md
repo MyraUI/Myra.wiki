@@ -5,10 +5,7 @@
 
 ### Default Font
 1. Create MonoGame project.
-2. Add reference to Myra.
-  
-  _**Note**. Probably the easiest way to do it is thought the NuGet by executing `Install-Package Myra` in the console. However you can also download latest binary distribution._
-
+2. [Add reference to Myra](Adding Reference to Myra).
 3. Add following fields to your Game class:
   ```c#
   private SpriteBatch _batch;
