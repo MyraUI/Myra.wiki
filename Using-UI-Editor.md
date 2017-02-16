@@ -9,7 +9,7 @@ var data = File.ReadAllText("Assets/awesomeGame.ui");
 var ui = Serialization.LoadFromData(data);
 ```
 
-And following code could be used to obtain reference to the ListBox with id "listBoxMenu":
+And following code could be used to obtain reference to the ListBox with id "mainMenu" from the video:
 ```c#
-_mainMenuList = (ListBox) ui.Root.FindWidgetById("listBoxMenu");
+_mainMenuList = (ListBox) ui.Root.FindWidgetById("mainMenu");
 ```
