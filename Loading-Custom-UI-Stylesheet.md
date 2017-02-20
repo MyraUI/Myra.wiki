@@ -9,6 +9,7 @@ That is common practice and good solution performance-wise. As the renderer woul
 ### Assets Storage
 We are going to store our resources as ordinary .NET resources:
 https://github.com/rds1983/Myra/tree/master/Myra.Samples/Resources
+
 Every file there is added to the project with Build Action set to 'Embedded Resource'.
 Then the following code is used to load it:
 ```c#
@@ -45,11 +46,6 @@ The code is quite intuitive. There are two methods: GetStringResource for retrie
 _**Note**. Of course, such approach for the assets storage is not mandatory for the loading of a custom UI stylesheet. You're free to use any approach. Such as passing image through the Content Pipeline. And simply loading other files as files._
 
 ### First Step - Load Underlying Image
-We're going to use MonoGame's PngReader to load the underlying image. It has great advantage over Texture2D.FromStream as the last one is platform dependent and gives different results depending on the platform. Of course, you're free to use any approach for the image loading. But one thing must be done - Myra should be feed alpha-premultiplied image. 
-Check this article if you dont know what premultiplied alpha is: https://en.wikipedia.org/wiki/Alpha_compositing
-
-In our code we're calling special Myra extension method PremultiplyAlpha that does the job.
-Therefore the whole image loading could is:
 ```c#
 // First step - load underlying image(s)
 var pngReader = new PngReader();
@@ -63,4 +59,9 @@ using (var stream = GetBinaryResourceStream("uiskin.png"))
 // Making it alpha-premultiplied
 underlyingImage.PremultiplyAlpha();
 ```
+We are using MonoGame's PngReader to load the underlying image. It has great advantage over Texture2D.FromStream as the last one is platform dependent and gives different results depending on the platform. Of course, you're free to use any approach for the image loading. But one thing must be done - Myra should be feed alpha-premultiplied image. 
+Check this article if you dont know what premultiplied alpha is: https://en.wikipedia.org/wiki/Alpha_compositing
+
+In our code we're calling special Myra extension method PremultiplyAlpha that does the job.
+
 
