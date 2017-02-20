@@ -64,4 +64,15 @@ Check this article if you dont know what premultiplied alpha is: https://en.wiki
 
 In our code we're calling special Myra extension method PremultiplyAlpha that does the job.
 
+### Second Step - Load Sprite Sheet
+```c#
+// Second step - load sprite sheet
+var data = GetStringResource("uiskin.atlas");
+var spriteSheet = SpriteSheet.LoadLibGDX(data, s => underlyingImage);
+```
+
+Only thing that could confuse in that code is `s => underlyingImage`. It is delegate returning the Texture2D by filename.
+As a stylesheet can have more than one underlying image. However we have only one. Therefore always returning our previously loaded `underlyingImage`.
+
+
 
