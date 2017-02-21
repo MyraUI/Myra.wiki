@@ -26,4 +26,5 @@ Myra UI Editor could be restyled through the plugin. This guide will describe ho
   ```xml
 <add key="PluginPath" value="_your_library_name_.dll" />
   ```
-8. Start the Myra UIEditor and you should see the restyling applied.
+8. Start the Myra UIEditor and you should see the restyling applied:
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/RestyledUIEditor_21_02_2017.png)
