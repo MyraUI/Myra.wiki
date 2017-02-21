@@ -71,7 +71,7 @@ var data = GetStringResource("uiskin.atlas");
 var spriteSheet = SpriteSheet.LoadLibGDX(data, s => underlyingImage);
 ```
 
-Only thing that could confuse in that code is `s => underlyingImage`. It is delegate returning the Texture2D by filename.
+Only thing that could confuse in that code is `s => underlyingImage`. It is lambda returning the Texture2D by filename.
 As a stylesheet can have more than one underlying image. However we have only one. Therefore always returning our previously loaded `underlyingImage`.
 
 ### Load Font
@@ -101,8 +101,9 @@ var stylesheet = Stylesheet.CreateFromSource(data, s => font, s =>
 });
 ```
 
-2nd parameter of Stylesheet.CreateFromSource is the delegate returning font by its name. We're using only one font and therefore always returning it.
-3rd parameter is the delegate returning Drawable by name. We retrieve it from our spritesheet. And throw exception to make sure all we're not using names that are not backed by Drawables.
+2nd parameter of Stylesheet.CreateFromSource is the lambda returning font by its name. We're using only one font and therefore always returning it.
+
+3rd parameter is the lambda returning Drawable by name. We retrieve it from our spritesheet. And throw exception to make sure all we're not using names that are not backed by Drawables.
 
 ### Setting Loaded Stylesheet as Default
 ```c#
