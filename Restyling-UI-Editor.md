@@ -35,4 +35,4 @@ The Myra binary distribution contains two such sample plugins:
 Which does exactly what had been demonstrated above,
 ![Myra.UIEditor.Plugin.LibGDX]
 (https://github.com/rds1983/Myra/blob/master/Myra.UIEditor.Plugin.LibGDX/Plugin.cs)
-Which completely replaces the stylesheet using the following guide: [Loading Custom UI Stylesheet]
+Which completely replaces the stylesheet using the following guide: [[Loading Custom UI Stylesheet]]
