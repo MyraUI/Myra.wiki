@@ -7,9 +7,9 @@ Myra UI Editor could be restyled through the plugin. This guide will describe ho
 3. Add reference to Myra (`install-package Myra` or reference Myra.dll from the binary distribution)
 3. Add reference to Myra.Editor (i.e. `install-package Myra.Editor` or reference Myra.Editor.dll from the binary distribution)
 4. Create a class that implements IUIEditorPlugin interface. It has only one method OnLoad. Which will be called by the UI Editor in the beginning and therefore could be used to perform the restyling. I.e. following implementation will turn all menu labels color to aquamarine:
-```c#
+  ```c#
 public class Plugin: IUIEditorPlugin
-{
+{ 
 	public void OnLoad()
 	{
 		var stylesheet = DefaultAssets.UIStylesheet;
@@ -18,7 +18,7 @@ public class Plugin: IUIEditorPlugin
 		stylesheet.VerticalMenuStyle.MenuItemStyle.LabelStyle.TextColor = Color.Aquamarine;
 	}
 }
-```
+  ```
 5. Compile the project.
 6. Copy resulting .dll to the same folder with Myra.UIEditor.exe
 7. Edit Myra.UIEditor.exe.config and add following line to the appSettings tag:
