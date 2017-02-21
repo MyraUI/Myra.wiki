@@ -29,3 +29,5 @@ UI
 [[Loading Custom UI Stylesheet]]
 
 [[Using UI Editor]]
+
+[[Restyling UI Editor]]
