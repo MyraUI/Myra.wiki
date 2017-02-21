@@ -45,7 +45,7 @@ The code is quite intuitive. There are two methods: GetStringResource for retrie
 
 _**Note**. Of course, such approach for the assets storage is not mandatory for the loading of a custom UI stylesheet. You're free to use any approach. Such as passing image through the Content Pipeline. And simply loading other files as files._
 
-### First Step - Load Underlying Image
+### Loading Underlying Image
 ```c#
 // First step - load underlying image(s)
 var pngReader = new PngReader();
@@ -64,7 +64,7 @@ Check this article if you dont know what premultiplied alpha is: https://en.wiki
 
 In our code we're calling special Myra extension method PremultiplyAlpha that does the job.
 
-### Second Step - Load Sprite Sheet
+### Load Sprite Sheet
 ```c#
 // Second step - load sprite sheet
 var data = GetStringResource("uiskin.atlas");
@@ -73,6 +73,50 @@ var spriteSheet = SpriteSheet.LoadLibGDX(data, s => underlyingImage);
 
 Only thing that could confuse in that code is `s => underlyingImage`. It is delegate returning the Texture2D by filename.
 As a stylesheet can have more than one underlying image. However we have only one. Therefore always returning our previously loaded `underlyingImage`.
+
+### Load Font
+```c#
+// Retrieve sprite with font
+var fontSprite = spriteSheet.Drawables["default"];
+
+// Third step - create bitmap font(s)
+data = GetStringResource("default.fnt");
+var font = BitmapFont.CreateFromFNT(data, fontSprite.TextureRegion);
+```
+As it had been said previous - our font glyphs are sprite on the previously loaded spritesheet.
+So we're retrieving that sprite and feeding it to BitmapFont.CreateFromFNT as the font underlying image.
+
+### Load Stylesheet
+```c#
+// Final step - load UI style sheet
+data = GetStringResource("uiskin.json");
+var stylesheet = Stylesheet.CreateFromSource(data, s => font, s =>
+{
+	ImageDrawable result;
+	if (!spriteSheet.Drawables.TryGetValue(s, out result))
+	{
+		throw new Exception(string.Format("Could not find default drawable '{0}'", s));
+	}
+	return result;
+});
+```
+
+2nd parameter of Stylesheet.CreateFromSource is the delegate returning font by its name. We're using only one font and therefore always returning it.
+3rd parameter is the delegate returning Drawable by name. We retrieve it from our spritesheet. And throw exception to make sure all we're not using names that are not backed by Drawables.
+
+### Setting Loaded Stylesheet as Default
+```c#
+// Set new style sheet as default
+DefaultAssets.UIStylesheet = stylesheet;
+```
+
+It's important to notice that new style will be applied only to widgets created after the execution of above code.
+Therefore it's best to place the stylesheet loading before the actual game starts(i.e. at LoadContent).
+
+### Sample
+Complete sample is available here: https://github.com/rds1983/Myra/blob/master/Myra.Samples/CustomUIStylesheetSample.cs
+It produces following result:
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/CustomUIStylesheetSample_21_02_2017.png)
 
 
 
