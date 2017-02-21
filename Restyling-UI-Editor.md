@@ -31,8 +31,8 @@ Myra UI Editor could be restyled through the plugin. This guide will describe ho
 
 ### Samples Description
 The Myra binary distribution contains two such sample plugins:
-[Myra.UIEditor.Plugin.YellowMenuButtons](https://github.com/rds1983/Myra/blob/master/Myra.UIEditor.Plugin.YellowMenuButtons/Plugin.cs)
-Which does exactly what had been demonstrated above,
+[Myra.UIEditor.Plugin.YellowMenuButtons](https://github.com/rds1983/Myra/blob/master/Myra.UIEditor.Plugin.YellowMenuButtons/Plugin.cs) -
+ which does exactly what had been demonstrated above,
 [Myra.UIEditor.Plugin.LibGDX]
-(https://github.com/rds1983/Myra/blob/master/Myra.UIEditor.Plugin.LibGDX/Plugin.cs)
-Which completely replaces the stylesheet using the following guide: [[Loading Custom UI Stylesheet]]
+(https://github.com/rds1983/Myra/blob/master/Myra.UIEditor.Plugin.LibGDX/Plugin.cs) - 
+which completely replaces the stylesheet using the following guide: [[Loading Custom UI Stylesheet]]
