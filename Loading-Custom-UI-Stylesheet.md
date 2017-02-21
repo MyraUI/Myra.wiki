@@ -115,6 +115,7 @@ Therefore it's best to place the stylesheet loading before the actual game start
 
 ### Sample
 Complete sample is available here: https://github.com/rds1983/Myra/blob/master/Myra.Samples/CustomUIStylesheetSample.cs
+
 It produces following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/CustomUIStylesheetSample_21_02_2017.png)
 
