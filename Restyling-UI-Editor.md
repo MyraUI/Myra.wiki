@@ -22,6 +22,7 @@ Myra UI Editor could be restyled through the plugin. This guide will describe ho
 5. Compile the project.
 6. Copy resulting .dll to the same folder with Myra.UIEditor.exe
 7. Edit Myra.UIEditor.exe.config and add following line to the appSettings tag:
+
   ```xml
 <add key="PluginPath" value="_your_library_name_.dll" />
   ```
