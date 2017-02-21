@@ -84,6 +84,7 @@ var font = BitmapFont.CreateFromFNT(data, fontSprite.TextureRegion);
 ```
 As it had been said previous - our font glyphs are sprite on the previously loaded spritesheet.
 So we're retrieving that sprite and feeding it to BitmapFont.CreateFromFNT as the font underlying image.
+Note that font must be in AngelCode's BMFont ASCII format.
 
 ### Load Stylesheet
 ```c#
@@ -102,7 +103,7 @@ var stylesheet = Stylesheet.CreateFromSource(data, s => font, s =>
 
 2nd parameter of Stylesheet.CreateFromSource is the lambda returning font by its name. We're using only one font and therefore always returning it.
 
-3rd parameter is the lambda returning Drawable by name. We retrieve it from our spritesheet. And throw exception to make sure all we're not using names that are not backed by Drawables.
+3rd parameter is the lambda returning Drawable by name. We retrieve it from our spritesheet. And throw exception to make sure we're not using names that are not backed by Drawables.
 
 ### Setting Loaded Stylesheet as Default
 ```c#
