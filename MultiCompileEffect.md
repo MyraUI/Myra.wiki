@@ -5,12 +5,12 @@ It is not possible to specify #defines of Effect during the run-time in the Mono
 1. Reference Myra.Content.Pipeline.dll in the Content Pipeline tool.
 2. Change Effect processor to "MultiCompileEffect - MonoGame".
 3. Create variants file. It should reside in the same folder as .fx file and have its name in concatenation with ".variants". I.e. if Effect file name is "MyEffect.fx", then the variants file name is "MyEffect.fx.variants". It's typical contents are:
-```json
-[
+  ```json
+  [
 	["LIGHTNING_ON", "LIGHTNING_OFF"],
 	["TEXTURING_ON", "TEXTURING_OFF"]
-]
-```
+  ]
+  ```
 
   Such variants file will make the processor compile 4 variants with following defines:
   * LIGHTNING_ON;TEXTURING_ON
