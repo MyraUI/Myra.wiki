@@ -31,3 +31,5 @@ UI
 [[Using UI Editor]]
 
 [[Restyling UI Editor]]
+
+[[MultiCompileEffect]]
