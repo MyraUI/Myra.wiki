@@ -19,5 +19,5 @@ It is not possible to specify #defines of Effect during the run-time in the Mono
   * LIGHTNING_OFF;TEXTURING_ON
   * LIGHTNING_ON;TEXTURING_OFF
   * LIGHTNING_OFF;TEXTURING_OFF
-
-4. [Reference Myra in your game project](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra)
+4. Compile the effect.
+5. [Reference Myra in your game project](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra)
