@@ -6,7 +6,7 @@ In this guide we'll have one underlying image, containing both UI and font glyph
 That is common practice and good solution performance-wise. As the renderer wouldn't need to switch beetween textures when drawing the UI.
 
 ### Assets Storage
-We're going to use Myra's [[Asset Management]], storing our assets as resources:
+We're going to use Myra's [[Asset Management]], storing our assets as resources. Therefore the AssetManager creation code is following:
 ```c#
 private readonly AssetManager _assetManager = new AssetManager(new ResourceAssetResolver(typeof(CustomUIStylesheetSample).GetTypeInfo().Assembly, "Myra.Samples.Resources."));
 ```
