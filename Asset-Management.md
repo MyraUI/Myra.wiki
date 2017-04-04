@@ -1,26 +1,21 @@
 ### Overview
 Myra uses its own system of the asset management. It is fundamentally different from the MonoGame's Content Pipeline. As Myra's asset management doesnt have any sort of pipeline, but loads raw assets.
 
-### Asset Resolver
-[IAssetResolver](https://github.com/rds1983/Myra/blob/master/Myra/Assets/IAssetResolver.cs) is very simple interface, containing only one method:
-```c#
-	public interface IAssetResolver
-	{
-		Stream Open(string assetName);
-	}
-```
-It's purpose to open a Stream for the specified assetName(i.e. 'texture.png').
-Myra provides two implementations of IAssetResolver:
-* [FileAssetResolver](https://github.com/rds1983/Myra/blob/master/Myra/Assets/FileAssetResolver.cs). It wraps [TitleContainer](https://msdn.microsoft.com/en-us/library/microsoft.xna.framework.titlecontainer.aspx) and treats assetName as file path to the asset.
-* [ResourceAssetResolver](https://github.com/rds1983/Myra/blob/master/Myra/Assets/ResourceAssetResolver.cs). It opens asset from the resources.
+### Assets Storage
+First of all you would need to choose way of storing your assets. There are 2 common choices:
+1. Store as ordinary files. You would need to keep fresh copies of the asset files in the game output folder in that case. The easy solution is to add asset files to the game project with "Build Action" set to "None" and "Copy to Output Directory" set to "Copy if newer". Though sometimes you would need to rebuild the whole project for files to be copied.
+2. Store as .NET resources. Again you would need to add asset files to the project. But "Build Action" had to be "Embedded Resource" and "Copy to Output Directory" - "None" in that case.
 
 ### Creating AssetManager
-You would need to provide the default AssetResolver to the AssetManager constructor in order to create it.
-I.e. that code will create AssetManager working upon file folder 'Assets':
+Now to access assets you would need to create the [AssetManager](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/AssetManager.cs).
+AssetManager's constructor has only one parameter of type [IAssetResolver](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/IAssetResolver.cs).
+IAssetResolver's purpose is to open a Stream for the specified assetName(i.e. 'texture.png').
+If you had chosen first variant of the assets storage(file system) then [FileAssetResolver](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/FileAssetResolver.cs) should be used.
+And the AssetManager creation code would be(assuming that the asset files are stored in folder 'Assets'):
 ```c#
-AssetManager assetManager = new AssetManager(new FileSystemAssetResolver("Assets"));
+AssetManager assetManager = new AssetManager(new FileAssetResolver("Assets"));
 ```
-Or this code will create AssetManager working upon resources of specified assembly:
+Or if you had chosen second variant(resources) following code could be used:
 ```c#
 AssetManager assetManager = new AssetManager(new ResourceAssetResolver(myAssembly, "MyAssembly.Resources."));
 ```
