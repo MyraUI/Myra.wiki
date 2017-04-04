@@ -15,7 +15,7 @@ And the AssetManager creation code would be(assuming that the asset files are st
 ```c#
 AssetManager assetManager = new AssetManager(new FileAssetResolver("Assets"));
 ```
-Or if you had chosen second variant(resources) following code could be used:
+Or if you had chosen second variant(resources) then [ResourceAssetResolver](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/ResourceAssetResolver.cs) should be used. And AssetManager creation code would look like following:
 ```c#
 AssetManager assetManager = new AssetManager(new ResourceAssetResolver(myAssembly, "MyAssembly.Resources."));
 ```
