@@ -11,12 +11,12 @@ We're going to use Myra's [[Asset Management]], storing our assets as resources:
 private readonly AssetManager _assetManager = new AssetManager(new ResourceAssetResolver(typeof(CustomUIStylesheetSample).GetTypeInfo().Assembly, "Myra.Samples.Resources."));
 ```
 
-So our main concern is to make sure complex assets(ones that reference others) have correct references.
+Our main concern is to make sure complex assets(ones that reference others) have correct references.
 Take a look at resources to see how things are organized: [https://github.com/rds1983/Myra/tree/master/Myra.Samples/Resources](https://github.com/rds1983/Myra/tree/master/Myra.Samples/Resources)
 
 Underlying image had been demonstrated in the previous chapter.
 
-It is being used by the [SpriteSheet](https://github.com/rds1983/Myra/blob/master/Myra.Samples/Resources/uiskin.atlas)
+It is being used by the [SpriteSheet](https://github.com/rds1983/Myra/blob/master/Myra.Samples/Resources/uiskin.atlas)  
 Notice that it doesnt reference uiskin.png directly, but through wrapper [uiskin.png.json](https://github.com/rds1983/Myra/blob/master/Myra.Samples/Resources/uiskin.png.json)
 That wrapper tells [Texture2DLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/Texture2DLoader.cs) to premultiply alpha after the texture is loaded.
 
