@@ -16,7 +16,7 @@ Take a look at resources to see how things are organized: [https://github.com/rd
 
 Underlying image had been demonstrated in the previous chapter.
 
-It is being used by the [SpriteSheet](https://github.com/rds1983/Myra/blob/master/Myra.Samples/Resources/uiskin.atlas). Notice that it doesnt reference uiskin.png directly, but through wrapper [uiskin.png.json](https://github.com/rds1983/Myra/blob/master/Sources/Myra.Samples/Resources/uiskin.png.json).
+It is being used by the [uiskin.atlas](https://github.com/rds1983/Myra/blob/master/Sources/Myra.Samples/Resources/uiskin.atlas). Notice that it doesnt reference uiskin.png directly, but through wrapper [uiskin.png.json](https://github.com/rds1983/Myra/blob/master/Sources/Myra.Samples/Resources/uiskin.png.json).
 That wrapper tells [Texture2DLoader](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/Texture2DLoader.cs) to premultiply alpha after the texture is loaded.
 
 Now take a look at the [default.fnt](https://github.com/rds1983/Myra/blob/master/Sources/Myra.Samples/Resources/default.fnt). It has following string:
