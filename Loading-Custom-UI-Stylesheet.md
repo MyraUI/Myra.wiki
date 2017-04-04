@@ -23,7 +23,7 @@ Now take a look at the [default.fnt](https://github.com/rds1983/Myra/blob/master
 ```
 page id=0 file="uiskin.atlas:default"
 ```
-As it had been said in the previous chapter, our font glyphs are stored on same texture as UI elements. Thefore in that string we tell [BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/BitmapFontLoader.cs) to use Sprite with id 'default' on SpriteSheet with id 'uiskin.atlas' as the font underlyg image.
+As it had been said in the previous chapter, our font glyphs are stored on same texture as UI elements. Thefore in that string we tell [BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/BitmapFontLoader.cs) to use Sprite with id 'default' on SpriteSheet with id 'uiskin.atlas' as the font underlying image.
 
 Finally take a look at the actualy JSON stylesheet file: [uiskin.json](https://github.com/rds1983/Myra/blob/master/Myra.Samples/Resources/uiskin.json)
 Notice how it references other assets:
