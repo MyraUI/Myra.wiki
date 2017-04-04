@@ -41,7 +41,7 @@ Every asset type is associated with it's own AssetLoader. Following AssetLoaders
 Type|AssetLoader Type|Description
 ----|----------------|-----------
 Texture2D|[Texture2DLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/Texture2DLoader.cs)|Texture in BMP, TGA, PNG, JPG, GIF or PSD format. [StbSharp](https://github.com/rds1983/StbSharp) is used for decoding.
-BitmapFont|[BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/BitmapFontLoader.cs)|Font in AngelCode's BMFont ASCII .fnt format
-SpriteSheet|[SpritesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/SpritesheetLoader.cs)|SpriteSheet in LibGDX .atlas format.
-Project|[UILoaderLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UILoader.cs)|[UI Editor](https://github.com/rds1983/Myra/wiki/Using-UI-Editor) project files
-Stylesheet|[UIStylesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UIStylesheetLoader.cs)|UI Skin in JSON
+[BitmapFont](https://github.com/rds1983/Myra/blob/master/Myra/Graphics2D/Text/BitmapFont.cs)|[BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/BitmapFontLoader.cs)|Font in AngelCode's BMFont ASCII .fnt format
+[SpriteSheet](https://github.com/rds1983/Myra/blob/master/Myra/Graphics2D/SpriteSheet.cs)|[SpritesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/SpritesheetLoader.cs)|SpriteSheet in LibGDX .atlas format.
+[Project](https://github.com/rds1983/Myra/blob/master/Myra/Graphics2D/UI/Project.cs)|[UILoaderLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UILoader.cs)|[UI Editor](https://github.com/rds1983/Myra/wiki/Using-UI-Editor) project files
+(Stylesheet)[https://github.com/rds1983/Myra/blob/master/Myra/Graphics2D/UI/Styles/Stylesheet.cs]|[UIStylesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UIStylesheetLoader.cs)|UI Skin in JSON
