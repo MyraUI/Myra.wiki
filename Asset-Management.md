@@ -44,3 +44,4 @@ Texture2D|[Texture2DLoader](https://github.com/rds1983/Myra/blob/master/Myra/Ass
 BitmapFont|[BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/BitmapFontLoader.cs)|Font in AngelCode's BMFont ASCII .fnt format
 SpriteSheet|[SpritesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/SpritesheetLoader.cs)|SpriteSheet in LibGDX .atlas format.
 Project|[UILoaderLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UILoader.cs)|[UI Editor](https://github.com/rds1983/Myra/wiki/Using-UI-Editor) project files
+Stylesheet|[UIStylesheetLoader](https://github.com/rds1983/Myra/blob/master/Myra/Assets/UIStylesheetLoader.cs)|UI Skin in JSON
