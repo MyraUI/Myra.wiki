@@ -4,7 +4,7 @@ Myra uses its own system of the asset management. It is fundamentally different 
 ### Assets Storage
 First of all you would need to choose way of the assets storage. There are 2 common choices:
 1. Store as ordinary files. You would need to keep fresh copies of the asset files in the game output folder in that case. The easy solution is to add asset files to the game project with "Build Action" set to "None" and "Copy to Output Directory" set to "Copy if newer". Though sometimes you would need to rebuild the whole project for files to be copied.
-2. Store as .NET resources. Again you would need to add asset files to the project. But "Build Action" had to be "Embedded Resource" and "Copy to Output Directory" - "None" in that case.
+2. Store as embedded resources. Again you would need to add asset files to the project. But "Build Action" had to be "Embedded Resource" and "Copy to Output Directory" - "None" in that case.
 
 ### Creating AssetManager
 Now to access assets you would need to create the [AssetManager](https://github.com/rds1983/Myra/blob/master/Sources/Myra/Assets/AssetManager.cs).
