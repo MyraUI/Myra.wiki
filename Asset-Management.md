@@ -21,7 +21,7 @@ AssetManager assetManager = new AssetManager(new ResourceAssetResolver(myAssembl
 ```
 
 ### Loading Assets
-Loading assets is could be done in the way similar to the way provided by MonoGame's Content Pipeline.
+Loading assets is done similar to the way provided by MonoGame's Content Pipeline.
 I.e. following code loads Texture2D from asset 'texture.png':
 ```c#
 Texture2D texture = assetManager.Load<Texture2D>("texture.png");
