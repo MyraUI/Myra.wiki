@@ -31,7 +31,7 @@ Or this code loads BitmapFont from asset 'myFont.fnt':
 BitmapFont font = assetManager.Load<BitmapFont>("myFont.fnt");
 ```
 
-Every asset type is associated with it's own AssetLoader. Following AssetLoaders are set by default:
+Every asset type is associated with it's own AssetLoader. Following AssetLoaders are available out of the box:
 
 Type|AssetLoader Type|Description
 ----|----------------|-----------
