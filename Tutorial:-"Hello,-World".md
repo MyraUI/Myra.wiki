@@ -45,7 +45,7 @@
 
 	_batch.Begin();
 
-        _batch.Draw(_font, "Hello, World!", Point.Zero, Color.White);
+	_batch.DrawString(_font, "Hello, World!", Vector2.Zero, Color.White);
 
 	_batch.End();
   }
