@@ -66,35 +66,22 @@
 
 4. Add generated files to the project. The easiest way to do so is to create folder Assets in the project. Then copy generated files there. Finally add files to the project with "Build Action" set to "None" and with "Copy to Output Directory" set to "Copy if newer".
 
-5. Change LoadContent method. It should have following code now:
+5. Create the asset manager. Add following field to your game class:
+  ```c#
+  private readonly AssetManager _assetManager = new AssetManager(new FileAssetResolver("Assets"));
+  ```
+6. Change LoadContent method. It should have following code now:
   ```c#
   protected override void LoadContent()
   {
 	base.LoadContent();
 
 	MyraEnvironment.Game = this;
-	// MyraEnvironment.IsWindowsDX = true;	Uncomment this line if MonoGame for Windows DirectX is used
 
 	_batch = new SpriteBatch(GraphicsDevice);
-
-	using (var stream = File.OpenRead("Assets/mistral_0.png"))
-	{
-		var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);
-		var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));
-
-		using (var fontReader = File.OpenText("Assets/mistral.fnt"))
-		{
-			_font = BitmapFont.CreateFromFNT(fontReader, region);
-		}
-	}
+	_font = _assetManager.Load<BitmapFont>("mistral.fnt");
   }
   ```
-
-  In the line `var texture = GraphicsExtension.PremultipliedTextureFromStream(stream);` we're loading texture and performing alpha premultiplying.
-
-  In the line `var region = new TextureRegion(texture, new Rectangle(0, 0, texture.Width, texture.Height));` we're creating texture region that covers the entire texture.
-
-  Finally in the line `_font = BitmapFont.CreateFromFNT(fontReader, region);` we're actually loading our font, passing previously created region as bitmap.
 
 4. Run the application and you should see following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/HelloWorldSample2.png)
