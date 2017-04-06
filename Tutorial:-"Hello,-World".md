@@ -60,7 +60,7 @@
 
 2. Open "Export Options" and make sure Font descriptor is set to Text.
 
-  _**Note**. Right now, Myra can load only Text version of FNT. And only with single image file. Hopefully those constraints will be removed in future._
+  _**Note**. Right now, Myra can load only Text version of FNT. Hopefully that constraint will be removed in future._
 
 3. Save it. It should generate two files: minstral.fnt and mistral_0.png(or tga depending on image output type).
 
