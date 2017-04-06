@@ -36,7 +36,7 @@ Every asset type is associated with it's own AssetLoader. Following AssetLoaders
 Type|AssetLoader Type|Description
 ----|----------------|-----------
 Texture2D|[Texture2DLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/Texture2DLoader.cs)|Texture in BMP, TGA, PNG, JPG, GIF or PSD format. [StbSharp](https://github.com/rds1983/StbSharp) is used for decoding.
-[BitmapFont](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/Text/BitmapFont.cs)|[BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/BitmapFontLoader.cs)|Font in AngelCode's BMFont ASCII .fnt format
-[SpriteSheet](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/SpriteSheet.cs)|[SpritesheetLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/SpritesheetLoader.cs)|SpriteSheet in LibGDX .atlas format.
+[BitmapFont](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/BitmapFontLoader.cs)|[BitmapFontLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/BitmapFontLoader.cs)|Font in AngelCode's BMFont ASCII .fnt format
+[TextureAtlas](https://github.com/craftworkgames/MonoGame.Extended/blob/develop/Source/MonoGame.Extended/TextureAtlases/TextureAtlas.cs)|[TextureAtlasLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/TextureAtlasLoader.cs)|TextureAtlas in LibGDX .atlas format.
 [Project](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/UI/Project.cs)|[UILoaderLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/UILoader.cs)|[UI Editor](https://github.com/rds1983/Myra/wiki/Using-UI-Editor) project files
 [Stylesheet](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/UI/Styles/Stylesheet.cs)|[UIStylesheetLoader](https://github.com/rds1983/Myra/blob/master/Source/Myra/Assets/UIStylesheetLoader.cs)|UI Skin in JSON
