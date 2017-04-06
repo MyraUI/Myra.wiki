@@ -100,4 +100,4 @@
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/HelloWorldSample2.png)
 
 The full sample code is available here:
-[https://github.com/rds1983/Myra/blob/master/Myra.Samples/HelloWorldSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/HelloWorldSample.cs)
+[https://github.com/rds1983/Myra/blob/master/Myra.Samples/CustomFontSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/CustomFontSample.cs)
