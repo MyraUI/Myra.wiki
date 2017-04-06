@@ -83,7 +83,7 @@
   }
   ```
 
-4. Run the application and you should see following result:
+7. Run the application and you should see following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/HelloWorldSample2.png)
 
 The full sample code is available here:
