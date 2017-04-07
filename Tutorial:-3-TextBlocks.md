@@ -6,7 +6,7 @@ Name|Type|Default|Description
 XHint|int|0|X Addition
 YHint|int|0|Y Addition
 WidthHint|int?|null|Width of the widget, if set to null, then it is automatically calculated
-WidthHint|int?|null|Height of the widget, if set to null, then it is automatically calculated
+HeightHint|int?|null|Height of the widget, if set to null, then it is automatically calculated
 HorizontalAlignment|enum|Depends on a widget, it's either Stretch or Left|How control is horizontally aligned in the container
 VerticalAlignment|enum|Depends on a widget, it's either Stretch or Top|How control is horizontally aligned in the container
 Padding|PaddingInfo|PaddingInfo.Zero|Padding
@@ -93,4 +93,4 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/TextBlocksSample.png)
 
 The full sample code is available here:
-[https://github.com/rds1983/Myra/blob/master/Myra.Samples/TextBlocksSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/TextBlocksSample.cs) 
+[https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/TextBlocksSample.cs](https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/TextBlocksSample.cs) 
