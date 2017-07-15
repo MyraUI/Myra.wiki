@@ -1,12 +1,16 @@
 ### Overview
-This guide will demonstrate how to load a custom UI stylesheet. That process is rather complicated, because such stylesheet consists of following essential components: stylesheet file, spritesheet file, underlying image file and fonts(every one consisting from font desription file and underlying image).
+This guide will demonstrate how to load a custom UI stylesheet. That process is rather complicated, because such stylesheet consists of following essential components: stylesheet file, texture atlas file, underlying image file and fonts(every one consisting from font desription file and underlying image).
 In this guide we'll have one underlying image, containing both UI and font glyphs:
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Source/Myra.Samples/Resources/uiskin.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample/Content/ui_stylesheet_image.png)
 
 That is common practice and good solution performance-wise. As the renderer wouldn't need to switch beetween textures when drawing the UI.
 
-### Assets Storage
-We're going to use Myra's [[Asset Management]], storing our assets as resources. Therefore the AssetManager creation code is following:
+### Content
+We're going to import content through the MG's Content Pipeline. Please, take a look how it is organized:
+![https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample/Content](https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample/Content)
+
+
+is following:
 ```c#
 private readonly AssetManager _assetManager = new AssetManager(new ResourceAssetResolver(typeof(CustomUIStylesheetSample).GetTypeInfo().Assembly, "Myra.Samples.Resources."));
 ```
