@@ -10,8 +10,6 @@
 
 [[Tutorial: 3 TextBlocks]]
 
-[[Asset Management]]
-
 UI
 
 * [[Widget]]
