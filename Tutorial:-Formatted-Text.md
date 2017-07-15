@@ -51,4 +51,4 @@ In this tutorial we'll introduce the FormattedText class. It performs text rende
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/FormattedTextSample.png)
 
 The full sample code is available here:
-[https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/FormattedTextSample.cs](https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/FormattedTextSample.cs) 
+[https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.FormattedTextSample](https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.FormattedTextSample) 
