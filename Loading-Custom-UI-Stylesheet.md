@@ -22,7 +22,6 @@ Notice how it references other assets:
     "textureAtlas": "ui_stylesheet_atlas",
     "textBlock": {
         "font": "ui_font"
-...
 ```
 Probably everything there is understandable without any explanation.
 
