@@ -93,4 +93,4 @@ GridSpan|Point|Point(1, 1)|Span in the grid *
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/TextBlocksSample.png)
 
 The full sample code is available here:
-[https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/TextBlocksSample.cs](https://github.com/rds1983/Myra/blob/master/Source/Myra.Samples/TextBlocksSample.cs) 
+[https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.TextBlocksSample](https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.TextBlocksSample) 
