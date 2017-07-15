@@ -32,7 +32,7 @@ If we have everything organized correctly, then loading of the UI stylesheet and
 // Load UI style sheet
 _stylesheet = Content.Load<Stylesheet>("ui_stylesheet");
 Stylesheet.Current = _stylesheet;
-
+```
 It's important to notice that new style will be applied only to widgets created after the execution of above code.
 Therefore it's best to place the stylesheet loading before the actual game starts(i.e. at LoadContent).
 
