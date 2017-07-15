@@ -37,7 +37,8 @@ It's important to notice that new style will be applied only to widgets created 
 Therefore it's best to place the stylesheet loading before the actual game starts(i.e. at LoadContent).
 
 ### Sample
-Complete sample is available here: [https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample](https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample)
+Complete sample is available here:
+[https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample](https://github.com/rds1983/Myra/tree/master/Source/Samples/Myra.Samples.CustomUIStylesheetSample)
 
 It produces following result:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/CustomUIStylesheetSample.png)
