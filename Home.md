@@ -3,12 +3,13 @@
 [[Building from Source Code]]
 
 [[Adding Reference to Myra]]
+Tutorials
 
-[[Tutorial: "Hello, World"]]
+* [[Tutorial: "Hello, World"]]
 
-[[Tutorial: Formatted Text]]
+* [[Tutorial: Formatted Text]]
 
-[[Tutorial: 3 TextBlocks]]
+* [[Tutorial: 3 TextBlocks]]
 
 UI
 
@@ -28,8 +29,10 @@ UI
 
 [[Loading Custom UI Stylesheet]]
 
-[[Using UI Editor]]
+UI Editor
 
-[[Restyling UI Editor]]
+* [[Using UI Editor]]
 
-[[MultiCompileEffect]]
+* [[Restyling UI Editor]]
+
+* [[Export To C#]]
