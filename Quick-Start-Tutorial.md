@@ -81,4 +81,4 @@
   ```
  
 It would result in following screenshot(assuming the background is black):
-![](/Screenshots/QuickStart.gif)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/QuickStart.gif)
