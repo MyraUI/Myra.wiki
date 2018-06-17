@@ -81,4 +81,4 @@
   ```
  
 It would result in following screenshot(assuming the background is black):
-![](/Screenshots/QuickStart.png)
+![](/Screenshots/QuickStart.gif)
