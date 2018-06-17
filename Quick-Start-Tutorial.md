@@ -1,6 +1,5 @@
 1. Create MonoGame project.
-2. The easiest way of adding Myra to the MonoGame project is through Nuget: `install-package Myra`. 
-Alternative way is to download the latest binary release: https://github.com/rds1983/Myra/releases, install it and reference Myra.dll manually.
+2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Add following field in the Game class:
   ```c#
   private Desktop _host;
