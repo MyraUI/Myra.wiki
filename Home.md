@@ -8,9 +8,9 @@ Tutorials
 
 Simple Widgets
 
-* [[TextField]]
-
 * [[TextBlock]]
+
+* [[TextField]]
 
 * [[Image]]
 
