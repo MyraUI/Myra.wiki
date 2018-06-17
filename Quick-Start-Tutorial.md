@@ -1,7 +1,3 @@
-### Overview
-The goal of this tutorial is to provide Myra Quick Start.
-
-### Tutorial
 1. Create MonoGame project.
 2. The easiest way of adding Myra to the MonoGame project is through Nuget: `install-package Myra`. Alternative way is to download the latest binary release: https://github.com/rds1983/Myra/releases, install it and reference Myra.dll manually.
 3. Add following field in the Game class:
