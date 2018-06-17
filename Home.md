@@ -6,11 +6,11 @@
 
 Tutorials
 
-* [[Tutorial: "Hello, World"]]
+* [[Tutorial "Hello, World"]]
 
-* [[Tutorial: Formatted Text]]
+* [[Tutorial "Formatted Text"]]
 
-* [[Tutorial: 3 TextBlocks]]
+* [[Tutorial "3 TextBlocks"]]
 
 UI
 
