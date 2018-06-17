@@ -4,7 +4,11 @@
   ```c#
   private Desktop _host;
   ```
-4. Add following code in the LoadContent method, which will create 2x2 grid and populate it with some widgets:
+4. Add following code to the constructor to make the mouse cursor visible:
+  ```c#
+  IsMouseVisible = true;
+  ```
+5. Add following code in the LoadContent method, which will create 2x2 grid and populate it with some widgets:
   ```c# 
   MyraEnvironment.Game = this;
 
@@ -68,8 +72,10 @@
   _host = new Desktop();
   _host.Widgets.Add(grid);
   ```
-5. Add following code to the Draw method:
+6. Add following code to the Draw method:
   ```c#
+  GraphicsDevice.Clear(Color.Black);
+
   _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, GraphicsDevice.PresentationParameters.BackBufferHeight);
   _host.Render();
   ```
