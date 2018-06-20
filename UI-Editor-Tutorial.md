@@ -1,7 +1,7 @@
 1. Create new MonoGame project.
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Create "UI" folder in the project. So the project structure would look like following:
-![](/Screenshots/ThoroughTutorial1.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial1.png)
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
 5. Unpack Myra binary release and run Myra.UIEditor.exe
 6. Make simple main menu screen UI as it is demonstrated in this video:
