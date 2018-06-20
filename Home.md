@@ -4,7 +4,7 @@ Tutorials
 
 * [[Quick Start Tutorial]]
 
-* [[Thorough Tutorial]]
+* [[UI Editor Tutorial]]
 
 Simple Widgets
 
