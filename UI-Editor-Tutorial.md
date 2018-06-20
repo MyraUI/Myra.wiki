@@ -8,5 +8,6 @@
 https://www.youtube.com/watch?v=v6Y5744dAKw
 
   _**Note**. First of all we add Panel(which is simple container) as root. Then we add TextBlock and VerticalMenu. Notice that we have assigned ids of some widgets. Those widgets will be exported as class fields. Also notice that we've saved the project twice. Since the Export To CS parameters(Namespace, Class Name and Output Path) are also stored in the .ui file, we had to save second time after setting it._
+
 7. Now "UI" folder should contain 3 new files. Add them to the project. And the project structure would look following:
 
