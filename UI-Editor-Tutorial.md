@@ -7,5 +7,3 @@
 6. Make simple main menu screen UI as it is demonstrated in this video:
 https://www.youtube.com/watch?v=v6Y5744dAKw
 
-
-
