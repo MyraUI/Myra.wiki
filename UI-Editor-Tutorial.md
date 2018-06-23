@@ -9,5 +9,22 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
 
   _**Note**. First of all we added Panel(which is simple container) as root. Then we added TextBlock and VerticalMenu with three items. Notice that we have assigned ids of some widgets. Those widgets will be exported as class fields. In the end we saved the project and exported it as CS.
 
-7. Now "UI" folder should contain 3 new files. Add them to the project. And the project structure would look following:
+7. Now "UI" folder should contain 3 new files: mainMenu.ui, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial2.png)
+8. Add following fields in the Game class:
+  ```c#
+  private Desktop _host;
+  private MainMenu _mainMenu;
+  ```
+9. Add following code to the constructor to make the mouse cursor visible:
+  ```c#
+  IsMouseVisible = true;
+  ```
+10. Add following code in the LoadContent method:
+  ```c# 
+  MyraEnvironment.Game = this;
 
+  _mainMenu = new MainMenu();
+  _host = new Desktop();
+  _host.Widgets.Add(_mainMenu);
+  ```
