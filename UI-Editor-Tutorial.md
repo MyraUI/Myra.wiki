@@ -27,4 +27,12 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
   _mainMenu = new MainMenu();
   _host = new Desktop();
   _host.Widgets.Add(_mainMenu);
+
+  _mainMenu._menuItemStartNewGame.Selected += (s, a) =>
+  {
+    var messageBox = Dialog.CreateMessageBox("Main Menu", "Start New Game");
+    messageBox.ShowModal(_host);
+  };
+
+  _mainMenu._menuItemQuit.Selected += (s, a) => { Exit(); };
   ```
