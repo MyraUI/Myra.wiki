@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
   _**Note**. First of all we added Panel(which is simple container) as root. Then we added TextBlock and VerticalMenu with three items. Notice that we have assigned ids of some widgets. Those widgets will be exported as class fields. In the end we saved the project and exported it as CS.
 
 7. Now "UI" folder should contain 3 new files: mainMenu.ui, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
+
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial2.png)
 
 8. Add following fields in the Game class:
