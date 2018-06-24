@@ -1,8 +1,8 @@
 1. Create new MonoGame project.
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Create "UI" folder in the project. So the project structure would look like following:
-
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial1.png)
+
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
 5. Unpack Myra binary release and run Myra.UIEditor.exe
 6. Make simple main menu screen UI and save/export it into the "UI" folder as it is demonstrated in this video:
@@ -11,8 +11,8 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
   _**Note**. First of all we added Panel(which is simple container) as root. Then we added TextBlock and VerticalMenu with three items. Notice that we have assigned ids of some widgets. Those widgets will be exported as class fields. In the end we saved the project and exported it as CS.
 
 7. Now "UI" folder should contain 3 new files: mainMenu.ui, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
-
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial2.png)
+
 8. Add following fields in the Game class:
   ```c#
   private Desktop _host;
@@ -47,5 +47,4 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
   ```
 
 It would result in following:
-
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial.gif)
