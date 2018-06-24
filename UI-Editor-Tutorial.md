@@ -36,3 +36,13 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
 
   _mainMenu._menuItemQuit.Selected += (s, a) => { Exit(); };
   ```
+11. Add following code to the Draw method:
+  ```c#
+  GraphicsDevice.Clear(Color.Black);
+
+  _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, GraphicsDevice.PresentationParameters.BackBufferHeight);
+  _host.Render();
+  ```
+
+It would result in following:
+![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial.gif)
