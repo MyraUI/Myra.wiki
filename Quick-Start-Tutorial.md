@@ -80,5 +80,5 @@
   _host.Render();
   ```
  
-It would result in following screenshot:
+It would result in following:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/QuickStart.gif)
