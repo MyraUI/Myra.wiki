@@ -64,6 +64,6 @@ Utility
 
 * [[Creating SpriteFont from AngelCode FNT]]
 
-* [[Texture Atlases]]
+* [[TextureRegionAtlas]]
 
 * [[ColorBuffer]]
