@@ -46,8 +46,6 @@ Restyling
 
 * [[Restyling Through JSON]]
 
-* [[Restyling Through Content Pipeline]]
-
 UI Editor
 
 * [[Using UI Editor]]
