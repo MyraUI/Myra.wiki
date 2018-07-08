@@ -58,8 +58,12 @@ Rest
 
 * [[Adding Reference to Myra]]
 
+Utility
+
 * [[FormattedText]]
 
-* [[Loading AngelCode FNT]]
+* [[Creating SpriteFont from AngelCode FNT]]
 
-* [[Loading LibGDX Atlas]]
+* [[Texture Atlases]]
+
+* [[ColorBuffer]]
