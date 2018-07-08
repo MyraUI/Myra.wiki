@@ -52,12 +52,6 @@ UI Editor
 
 * [[Using UI Editor]]
 
-Rest
-
-* [[Building from Source Code]]
-
-* [[Adding Reference to Myra]]
-
 Utility
 
 * [[FormattedText]]
@@ -67,3 +61,9 @@ Utility
 * [[TextureRegionAtlas]]
 
 * [[ColorBuffer]]
+
+Rest
+
+* [[Building from Source Code]]
+
+* [[Adding Reference to Myra]]
