@@ -3,6 +3,7 @@
 Unlike Texture2D.FromStream, which loads images to the video memory, ColorBuffer.FromStream loads them into the ordinary memory. 
 
 Also ColorBuffer provides basic preprocessing functionality.
+
 I.e. following code loads a JPG image into memory, premultiplies alpha in it and finally creates Texture2D:
   ```c# 
   // Load image into memory
