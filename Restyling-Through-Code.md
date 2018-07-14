@@ -1,4 +1,4 @@
-Restyling through code is easy. There's a static object **Stylesheet.Current** that handles all default widget styles.
+Restyling through code is easy. There's a static object **Stylesheet.Current** that handles all default widget styles.  
 I.e. following code will make all textblocks green:
 ```c#
   Stylesheet.Current.TextBlockStyle.TextColor = Color.Green;
