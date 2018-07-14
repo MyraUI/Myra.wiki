@@ -1,7 +1,7 @@
 Myra allows to create SpriteFont in the runtime from AngelCode's BMFont ASCII .fnt.  
 Following code archives that:
 ```c#
-  // Load .fnt data into memory
+  // Load .fnt(which is ordinary text file) into the memory
   string data = File.ReadAsText("myfont.fnt");
 
   // Create SpriteFont
