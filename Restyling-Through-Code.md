@@ -1,4 +1,4 @@
-Restyling through code is quote easy. There's a static object **Stylesheet.Current** that contains all default widget styles.  
+Restyling through code is quite easy. There's a static object **Stylesheet.Current** that contains all default widget styles.  
 I.e. following code will make all TextBlocks - created with empty constructor - green and using smaller font:
 ```c#
   Stylesheet.Current.TextBlockStyle.TextColor = Color.Green;
