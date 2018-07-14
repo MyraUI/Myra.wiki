@@ -60,6 +60,8 @@ Utility
 
 * [[ColorBuffer]]
 
+* [[AssetResolver]]
+
 Rest
 
 * [[Building from Source Code]]
