@@ -56,7 +56,7 @@ Utility
 
 * [[Creating SpriteFont from AngelCode FNT]]
 
-* [[TextureRegionAtlas]]
+* [[IRenderable, TextureRegion, NinePatchRegion, ColoredRegion, TextureAtlas]]
 
 * [[ColorBuffer]]
 
