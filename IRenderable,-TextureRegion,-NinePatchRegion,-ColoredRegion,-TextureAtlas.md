@@ -9,7 +9,7 @@ widget.Background = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 ```
 Also following:
 ```c#
-// If rectangle parameter is omitted, then TextureRegion covers the whole texture
+// If 2nd parameter is omitted, then TextureRegion covers the whole texture
 widget.Background = new TextureRegion(texture);
 ```
 ### NinePatchRegion
