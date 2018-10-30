@@ -36,4 +36,4 @@ widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
 ### TextureAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
 It could be saved to/load from a json.
-Following is example of such json: (https://github.com/rds1983/Myra/blob/master/Source/Myra/Resources/default_ui_skin_atlas.json)
+Following is example of such json: [default_ui_skin_atlas.json](https://github.com/rds1983/Myra/blob/master/Source/Myra/Resources/default_ui_skin_atlas.json)
