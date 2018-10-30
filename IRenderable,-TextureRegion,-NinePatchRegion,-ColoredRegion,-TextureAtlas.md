@@ -9,8 +9,11 @@ widget.Background = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 ```
 Also following:
 ```c#
-widget.Background = new TextureRegion(texture); // If rectangle parameter is omitted, then TextureRegion covers the whole texture
+// If rectangle parameter is omitted, then TextureRegion covers the whole texture
+widget.Background = new TextureRegion(texture);
 ```
 ### NinePatchRegion
+[NinePatchRegion](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. It could be used following way:
+widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50), new PaddingInfo {Left = 2, Right = 2, Top = 2, Bottom = 2});
 ### ColoredRegion
 ### TextureAtlas
