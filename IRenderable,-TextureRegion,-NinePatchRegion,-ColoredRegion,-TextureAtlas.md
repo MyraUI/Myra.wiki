@@ -19,5 +19,17 @@ widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50),
                                         new PaddingInfo {Left = 2, Right = 2, Top = 2, Bottom = 2});
 ```
 ### ColoredRegion
-
+[ColoredRegion](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/ColoredRegion.cs) represents TextureRegion and Color. It could be used when one needs to draw single TextureRegion in multiple colors.
+I.e. following code will work:
+```c#
+widget.Background = new ColoredRegion(textureRegion, Color.Blue);
+```
+And following
+```c#
+widget.Background = new ColoredRegion(ninePatchRegion, Color.Red);
+```
+Myra default assets contain white TextureRegion. It could be used if one needs to make solid renderable filled with specified color. I.e. following code will make widget's background violet:
+```c#
+widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
+```
 ### TextureAtlas
