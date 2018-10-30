@@ -5,6 +5,7 @@ Myra has simple texture atlas framework. This entry describes it in detail.
 ### TextureRegion
 [TextureRegion](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IRenderable. Therefore following code will work:
 ```c#
+// 'texture' is object of type Texture2D
 widget.Background = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 ```
 Also following:
