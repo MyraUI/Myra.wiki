@@ -17,7 +17,8 @@ widget.Background = new TextureRegion(texture);
 [NinePatchRegion](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. It could be used following way:
 ```c#
 widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50), 
-                                        new PaddingInfo {Left = 2, Right = 2, Top = 2, Bottom = 2});
+                                        new PaddingInfo {Left = 2, Right = 2, 
+                                                         Top = 2, Bottom = 2});
 ```
 ### ColoredRegion
 [ColoredRegion](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/TextureAtlases/ColoredRegion.cs) represents TextureRegion and Color. It could be used when one needs to draw single TextureRegion in multiple colors.
