@@ -8,6 +8,8 @@ Tutorials
 
 Simple Widgets
 
+* [[Widget]]
+
 * [[TextBlock]]
 
 * [[TextField]]
