@@ -13,7 +13,7 @@ Also every Widget contains two properties that are used only in the Grid: GridPo
 
 ### Sample Description
 Following sample demonstrates the grid capabilities:
-[https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs](https://github.com/rds1983/Myra/blob/master/Myra.Samples/GridSample.cs) 
+[https://github.com/rds1983/Myra/blob/master/Source/Samples/Myra.Samples.GridContainer/GridGame.cs](https://github.com/rds1983/Myra/blob/master/Source/Samples/Myra.Samples.GridContainer/GridGame.cs) 
 
 Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox.
 If any of buttons is clicked, the MessageBox widget will show up.
