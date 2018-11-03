@@ -66,6 +66,4 @@ Utility
 
 Rest
 
-* [[Building from Source Code]]
-
 * [[Adding Reference to Myra]]
