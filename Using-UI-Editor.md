@@ -14,13 +14,7 @@ Finally, this sample demonstrates simple workers management software screen. It 
 [https://www.youtube.com/watch?v=Vedza7HCcBc](https://www.youtube.com/watch?v=Vedza7HCcBc)
 
 ### Loading UI
-The UI could be loaded and placed on Desktop `_host` with the following code:
-```c#
-var data = File.ReadAllText("Assets/awesomeGame.ui");
-var ui = Project.LoadFromData(data);
-_host.Widgets.Add(ui.Root);
-```
-And following code could be used to obtain reference to the ListBox with id "mainMenu" from the first video:
+Following code could be used to obtain reference to the ListBox with id "mainMenu" from the first video:
 ```c#
 _mainMenuList = (ListBox) ui.Root.FindWidgetById("mainMenu");
 ```
