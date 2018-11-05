@@ -52,7 +52,7 @@ UI Editor
 
 * [[Using UI Editor]]
 
-* [[Saving/Loading UI]]
+* [[Saving and Loading UI]]
 
 Utility
 
