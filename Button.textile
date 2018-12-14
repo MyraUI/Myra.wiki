@@ -1,0 +1,22 @@
+This is how to create a button:
+<br>
+<pre><code>
+//Create button
+var button = new Button
+{
+  GridPositionX = 0,
+  GridPositionY = 1,
+  Text = "Show"
+};
+</code></pre>
+
+<br>
+You can create click event by doing this:
+<pre><code>
+//Button event
+button.Down += (s, a) =>
+{
+  var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
+  messageBox.ShowModal(_host);
+};
+</code></pre>
