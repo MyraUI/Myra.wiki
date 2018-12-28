@@ -30,6 +30,8 @@ Simple Widgets
 
 * [[DebugOptionsDialog]]
 
+* [[PropertyGrid]]
+
 Containers
 
 * [[Panel]]
