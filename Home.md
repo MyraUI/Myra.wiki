@@ -24,8 +24,6 @@ Simple Widgets
 
 * [[ComboBox]]
 
-* [[ColorPickerDialog]]
-
 Containers
 
 * [[Panel]]
@@ -44,13 +42,15 @@ Complex Widgets
 
 * [[Window]]
 
+* [[PropertyGrid]]
+
 Dialogs
+
+* [[ColorPickerDialog]]
 
 * [[FileDialog]]
 
 * [[DebugOptionsDialog]]
-
-* [[PropertyGrid]]
 
 Restyling
 
