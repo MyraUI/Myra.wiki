@@ -24,6 +24,12 @@ Simple Widgets
 
 * [[ComboBox]]
 
+* [[ColorPickerDialog]]
+
+* [[FileDialog]]
+
+* [[DebugOptionsDialog]]
+
 Containers
 
 * [[Panel]]
