@@ -70,7 +70,7 @@ Utility
 
 * [[Creating SpriteFont from AngelCode FNT]]
 
-* [[IRenderable, TextureRegion, NinePatchRegion, ColoredRegion, TextureRegionAtlas]]
+* [[Texture Atlas Framework and IRenderable]]
 
 * [[ColorBuffer]]
 
