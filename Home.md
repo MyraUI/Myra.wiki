@@ -40,7 +40,7 @@ Complex Widgets
 
 * [[Tree]]
 
-* [[Window]]
+* [[Window, Dialog]]
 
 * [[PropertyGrid]]
 
