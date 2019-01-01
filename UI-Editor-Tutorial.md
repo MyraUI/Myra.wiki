@@ -1,7 +1,7 @@
 1. Create new MonoGame or FNA project.
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Create "UI" folder in the project. So the project structure would look like following:
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial1.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial1.png)
 
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
 5. Unpack Myra binary release and run Myra.UIEditor.exe
@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
 
 7. Now "UI" folder should contain 3 new files: mainMenu.ui, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
 
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial2.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial2.png)
 
 8. Add following fields in the Game class:
   ```c#
@@ -48,6 +48,6 @@ https://www.youtube.com/watch?v=v6Y5744dAKw
   ```
 
 It would result in following:
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/ThoroughTutorial.gif)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial.gif)
 
 Sample Code: https://raw.githubusercontent.com/wiki/rds1983/Myra/Files/Game1.zip
