@@ -4,7 +4,7 @@
 ### Storage Formats
 Project can be stored in two formats:
 
-1. '.xml'. Example: [allControls.xml](https://github.com/rds1983/Myra/blob/master/Source/Samples/Myra.Samples.AllWidgets/allControls.xml)
+1. '.xml'. Example: [allControls.xml](https://github.com/rds1983/Myra/blob/master/samples/Myra.Samples.AllWidgets/allControls.xml)
 
    Following code loads Project from '.xml':
    ```c#
@@ -18,7 +18,7 @@ Project can be stored in two formats:
      File.WriteAllText(filePath, data);
    ```
 
-2. '.ui'. Example: [allControls.ui](https://github.com/rds1983/Myra/blob/master/Source/Samples/Myra.Samples.AllWidgets/allControls.ui)
+2. '.ui'. Example: [allControls.ui](https://github.com/rds1983/Myra/blob/master/samples/Myra.Samples.AllWidgets/allControls.ui)
 
    Following code loads Project from '.ui':
    ```c#
@@ -32,6 +32,6 @@ Project can be stored in two formats:
 
 Link|Description
 ----|-----------
-[colorPickerDialog.xml](https://github.com/rds1983/Myra/blob/master/Source/Myra/Graphics2D/UI/ColorPicker/colorPickerDialog.xml)|ColorPickerDialog
-[fileDialog.xml](https://github.com/rds1983/Myra/blob/master/Source/Myra.Editor/UI/File/FileDialog.xml)|FileDialog
-[studio.xml](https://github.com/rds1983/Myra/blob/master/Source/Myra.UIEditor/UI/studio.xml)|Main Form of the Myra UI Editor
+[colorPickerDialog.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/ColorPicker/colorPickerDialog.xml)|ColorPickerDialog
+[fileDialog.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/File/FileDialog.xml)|FileDialog
+[studio.xml](https://github.com/rds1983/Myra/blob/master/src/Myra.UIEditor/UI/studio.xml)|Main Form of the Myra UI Editor
