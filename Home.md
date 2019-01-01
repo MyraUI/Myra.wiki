@@ -24,6 +24,8 @@ Simple Widgets
 
 * [[ComboBox]]
 
+* [[ProgressBar]]
+
 Containers
 
 * [[Panel]]
@@ -34,13 +36,13 @@ Containers
 
 * [[ScrollPane]]
 
+* [[Window, Dialog]]
+
 Complex Widgets
 
 * [[Menu]]
 
 * [[Tree]]
-
-* [[Window, Dialog]]
 
 * [[PropertyGrid]]
 
