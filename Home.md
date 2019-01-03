@@ -74,8 +74,6 @@ Utility
 
 * [[Texture Atlas Framework and IRenderable]]
 
-* [[ColorBuffer]]
-
 * [[AssetResolver]]
 
 Rest
