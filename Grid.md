@@ -36,8 +36,6 @@ var button3 = new TextButton
 	GridSpanX = 2
 };
 grid.Widgets.Add(button3);
-
-_desktop.Widgets.Add(grid);
 ```
 This code would render following:
 
