@@ -2,6 +2,7 @@
 Grid is a container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either Rows or Columns.
 
 Every Grid child Widget should also explicity specify what cell(s) it will occupy and by setting properties GridPositionX, GridPositionY, GridSpanX and GridSpanY.
+
 I.e. following code will create simple 2x2 grid with 8 pixels spacing beetween rows and columns, then populate with 3 child widgets:
 ```c#
 var grid = new Grid()
