@@ -8,13 +8,14 @@ I.e. following code will create simple 2x2 grid with 8 pixels spacing beetween r
 var grid = new Grid()
 {
 	ColumnSpacing = 8,
-	RowSpacing = 8
+	RowSpacing = 8,
+	ShowGridLines = true
 };
 
-grid.ColumnsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-grid.ColumnsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-grid.RowsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-grid.RowsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
+grid.ColumnsProportions.Add(new Grid.Proportion());
+grid.ColumnsProportions.Add(new Grid.Proportion());
+grid.RowsProportions.Add(new Grid.Proportion());
+grid.RowsProportions.Add(new Grid.Proportion());
 
 var button1 = new TextButton
 {
