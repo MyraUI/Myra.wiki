@@ -17,4 +17,4 @@ Following sample demonstrates the grid capabilities:
 
 Also it demonstrates following simple widgets: TextBlock, Button, CheckBox and ComboBox.
 If any of buttons is clicked, the MessageBox widget will show up.
-![](https://raw.githubusercontent.com/rds1983/Myra/master/Screenshots/GridSample.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/images/GridSample.png)
