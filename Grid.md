@@ -42,7 +42,7 @@ This code would render following:
 
 [[images/Grid1.png]]
 
-### Grid.Proportion
+### Proportion Types
 Grid.Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
 
 Name|Description
