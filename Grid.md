@@ -1,5 +1,5 @@
 ### Overview
-Grid is a container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either RowProportions or ColumnProportions property.
+Grid is a container. It partitions the available space into cells and places the child controls there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either RowsProportions or ColumnsProportions property.
 
 Every Grid child Widget should also explicity specify what cell(s) it will occupy and by setting properties GridPositionX, GridPositionY, GridSpanX and GridSpanY.
 
