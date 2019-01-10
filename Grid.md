@@ -117,3 +117,6 @@ This code would render following:
 [[images/Grid2.png]]
 
 ### UI Editor Support
+Grid is fully supported in the UI Editor.
+Following video demonstrates creation of options screen with 2x3 grid and corresponding controls:
+https://youtu.be/U7FA3-mXE_o
