@@ -1,1 +1,0 @@
-I don't know who you are but the ability to pick colors doesn't exist, and you shouldn't be trying to do so.
