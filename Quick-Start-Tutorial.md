@@ -79,7 +79,8 @@
   _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
     GraphicsDevice.PresentationParameters.BackBufferHeight);
   _host.Render();
-  ```  
+  ```
+
   Or following code for Xenko:
   ```c#
   // Clear screen
@@ -94,7 +95,7 @@
   _host.Bounds = new Rectangle(0, 0, GraphicsDevice.Presenter.BackBuffer.ViewWidth, 
     GraphicsDevice.Presenter.BackBuffer.ViewHeight);
   _host.Render();
-  ``` 
+  ```
  
 It would result in following:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/images/QuickStart.gif)
