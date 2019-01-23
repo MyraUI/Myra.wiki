@@ -89,7 +89,8 @@
     DepthStencilClearOptions.DepthBuffer | DepthStencilClearOptions.Stencil);
 
   // Set render target
-  GraphicsContext.CommandList.SetRenderTargetAndViewport(GraphicsDevice.Presenter.DepthStencilBuffer, 
+  GraphicsContext.CommandList.SetRenderTargetAndViewport(
+    GraphicsDevice.Presenter.DepthStencilBuffer, 
     GraphicsDevice.Presenter.BackBuffer);
 
   _host.Bounds = new Rectangle(0, 0, GraphicsDevice.Presenter.BackBuffer.ViewWidth, 
