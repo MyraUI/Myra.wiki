@@ -33,8 +33,8 @@
   // ComboBox
   var combo = new ComboBox
   {
-	GridPositionX = 1,
-	GridPositionY = 0
+	GridColumn = 1,
+	GridRow = 0
   };
 
   combo.Items.Add(new ListItem("Red", Color.Red));
@@ -45,8 +45,8 @@
   // Button
   var button = new Button
   {
-	GridPositionX = 0,
-	GridPositionY = 1,
+	GridColumn = 0,
+	GridRow = 1,
 	Text = "Show"
   };
 
@@ -61,9 +61,9 @@
   // Spin button
   var spinButton = new SpinButton
   {
-	GridPositionX = 1,
-	GridPositionY = 1,
-	WidthHint = 100,
+	GridColumn = 1,
+	GridRow = 1,
+	Width = 100,
 	Nullable = true
   };
   grid.Widgets.Add(spinButton);
