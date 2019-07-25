@@ -1,11 +1,6 @@
-There are two ways of referencing Myra in the **Monogame** project:
-1. Through nuget: `install-package Myra`
-2. Download latest binary distribution(Myra.v.v.v.v.zip) from [here](https://github.com/rds1983/Myra/releases), unpack it, add reference to Myra.dll.
-
-Correspondingly there are two ways of referencing Myra in the **FNA** project:
-1. Through nuget: `install-package Myra.FNA`
-2. Download latest binary distribution(Myra.v.v.v.v.zip) from [here](https://github.com/rds1983/Myra/releases), unpack it, add reference to FNA/Myra.dll.
-
-Finally there are two ways of referencing Myra in the **Xenko** project:
-1. Through nuget: `install-package Myra.Xenko`
-2. Download latest binary distribution(Myra.v.v.v.v.zip) from [here](https://github.com/rds1983/Myra/releases), unpack it, add reference to Xenko/Myra.dll.
+There are two ways of referencing Myra in the project:
+1. Through nuget: `install-package Myra` for MonoGame(or `install-package Myra.FNA` for FNA)
+2. Through source code:
+    a. Add Myra source code to the project(i.e. as git submodule).
+    b. Copy SolutionDefines.targets from build/MonoGame(or build/FNA) to the solution folder.
+    c. Add src/Myra/Myra.csproj to the solution.
