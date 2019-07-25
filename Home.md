@@ -1,36 +1,14 @@
 ## Documentation
 
-Tutorials
+* [[Adding Reference to Myra]]
 
 * [[Quick Start Tutorial]]
 
-* [[UI Editor Tutorial]]
+* [[MyraPad Tutorial]]
 
-Simple Widgets
+* [[Basic Layout]]
 
-* [[Widget]]
-
-* [[TextBlock]]
-
-* [[TextField]]
-
-* [[Image]]
-
-* [[Button, ImageButton, TextButton]]
-
-* [[Slider]]
-
-* [[ListBox]]
-
-* [[ComboBox]]
-
-* [[ProgressBar]]
-
-Containers
-
-* [[Panel]]
-
-* [[Grid]]
+* [[Grid Layout]]
 
 * [[SplitPane]]
 
@@ -38,33 +16,17 @@ Containers
 
 * [[Window, Dialog]]
 
-Complex Widgets
-
 * [[Menu]]
 
 * [[Tree]]
 
 * [[PropertyGrid]]
 
-Dialogs
-
-* [[ColorPickerDialog]]
-
-* [[FileDialog]]
-
-* [[DebugOptionsDialog]]
-
-Restyling
+* [[ColorPickerDialog, FileDialog, DebugOptionsDialog]]
 
 * [[Restyling Through Code]]
 
 * [[Restyling Through JSON]]
-
-UI Editor
-
-* [[Using UI Editor]]
-
-* [[Saving and Loading UI]]
 
 Utility
 
@@ -75,7 +37,3 @@ Utility
 * [[Texture Atlas Framework and IRenderable]]
 
 * [[AssetResolver]]
-
-Rest
-
-* [[Adding Reference to Myra]]
