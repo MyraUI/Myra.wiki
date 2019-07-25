@@ -1,4 +1,4 @@
-1. Create MonoGame/FNA/Xenko project.
+1. Create MonoGame/FNA project.
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Add following field in the Game class:
   ```c#
@@ -72,31 +72,14 @@
   _host = new Desktop();
   _host.Widgets.Add(grid);
   ```
-6. Add following code to the Draw method for MonoGame/FNA project:
+6. Add following code to the Draw method:
   ```c#
   GraphicsDevice.Clear(Color.Black);
 
   _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
     GraphicsDevice.PresentationParameters.BackBufferHeight);
   _host.Render();
-  ```
+ ```
 
-  Or following code for Xenko:
-  ```c#
-  // Clear screen
-  GraphicsContext.CommandList.Clear(GraphicsDevice.Presenter.BackBuffer, Color.Black);
-  GraphicsContext.CommandList.Clear(GraphicsDevice.Presenter.DepthStencilBuffer, 
-    DepthStencilClearOptions.DepthBuffer | DepthStencilClearOptions.Stencil);
-
-  // Set render target
-  GraphicsContext.CommandList.SetRenderTargetAndViewport(
-    GraphicsDevice.Presenter.DepthStencilBuffer, 
-    GraphicsDevice.Presenter.BackBuffer);
-
-  _host.Bounds = new Rectangle(0, 0, GraphicsDevice.Presenter.BackBuffer.ViewWidth, 
-    GraphicsDevice.Presenter.BackBuffer.ViewHeight);
-  _host.Render();
-  ```
- 
 It would result in following:
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/images/QuickStart.gif)
