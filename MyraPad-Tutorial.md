@@ -4,7 +4,7 @@
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial1.png)
 
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
-5. Unpack Myra binary release and run Myra.UIEditor.exe
+5. Unpack Myra binary release and run MyraPad.exe
 6. Make simple main menu screen UI and save/export it into the "UI" folder as it is demonstrated in this video:
 https://www.youtube.com/watch?v=v6Y5744dAKw
 
