@@ -5,6 +5,20 @@
 
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
 5. Unpack Myra binary release and run MyraPad.exe
+6. Copy/paste following xml in the MyraPad:
+```xml
+<Project>
+  <Panel>
+    <TextBlock Text="My Game" TextColor="#84ADB7FF" HorizontalAlignment="Center" />
+    <VerticalMenu HorizontalAlignment="Center" VerticalAlignment="Center" >
+      <MenuItem Id="_menuItemStartNewGame" Text="Start New Game" />
+      <MenuItem Id="_menuItemOptions" Text="Options" />
+      <MenuItem Id="_menuItemQuit" Text="Quit" />
+    </VerticalMenu>
+    <TextBlock Text="Version 0.8" TextColor="#FFA500FF" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
+  </Panel>
+</Project>
+```
 6. Make simple main menu screen UI and save/export it into the "UI" folder as it is demonstrated in this video:
 https://www.youtube.com/watch?v=v6Y5744dAKw
 
