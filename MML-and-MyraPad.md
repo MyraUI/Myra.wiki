@@ -36,7 +36,7 @@ string data = File.ReadAllText(filePath);
 Project project = Project.LoadFromXml(data);
 ```
 
-And folloing code saves it:
+And following code saves it:
 ```c#
 string data = project.Save();
 File.WriteAllText(filePath, data);
