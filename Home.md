@@ -1,12 +1,12 @@
 ## Documentation
 
-* [[Adding Reference to Myra]]
+[[Adding Reference to Myra]]
 
-* [[Quick Start Tutorial]]
+[[Quick Start Tutorial]]
 
-* [[MML and MyraPad]]
+[[MML and MyraPad]]
 
-* [[Basic Layout and Panel]]
+[[Basic Layout and Panel]]
 
 * [[Grid Layout]]
 
