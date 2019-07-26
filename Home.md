@@ -6,8 +6,6 @@
 
 * [[MML and MyraPad]]
 
-* [[MyraPad Tutorial]]
-
 * [[Basic Layout]]
 
 * [[Grid Layout]]
