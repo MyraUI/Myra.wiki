@@ -26,3 +26,7 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
   </Grid>
 </Project>
 ```
+
+# MyraPad
+MyraPad is MML based UI designer. It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from the latest  release at https://github.com/rds1983/Myra/releases.
+
