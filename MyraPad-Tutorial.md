@@ -16,7 +16,7 @@ https://youtu.be/0WjZfksKfj8
 
 8. Add following fields in the Game class:
   ```c#
-  private Desktop _host;
+  private Desktop _destkop;
   private MainMenu _mainMenu;
   ```
 9. Add following code to the constructor to make the mouse cursor visible:
@@ -28,13 +28,13 @@ https://youtu.be/0WjZfksKfj8
   MyraEnvironment.Game = this;
 
   _mainMenu = new MainMenu();
-  _host = new Desktop();
-  _host.Widgets.Add(_mainMenu);
+  _destkop = new Desktop();
+  _destkop.Widgets.Add(_mainMenu);
 
   _mainMenu._menuItemStartNewGame.Selected += (s, a) =>
   {
     var messageBox = Dialog.CreateMessageBox("Main Menu", "Start New Game");
-    messageBox.ShowModal(_host);
+    messageBox.ShowModal(_destkop);
   };
 
   _mainMenu._menuItemQuit.Selected += (s, a) => { Exit(); };
@@ -43,8 +43,8 @@ https://youtu.be/0WjZfksKfj8
   ```c#
   GraphicsDevice.Clear(Color.Black);
 
-  _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, GraphicsDevice.PresentationParameters.BackBufferHeight);
-  _host.Render();
+  _destkop.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, GraphicsDevice.PresentationParameters.BackBufferHeight);
+  _destkop.Render();
   ```
 
 It would result in following:
