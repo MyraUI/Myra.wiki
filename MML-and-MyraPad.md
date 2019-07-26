@@ -27,12 +27,26 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 </Project>
 ```
 
+".xml" is preferred extension for files with MML.
+
+# Saving and Loading MML
+Following code loads Project from MML:
+```c#
+  string data = File.ReadAllText(filePath);
+  Project project = Project.LoadFromXml(data);
+```
+
+And folloing code saves it:
+```c#
+  string data = project.Save();
+  File.WriteAllText(filePath, data);
+```
+
 # MyraPad
-MyraPad is MML based UI designer. It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from the latest  release at https://github.com/rds1983/Myra/releases.
+MyraPad is WYSIWYG MML based UI designer. It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from the latest  release at https://github.com/rds1983/Myra/releases.
 
 Following video demonstrates creation of simple main menu project in MyraPad:
 https://youtu.be/oC_FCo2AbIs
 
-  _**Note**. First of all we added Panel(which is simple container) as root. Then we added TextBlock and VerticalMenu with three items.
 
 
