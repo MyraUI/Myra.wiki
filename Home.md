@@ -4,6 +4,8 @@
 
 * [[Quick Start Tutorial]]
 
+* [[MML and MyraPad]]
+
 * [[MyraPad Tutorial]]
 
 * [[Basic Layout]]
