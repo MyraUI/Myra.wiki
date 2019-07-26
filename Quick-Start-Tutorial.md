@@ -2,7 +2,7 @@
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
 3. Add following field in the Game class:
   ```c#
-  private Desktop _host;
+  private Desktop _desktop;
   ```
 4. Add following code to the constructor to make the mouse cursor visible:
   ```c#
@@ -53,7 +53,7 @@
   button.Down += (s, a) =>
   {
 	var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-	messageBox.ShowModal(_host);
+	messageBox.ShowModal(_destkop);
   };
 
   grid.Widgets.Add(button);
@@ -69,16 +69,16 @@
   grid.Widgets.Add(spinButton);
 
   // Add it to the desktop
-  _host = new Desktop();
-  _host.Widgets.Add(grid);
+  _desktop = new Desktop();
+  _desktop.Widgets.Add(grid);
   ```
 6. Add following code to the Draw method:
   ```c#
   GraphicsDevice.Clear(Color.Black);
 
-  _host.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
+  _destkop.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
     GraphicsDevice.PresentationParameters.BackBufferHeight);
-  _host.Render();
+  _destkop.Render();
  ```
 
 It would result in following:
