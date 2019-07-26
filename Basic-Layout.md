@@ -1,4 +1,4 @@
-Every widget in the Myra is derived from the Widget class. And it has following properties related to the layout:
+Every widget has following properties related to the layout:
 
 Name|Type|Default|Description
 ----|----|-------|-----------
@@ -8,3 +8,4 @@ HorizontalAlignment/VerticalAlignment|enum|Depends on a widget, it's either Stre
 PaddingLeft/PaddingTop PaddingBottom/PaddingRight|int|0|Padding
 GridPositionX/GridPositionY|int|0|Position in the grid *
 GridSpanX/GridSpanY|int|1|Span in the grid *
+
