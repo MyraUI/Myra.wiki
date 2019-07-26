@@ -8,32 +8,26 @@
 
 [[Basic Layout and Panel]]
 
-* [[Grid Layout]]
+[[Grid Layout]]
 
-* [[SplitPane]]
+[[SplitPane]]
 
-* [[ScrollPane]]
+[[ScrollPane]]
 
-* [[Window, Dialog]]
+[[Window, Dialog]]
 
-* [[Menu]]
+[[Menu]]
 
-* [[Tree]]
+[[Tree]]
 
-* [[PropertyGrid]]
+[[ColorPickerDialog, FileDialog, DebugOptionsDialog]]
 
-* [[ColorPickerDialog, FileDialog, DebugOptionsDialog]]
+[[Restyling Through Code]]
 
-* [[Restyling Through Code]]
+[[Restyling Through JSON]]
 
-* [[Restyling Through JSON]]
+[[Creating SpriteFont from AngelCode FNT]]
 
-Utility
+[[Texture Atlas Framework and IRenderable]]
 
-* [[FormattedText]]
-
-* [[Creating SpriteFont from AngelCode FNT]]
-
-* [[Texture Atlas Framework and IRenderable]]
-
-* [[AssetResolver]]
+[[AssetResolver]]
