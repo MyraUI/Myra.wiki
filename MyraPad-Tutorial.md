@@ -31,13 +31,13 @@ https://youtu.be/0WjZfksKfj8
   _desktop = new Desktop();
   _desktop.Widgets.Add(_mainMenu);
 
-  _mainMenu._menuItemStartNewGame.Selected += (s, a) =>
+  _mainMenu._menuStartNewGame.Selected += (s, a) =>
   {
     var messageBox = Dialog.CreateMessageBox("Main Menu", "Start New Game");
     messageBox.ShowModal(_desktop);
   };
 
-  _mainMenu._menuItemQuit.Selected += (s, a) => { Exit(); };
+  _mainMenu._menuQuit.Selected += (s, a) => { Exit(); };
   ```
 11. Add following code to the Draw method:
   ```c#
