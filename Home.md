@@ -4,7 +4,7 @@
 
 * [[Quick Start Tutorial]]
 
-* [[UI Editor Tutorial]]
+* [[MyraPad Tutorial]]
 
 * [[Basic Layout]]
 
