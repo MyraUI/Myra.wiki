@@ -4,13 +4,13 @@
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial1.png)
 
 4. Download latest Myra binary release(Myra.v.v.v.v.zip) from here: https://github.com/rds1983/Myra/releases
-5. Unpack Myra binary release and run Myra.UIEditor.exe
+5. Unpack Myra binary release and run MyraPad.exe
 6. Make simple main menu screen UI and save/export it into the "UI" folder as it is demonstrated in this video:
-https://www.youtube.com/watch?v=v6Y5744dAKw
+https://youtu.be/0WjZfksKfj8
 
   _**Note**. First of all we added Panel(which is simple container) as root. Then we added TextBlock and VerticalMenu with three items. Notice that we have assigned ids of some widgets. Those widgets will be exported as class fields. In the end we saved the project and exported it as CS.
 
-7. Now "UI" folder should contain 3 new files: mainMenu.ui, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
+7. Now "UI" folder should contain 3 new files: MainMenu.xml, MainMenu.cs and MainMenu.Generated.cs. Add last two to the project. So the project structure would look following:
 
 ![](https://raw.githubusercontent.com/rds1983/Myra/master/images/ThoroughTutorial2.png)
 
