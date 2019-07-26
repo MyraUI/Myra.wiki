@@ -32,14 +32,14 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 # Saving and Loading MML
 Following code loads Project from MML:
 ```c#
-  string data = File.ReadAllText(filePath);
-  Project project = Project.LoadFromXml(data);
+string data = File.ReadAllText(filePath);
+Project project = Project.LoadFromXml(data);
 ```
 
 And folloing code saves it:
 ```c#
-  string data = project.Save();
-  File.WriteAllText(filePath, data);
+string data = project.Save();
+File.WriteAllText(filePath, data);
 ```
 
 # MyraPad
