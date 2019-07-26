@@ -6,7 +6,7 @@
 
 * [[MML and MyraPad]]
 
-* [[Basic Layout]]
+* [[Basic Layout and Panel]]
 
 * [[Grid Layout]]
 
