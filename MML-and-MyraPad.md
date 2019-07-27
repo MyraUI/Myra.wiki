@@ -50,7 +50,7 @@ MyraPad is WYSIWYG MML based UI designer.
 It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from the latest  release at https://github.com/rds1983/Myra/releases.
 
 Following video demonstrates creation of simple main menu project in MyraPad:
-https://youtu.be/oC_FCo2AbIs
+https://youtu.be/NZUCq2RMgZU
 
 It creates UI with the following MML:
 ```xml
