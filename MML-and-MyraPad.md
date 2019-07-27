@@ -63,15 +63,15 @@ It creates UI with the following MML:
   </Panel>
 </Project>
 ```
-  _**Note**. MyraPad itself is made with Myra.
+  **Note**. MyraPad itself is made with Myra.
 
 # Export To C#
 Following video demonstrates MyraPad Export to C#:
 https://youtu.be/1j6fU6v5dwA
 
-  _**Note**. Notice that export setting had been saved in the project in the newly appeared tag **ExportOptions**. Thus it wouldn't be required to enter it again.
+  **Note**. Notice that export setting had been saved in the project in the newly appeared tag **ExportOptions**. Thus it wouldn't be required to enter it again.
 
-That procedure produced two files: MainMenu.cs and MenuMenu.Generated.cs. Now if export would be rerun, only MainMenu.Generated.cs would be rewritten. So it is safe to add any user code to MainMenu.cs
+That procedure created two files: MainMenu.cs and MenuMenu.Generated.cs. Now if export would be rerun, only MainMenu.Generated.cs would be rewritten. So it is safe to add any user code to MainMenu.cs
 
 Let's take a look at contents of produced files.
 
@@ -141,4 +141,14 @@ namespace MyraPadTest.UI
 }
 ```
 
-  _**Note**. Tags with id(all **MenuItem**) had been exported as class fields.
+Notice that tags with id(all **MenuItem**) had been exported as class fields. Thus it's possible to work with it from code.
+I.e. if we update the MainMenu constructor with the following code:
+```c#
+public MainMenu()
+{
+  BuildUI();
+  _menuQuit.Selected += (s, a) => { Exit(); };
+}
+```
+
+Then the app would quit when 'Quit' menu item is clicked.
