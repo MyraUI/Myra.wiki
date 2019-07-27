@@ -1,5 +1,5 @@
 ### Overview
-Myra has simple texture atlas framework. This entry describes it in detail.
+This entry describes in detail how Myra deals with images.
 ### IRenderable
 [IRenderable](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IRenderable.cs) reprents something with size that can draw itself in the specified rectangle with the specified color. Many widgets properties such as Widget.Background or Image.Renderable have IRenderable type.
 ### TextureRegion
