@@ -50,6 +50,23 @@ It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from t
 Following video demonstrates creation of simple main menu project in MyraPad:
 https://youtu.be/oC_FCo2AbIs
 
+It creates UI with the following MML:
+```xml
+<Project>
+  <Panel>
+    <TextBlock Text="My Awesome Game" TextColor="#FFA500FF" HorizontalAlignment="Center" />
+    <VerticalMenu HorizontalAlignment="Center" VerticalAlignment="Center" >
+      <MenuItem Id="_menuStartNewGame" Text="Start New Game" />
+      <MenuItem Id="_menuOptions" Text="Options" />
+      <MenuItem Id="_menuQuit" Text="Quit" />
+    </VerticalMenu>
+  </Panel>
+</Project>
+```
+  _**Note**. MyraPad itself is made with Myra.
 
+# Export To C#
+Following video demonstrates MyraPad's Export to C#:
+https://youtu.be/1j6fU6v5dwA
 
 
