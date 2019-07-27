@@ -44,7 +44,7 @@ File.WriteAllText(filePath, data);
 
 # MyraPad
 MyraPad is WYSIWYG MML based UI designer. 
-![](/images/MyraPad.png)
+![](https://raw.githubusercontent.com/rds1983/Myra/master/images/MyraPad.png)
 
 It is included in the Myra binary distribution, which is Myra.v.v.v.v.zip from the latest  release at https://github.com/rds1983/Myra/releases.
 
