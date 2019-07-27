@@ -6,6 +6,8 @@
 
 [[MML and MyraPad]]
 
+[[Images]]
+
 [[Basic Layout and Panel]]
 
 [[Grid Layout]]
@@ -27,7 +29,5 @@
 [[Restyling Through JSON]]
 
 [[Creating SpriteFont from AngelCode FNT]]
-
-[[Texture Atlas Framework and IRenderable]]
 
 [[AssetResolver]]
