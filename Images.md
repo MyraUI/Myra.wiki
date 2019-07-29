@@ -1,7 +1,11 @@
 ### Overview
 This entry describes in detail how Myra deals with images.
+
 ### IRenderable
-[IRenderable](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IRenderable.cs) reprents something with size that can draw itself in the specified rectangle with the specified color. Many widgets properties such as Widget.Background or Image.Renderable have IRenderable type.
+[IRenderable](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IRenderable.cs) represents something with size that can draw itself in the specified rectangle with the specified color. Many widgets properties such as Widget.Background or Image.Renderable have IRenderable type.
+
+Myra provides 3 IRenderable implementation: TextureRegion, NinePatchRegion and ColoredRegion.
+
 ### TextureRegion
 [TextureRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IRenderable. Therefore following code will work:
 ```c#
@@ -11,7 +15,7 @@ widget.Background = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 Also following:
 ```c#
 // If 2nd parameter is omitted, then TextureRegion covers the whole texture
-widget.Background = new TextureRegion(texture);
+image.Renderable = new TextureRegion(texture);
 ```
 ### NinePatchRegion
 [NinePatchRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. It could be used following way:
@@ -28,7 +32,7 @@ widget.Background = new ColoredRegion(textureRegion, Color.Blue);
 ```
 And following
 ```c#
-widget.Background = new ColoredRegion(ninePatchRegion, Color.Red);
+image.Renderable = new ColoredRegion(ninePatchRegion, Color.Red);
 ```
 Myra default assets contain white TextureRegion. It could be used if one needs to make solid renderable filled with specified color. I.e. following code will make widget's background violet:
 ```c#
@@ -39,3 +43,5 @@ widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
 It could be saved to/load from a json.
 
 Following is example of such json: [default_ui_skin_atlas.json](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.json)
+
+It's structure is quite straightforward. Only thing worthy to mention is that "type" equals "0" means ordinary TextureRegion, whi;e "type" equals "1" means NinePatchRegion.
