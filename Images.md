@@ -47,7 +47,7 @@ It's structure is quite straightforward. Only thing worthy to mention is that "t
 
 Following code loads it from json:
 ```c#
-// Json is string with 
+// 'json' is string
 TextureRegionAtlas spriteSheet = TextureRegionAtlas.FromJson(json, UIBitmap);
 ```
 
