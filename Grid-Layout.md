@@ -21,7 +21,7 @@ I.e. following MML describes simple 2x2 grid with 8 pixels spacing beetween rows
   </Grid>
 </Project>
 ```
-This MML would render following:
+It would result in following:
 
 [[images/Grid1.png]]
 
