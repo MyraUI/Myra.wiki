@@ -12,22 +12,12 @@
 
 [[Grid Layout]]
 
-[[SplitPane]]
-
 [[ScrollPane]]
 
-[[Window, Dialog]]
-
-[[Menu]]
-
-[[Tree]]
-
-[[ColorPickerDialog, FileDialog, DebugOptionsDialog]]
+[[Windows and Dialogs]]
 
 [[Restyling Through Code]]
 
 [[Restyling Through JSON]]
 
-[[Creating SpriteFont from AngelCode FNT]]
-
-[[AssetResolver]]
+[[Utilities]]
