@@ -12,6 +12,8 @@
 
 [[Grid Layout]]
 
+[[Buttons]]
+
 [[ScrollPane]]
 
 [[Windows and Dialogs]]
