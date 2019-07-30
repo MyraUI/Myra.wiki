@@ -26,6 +26,7 @@
   // TextBlock
   var helloWorld = new TextBlock
   {
+        Id = "label",
 	Text = "Hello, World!"
   };
   grid.Widgets.Add(helloWorld);
