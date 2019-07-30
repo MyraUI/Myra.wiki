@@ -25,6 +25,8 @@ It would result in following:
 
 [[images/Grid1.png]]
 
+*Note.* There are white lines separating cells, because "ShowGridLines" is set to "True". It's useful property to debug the grid behavior.
+
 # Proportion Types
 Grid.Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
 
@@ -60,11 +62,8 @@ The following MML demonstrates different proportion types:
   </Grid>
 </Project>
 ```
-This code would render following:
+It would result in following:
 
 [[images/Grid2.png]]
 
-*Note.* First column uses default proportion type(Auto). Second column width is 200 pixels. Third column will occupy rest of available space.
-
-First row will take 1/3 of available height
-
+*Note.* 
