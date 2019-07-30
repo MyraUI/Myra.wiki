@@ -3,42 +3,25 @@ Grid is a container. It partitions the available space into cells and places the
 
 Every child Widget should also explicity specify which cell(s) it would occupy by setting properties GridPositionX, GridPositionY, GridSpanX and GridSpanY.
 
-I.e. following code will create simple 2x2 grid with 8 pixels spacing beetween rows and columns, then populate with 3 child widgets:
-```c#
-var grid = new Grid()
-{
-	ColumnSpacing = 8,
-	RowSpacing = 8,
-	ShowGridLines = true
-};
-
-grid.ColumnsProportions.Add(new Grid.Proportion());
-grid.ColumnsProportions.Add(new Grid.Proportion());
-grid.RowsProportions.Add(new Grid.Proportion());
-grid.RowsProportions.Add(new Grid.Proportion());
-
-var button1 = new TextButton
-{
-	Text = "Label"
-};
-grid.Widgets.Add(button1);
-
-var button2 = new TextButton
-{
-	Text = "Long label",
-	GridPositionX = 1
-};
-grid.Widgets.Add(button2);
-
-var button3 = new TextButton
-{
-	Text = "Very long label",
-	GridPositionY = 1,
-	GridSpanX = 2
-};
-grid.Widgets.Add(button3);
+I.e. following MML describes simple 2x2 grid with 8 pixels spacing beetween rows and columns, and 3 child widgets:
+```xml
+<Project>
+  <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8" >
+    <ColumnsProportions>
+      <Proportion/>
+      <Proportion/>
+    </ColumnsProportions>
+    <RowsProportions>
+      <Proportion/>
+      <Proportion/>
+    </RowsProportions>
+    <TextButton Text="Button" />
+    <TextButton Text="Long Button" GridColumn="1" />
+    <TextButton Text="Very Long Button" GridRow="1" GridColumnSpan="2" />
+  </Grid>
+</Project>
 ```
-This code would render following:
+This MML would render following:
 
 [[images/Grid1.png]]
 
