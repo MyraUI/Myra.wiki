@@ -14,6 +14,7 @@ GridSpanX/GridSpanY|int|1|Span in the grid
 
 # Panel
 Panel is simple container. Following MML demonstrates usage of layout properties with it:
+```c#
 <Project>
   <Panel>
     <TextBlock Text="Positioned Text" Left="50" Top="100" />
