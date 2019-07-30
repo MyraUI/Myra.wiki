@@ -1,3 +1,4 @@
+# Layout Properties
 Every widget has following properties related to the layout:
 
 Name|Type|Default|Description
@@ -11,16 +12,15 @@ GridSpanX/GridSpanY|int|1|Span in the grid
 
   _**Note**. Properties which names start with 'Grid' are used only in the Grid container.
 
-The most simple container is Panel. Following MML demonstrates usage of layout properties with it:
+# Panel
+Panel is simple container. Following MML demonstrates usage of layout properties with it:
 ```xml
 <Project>
   <Panel>
-    <TextBlock Text="My Awesome Game" TextColor="#FFA500FF" HorizontalAlignment="Center" />
-    <VerticalMenu HorizontalAlignment="Center" VerticalAlignment="Center" >
-      <MenuItem Id="_menuStartNewGame" Text="Start New Game" />
-      <MenuItem Id="_menuOptions" Text="Options" />
-      <MenuItem Id="_menuQuit" Text="Quit" />
-    </VerticalMenu>
+    <TextBlock Text="Positioned Text" Left="50" Top="100" />
+    <TextButton Text="Padded Centered Button" PaddingLeft="8" PaddingRight="8" PaddingTop="8" PaddingBottom="8" HorizontalAlignment="Center" VerticalAlignment="Center" />
+    <TextBlock Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
+    <TextButton Text="Fixed Size Button" Width="150" Height="40" PaddingRight="1" />
   </Panel>
 </Project>
 ```
