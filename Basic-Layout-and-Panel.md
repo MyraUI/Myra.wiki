@@ -10,7 +10,7 @@ PaddingLeft/PaddingTop PaddingBottom/PaddingRight|int|0|Padding
 GridPositionX/GridPositionY|int|0|Position in the grid
 GridSpanX/GridSpanY|int|1|Span in the grid
 
-  _**Note**. Properties which names start with 'Grid' are used only in the Grid container.
+**Note**. Properties which names start with 'Grid' are used only in the Grid container.
 
 # Panel
 Panel is simple container. Following MML demonstrates usage of layout properties with it:
