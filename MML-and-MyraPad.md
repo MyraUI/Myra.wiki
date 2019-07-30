@@ -69,7 +69,7 @@ It creates UI with the following MML:
   **Note**. MyraPad itself is made with Myra.
 
 # Export To C#
-Following video demonstrates MyraPad Export to C#:
+MyraPad can export projects to C#:
 https://youtu.be/94bPYKw4cAI
 
   **Note**. Notice that export setting had been saved in the project in the newly appeared tag **ExportOptions**. Thus it wouldn't be required to enter it again.
