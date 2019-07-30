@@ -24,3 +24,5 @@ Panel is simple container. Following MML demonstrates usage of layout properties
   </Panel>
 </Project>
 ```
+
+[[images/Panel.png]]
