@@ -1,7 +1,5 @@
 # MML
-Despite possibility to create any Myra UI in C#, it is recommended to use MML(Myra Markup Language). 
-
-MML is XML based declarative language to describe Myra UI configurations.
+MML(Myra Markup Language) is XML based declarative language to describe UI.
 
 I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 ```xml
