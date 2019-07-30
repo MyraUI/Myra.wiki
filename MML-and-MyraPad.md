@@ -15,7 +15,7 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
       <Proportion/>
       <Proportion/>
     </RowsProportions>
-    <TextBlock Text="Hello, World!" />
+    <TextBlock Id="label" Text="Hello, World!" />
     <ComboBox GridColumn="1" >
       <ListItem Text="Red" Color="#FF0000FF" />
       <ListItem Text="Green" Color="#008000FF" />
@@ -29,7 +29,6 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 
 ".xml" is preferred extension for files with MML.
 
-# Saving and Loading MML
 Following code loads Project from MML:
 ```c#
 string data = File.ReadAllText(filePath);
@@ -40,6 +39,10 @@ And following code saves it:
 ```c#
 string data = project.Save();
 File.WriteAllText(filePath, data);
+```
+Following code could be used to obtain reference to the element by id:
+```c#
+TextBlock label = (TextBlock) project.Root.FindWidgetById("label");
 ```
 
 # MyraPad
