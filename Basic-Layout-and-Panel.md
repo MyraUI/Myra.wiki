@@ -14,13 +14,12 @@ GridSpanX/GridSpanY|int|1|Span in the grid
 
 # Panel
 Panel is simple container. Following MML demonstrates usage of layout properties with it:
-```xml
 <Project>
   <Panel>
     <TextBlock Text="Positioned Text" Left="50" Top="100" />
     <TextButton Text="Padded Centered Button" PaddingLeft="8" PaddingRight="8" PaddingTop="8" PaddingBottom="8" HorizontalAlignment="Center" VerticalAlignment="Center" />
     <TextBlock Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
-    <TextButton Text="Fixed Size Button" Width="150" Height="40" PaddingRight="1" />
+    <TextButton Text="Fixed Size Button" Width="110" Height="80" PaddingRight="1" />
   </Panel>
 </Project>
 ```
