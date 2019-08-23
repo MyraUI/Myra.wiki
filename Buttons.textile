@@ -2,7 +2,7 @@ This is how to create a button:
 <br>
 <pre><code>
 //Create button
-var button = new Button
+var button = new TextButton
 {
   GridPositionX = 0,
   GridPositionY = 1,
@@ -14,9 +14,9 @@ var button = new Button
 You can create click event by doing this:
 <pre><code>
 //Button event
-button.Down += (s, a) =>
+button.MouseDown += (s, a) =>
 {
   var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-  messageBox.ShowModal(_host);
+  messageBox.ShowModal(_desktop);
 };
 </code></pre>
