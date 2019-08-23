@@ -44,17 +44,17 @@
   grid.Widgets.Add(combo);
 
   // Button
-  var button = new Button
+  var button = new TextButton
   {
 	GridColumn = 0,
 	GridRow = 1,
 	Text = "Show"
   };
 
-  button.Down += (s, a) =>
+  button.MouseDown += (s, a) =>
   {
 	var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-	messageBox.ShowModal(_destkop);
+	messageBox.ShowModal(_desktop);
   };
 
   grid.Widgets.Add(button);
@@ -77,9 +77,9 @@
   ```c#
   GraphicsDevice.Clear(Color.Black);
 
-  _destkop.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
+  _desktop.Bounds = new Rectangle(0, 0, GraphicsDevice.PresentationParameters.BackBufferWidth, 
     GraphicsDevice.PresentationParameters.BackBufferHeight);
-  _destkop.Render();
+  _desktop.Render();
  ```
 
 It would result in following:
