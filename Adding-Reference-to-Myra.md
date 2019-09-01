@@ -3,6 +3,8 @@ There are two ways of referencing Myra in the project:
 2. As submodule:
     
     a. `git submodule add https://github.com/rds1983/Myra.git`
+
+    b. `git submodule update --init --recursive`
     
     b. Copy SolutionDefines.targets from Myra/build/MonoGame(or Myra/build/FNA) to your solution folder.
 
