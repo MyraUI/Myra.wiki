@@ -6,8 +6,8 @@ There are two ways of referencing Myra in the project:
 
     b. `git submodule update --init --recursive`
     
-    b. Copy SolutionDefines.targets from Myra/build/MonoGame(or Myra/build/FNA) to your solution folder.
+    c. Copy SolutionDefines.targets from Myra/build/MonoGame(or Myra/build/FNA) to your solution folder.
 
       * If FNA is used, SolutionDefines.targets needs to be edited and FNAProj variable should be updated to the location of FNA.csproj next to the Myra location.
     
-    c. Add Myra/src/Myra/Myra.csproj to the solution.
+    d. Add Myra/src/Myra/Myra.csproj to the solution.
