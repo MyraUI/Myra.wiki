@@ -41,17 +41,17 @@ widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
 ### TextureRegionAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
 
-It could be serialized to json with following look: [default_ui_skin_atlas.json](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.json)
+It could be serialized to xml with following look: [default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml)
 
 It's structure is quite straightforward. Only thing worthy to mention is that "type" equals "0" means ordinary TextureRegion, while "type" equals "1" means NinePatchRegion.
 
-Following code loads it from json:
+Following code loads it from xml:
 ```c#
-// 'json' is string
-TextureRegionAtlas spriteSheet = TextureRegionAtlas.FromJson(json, UIBitmap);
+// 'xml' is string
+TextureRegionAtlas spriteSheet = TextureRegionAtlas.FromXml(xml, UIBitmap);
 ```
 
-And following code saves it to json:
+And following code saves it to xml:
 ```c#
-string json = spriteSheet.ToJson();
+string xml = spriteSheet.ToXml();
 ```
