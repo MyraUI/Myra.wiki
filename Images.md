@@ -43,8 +43,6 @@ widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
 
 It could be serialized to xml with following look: [default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml)
 
-It's structure is quite straightforward. Only thing worthy to mention is that "type" equals "0" means ordinary TextureRegion, while "type" equals "1" means NinePatchRegion.
-
 Following code loads it from xml:
 ```c#
 // 'xml' is string
