@@ -20,6 +20,6 @@
 
 [[Restyling Through Code]]
 
-[[Restyling Through JSON]]
+[[Restyling Through XML]]
 
 [[Utilities]]
