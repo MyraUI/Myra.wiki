@@ -1,6 +1,6 @@
 This is how to create a button:
 ```c#
-//Create button
+// Create button
 var button = new TextButton
 {
   GridPositionX = 0,
