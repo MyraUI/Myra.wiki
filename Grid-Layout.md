@@ -169,4 +169,4 @@ It would result in following:
 
 [[images/Grid2.png]]
 
-*Note*. We have set Left/Top/HorizontalAlignment/VerticalAlignment in the child widgets, hovewer their behavior is different than in the [Panel](Basic Layout and Panel) container. In Panel those properties applied relative to the whole container, while in the grid it is applied to the widget's cell.
+*Note*. We have set Left/Top/HorizontalAlignment/VerticalAlignment in the child widgets, hovewer their behavior is different than in the [Panel](Basic-Layout-and-Panel) container. In Panel those properties applied relative to the whole container, while in the grid it is applied to the widget's cell.
