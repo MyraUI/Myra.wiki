@@ -1,6 +1,5 @@
 This is how to create a button:
-<br>
-<pre><code>
+```c#
 //Create button
 var button = new TextButton
 {
@@ -8,15 +7,14 @@ var button = new TextButton
   GridPositionY = 1,
   Text = "Show"
 };
-</code></pre>
+```
 
-<br>
 You can create click event by doing this:
-<pre><code>
-//Button event
-button.MouseDown += (s, a) =>
+```c#
+// Button event
+button.TouchDown += (s, a) =>
 {
   var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
   messageBox.ShowModal(_desktop);
 };
-</code></pre>
+```
