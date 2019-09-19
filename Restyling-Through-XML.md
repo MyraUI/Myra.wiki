@@ -8,7 +8,7 @@ It has following signature:
         Func<string, SpriteFont> fontGetter);
 ```
 
-`stylesheetXml` is string, containing stylesheet XML data. Following link is example of such data(default Myra UI stylesheet): https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml
+`stylesheetXml` is string, containing stylesheet XML. Following link is example of such XML(default Myra UI stylesheet): https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml
  
 `textureGetter` and `fontGetter` are methods, returning correspondengly [images](Images) and fonts by their ids.
 
