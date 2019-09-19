@@ -3,7 +3,40 @@ Grid is a container. It partitions the available space into cells and places the
 
 Every child Widget should also explicity specify which cell(s) it would occupy by setting properties GridColumn, GridRow, GridColumnSpan and GridRowSpan.
 
-I.e. following MML describes simple 2x2 grid with 8 pixels spacing beetween rows and columns, and 3 child widgets:
+I.e. following code describes simple 2x2 grid with 8 pixels spacing beetween rows and columns, and 3 child widgets:
+```c#
+    // Create grid
+    var grid = new Grid
+    {
+        ShowGridLines = true,
+        ColumnSpacing = 8,
+        RowSpacing = 8,
+    };
+
+    // Set partitioning configuration
+    grid.ColumnsProportions.Add(new Grid.Proportion());
+    grid.ColumnsProportions.Add(new Grid.Proportion());
+    grid.RowsProportions.Add(new Grid.Proportion());
+    grid.RowsProportions.Add(new Grid.Proportion());
+
+    // Add widgets
+    var button = new TextButton();
+    button.Text = "Button";
+    grid.Widgets.Add(button);
+
+    var longButton = new TextButton();
+    longButton.Text = "Long Button";
+    longButton.GridColumn = 1;
+    grid.Widgets.Add(longButton);
+
+    var veryLongButton = new TextButton();
+    veryLongButton.Text = "Very Long Button";
+    veryLongButton.GridRow = 1;
+    veryLongButton.GridColumnSpan = 2;
+    grid.Widgets.Add(veryLongButton);
+```
+
+It is equivalent to the [[MML]]:
 ```xml
 <Project>
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8" >
