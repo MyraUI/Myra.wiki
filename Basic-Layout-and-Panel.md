@@ -13,7 +13,41 @@ GridColumnSpan/GridRowSpan|int|1|Span in the grid
 **Note**. Properties which names start with 'Grid' are used only in the Grid container.
 
 # Panel
-Panel is simple container. Following MML demonstrates usage of layout properties with it:
+Panel is simple container. Following code demonstrates usage of layout properties with it:
+```C#
+    var panel = new Panel();
+    var textBlock1 = new TextBlock();
+    textBlock1.Text = "Positioned Text";
+    textBlock1.Left = 50;
+    textBlock1.Top = 100;
+    panel.Widgets.Add(textBlock1);
+
+    var textButton1 = new TextButton();
+    textButton1.Text = "Padded Centered Button";
+    textButton1.PaddingLeft = 8;
+    textButton1.PaddingRight = 8;
+    textButton1.PaddingTop = 8;
+    textButton1.PaddingBottom = 8;
+    textButton1.HorizontalAlignment = HorizontalAlignment.Center;
+    textButton1.VerticalAlignment = VerticalAlignment.Center;
+    panel.Widgets.Add(textButton1);
+
+    var textBlock2 = new TextBlock();
+    textBlock2.Text = "Right Bottom Text";
+    textBlock2.Left = -30;
+    textBlock2.Top = -20;
+    textBlock2.HorizontalAlignment = HorizontalAlignment.Right;
+    textBlock2.VerticalAlignment = VerticalAlignment.Bottom;
+    panel.Widgets.Add(textBlock2);
+
+    var textButton2 = new TextButton();
+    textButton2.Text = "Fixed Size Button";
+    textButton2.Width = 110;
+    textButton2.Height = 80;
+    panel.Widgets.Add(textButton2);
+```
+
+It is equivalent to the following [[MML]]:
 ```xml
 <Project>
   <Panel>
