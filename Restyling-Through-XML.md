@@ -1,5 +1,5 @@
 # Overview
-Static method `Stylesheet.LoadFromSource` loads a stylesheet. 
+Method `Stylesheet.LoadFromSource` loads a stylesheet. 
 
 It has following signature:
 ```c#
