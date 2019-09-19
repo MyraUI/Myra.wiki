@@ -70,7 +70,68 @@ Pixels|The column/row has fixed size in pixels specified by the Value property
 Part|The column/row size is calculated by following formula: size=(Value*availableSpace)/totalParts. Where availableSpace is space left after processing Auto and Pixels columns/rows. And totalParts is sum of all columns/rows' Value where Type is Part. totalParts could be explicity set by setting Grid.TotalColProportionPart/Grid.TotalRowProportionPart
 Fill|The column/row takes all unused space
 
-The following MML demonstrates different proportion types:
+The following code demonstrates different proportion types:
+```c#
+    // Create grid
+    var grid = new Grid
+    {
+        ShowGridLines = true,
+        ColumnSpacing = 8,
+        RowSpacing = 8,
+    };
+
+    // Set partitioning configuration
+    grid.ColumnsProportions.Add(new Grid.Proportion());
+    grid.ColumnsProportions.Add(new Grid.Proportion
+    {
+        Type = ProportionType.Pixels,
+        Value = 200,
+    });
+    grid.ColumnsProportions.Add(new Grid.Proportion
+    {
+        Type = ProportionType.Fill,
+    });
+    grid.RowsProportions.Add(new Grid.Proportion
+    {
+        Type = ProportionType.Part,
+    });
+    grid.RowsProportions.Add(new Grid.Proportion
+    {
+        Type = ProportionType.Part,
+        Value = 2,
+    });
+
+    // Add widgets
+    var button = new TextButton();
+    button.Text = "Button";
+    grid.Widgets.Add(button);
+
+    var longButton = new TextButton();
+    longButton.Text = "Long Button";
+    longButton.Width = 150;
+    longButton.GridColumn = 1;
+    grid.Widgets.Add(longButton);
+
+    var veryLongButton = new TextButton();
+    veryLongButton.Text = "Very Long Button";
+    veryLongButton.Left = -10;
+    veryLongButton.Top = -10;
+    veryLongButton.HorizontalAlignment = HorizontalAlignment.Right;
+    veryLongButton.VerticalAlignment = VerticalAlignment.Bottom;
+    veryLongButton.GridRow = 1;
+    veryLongButton.GridColumnSpan = 2;
+    grid.Widgets.Add(veryLongButton);
+
+    var longestButton = new TextButton();
+    longestButton.Text = "The Longest Button";
+    longestButton.HorizontalAlignment = HorizontalAlignment.Center;
+    longestButton.VerticalAlignment = VerticalAlignment.Center;
+    longestButton.GridColumn = 2;
+    longestButton.GridRow = 1;
+    grid.Widgets.Add(longestButton);
+```
+
+It is equivalent to [[MML]]:
 ```xml
 <Project>
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
