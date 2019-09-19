@@ -81,20 +81,29 @@ The following code demonstrates different proportion types:
     };
 
     // Set partitioning configuration
+    // First column uses default proportion type(Auto)
     grid.ColumnsProportions.Add(new Grid.Proportion());
+
+    // Second column width is 200 pixels
     grid.ColumnsProportions.Add(new Grid.Proportion
     {
         Type = ProportionType.Pixels,
         Value = 200,
     });
+
+    // Third column will occupy rest of available space
     grid.ColumnsProportions.Add(new Grid.Proportion
     {
         Type = ProportionType.Fill,
     });
+
+    // First row will take 1/3 of available height
     grid.RowsProportions.Add(new Grid.Proportion
     {
         Type = ProportionType.Part,
     });
+
+    // Second row will take 2/3 of available height
     grid.RowsProportions.Add(new Grid.Proportion
     {
         Type = ProportionType.Part,
