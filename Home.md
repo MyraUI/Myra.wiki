@@ -4,7 +4,9 @@
 
 [[Quick Start Tutorial]]
 
-[[MML and MyraPad]]
+[[MML]]
+
+[[MyraPad]]
 
 [[Images]]
 
