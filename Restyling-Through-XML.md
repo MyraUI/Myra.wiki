@@ -10,7 +10,7 @@ It has following signature:
 
 `stylesheetXml` is string, containing stylesheet XML data. Following link is example of such data(default Myra UI stylesheet): https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml
  
-`textureGetter` and `fontGetter` are methods, returning correspondengly images and fonts by their ids.
+`textureGetter` and `fontGetter` are methods, returning correspondengly [images](Images) and fonts by their ids.
 
 Following code sets loaded stylesheet as current:
 ```c#
