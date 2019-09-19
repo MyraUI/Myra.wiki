@@ -51,7 +51,7 @@
 	Text = "Show"
   };
 
-  button.MouseDown += (s, a) =>
+  button.Click += (s, a) =>
   {
 	var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
 	messageBox.ShowModal(_desktop);
