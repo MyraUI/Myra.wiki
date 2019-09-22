@@ -58,7 +58,7 @@ I.e. following code will make 2nd cell fill all available height:
 
     var textButton1 = new TextButton();
     textButton1.Text = "Second Button";
-    textButton1.VerticalAlignment = Myra.Graphics2D.UI.VerticalAlignment.Center;
+    textButton1.VerticalAlignment = VerticalAlignment.Center;
     verticalBox.Widgets.Add(textButton1);
 
     var checkBox1 = new CheckBox();
