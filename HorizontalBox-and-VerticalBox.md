@@ -34,6 +34,7 @@ It is equivalent to the following MML:
 It would result in following:
 
 [[images/Box1.png]]
+Note. There are white lines separating cells, because "ShowGridLines" is set to "True". It's useful property to debug the Box behavior.
 
 # Proportions
 It is possible to specify proportions for Box's cells same way as for [Grid](Grid-Layout#proportion-types).
