@@ -14,6 +14,8 @@
 
 [[Grid Layout]]
 
+[[HorizontalBox/VerticalBox]]
+
 [[Buttons]]
 
 [[ScrollPane]]
