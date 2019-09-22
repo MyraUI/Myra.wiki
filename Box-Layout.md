@@ -21,7 +21,7 @@ I.e. following code layouts 3 widgets:
 
     horizontalBox.Widgets.Add(checkBox1);
 ```
-It is equivalent to the following MML:
+It is equivalent to the following [[MML]]:
 ```xml
     <Project>
       <HorizontalBox ShowGridLines="True" Spacing="8">
@@ -65,7 +65,7 @@ I.e. following code will make 2nd cell fill all available height:
     checkBox1.Text = "Third Checkbox";
     verticalBox.Widgets.Add(checkBox1);
 ```
-It is equivalent to the following MML:
+It is equivalent to the following [[MML]]:
 ```xml
     <Project>
       <VerticalBox ShowGridLines="True" Spacing="8">
