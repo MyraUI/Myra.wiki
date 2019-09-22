@@ -1,5 +1,5 @@
 # Basics
-Grid is a container. It partitions the available space into cells and places the child widgets there. The partitioning configuration should be explicity set by creating Grid.Proportion objects, setting their properties and adding to either RowsProportions or ColumnsProportions property.
+Grid is a container. It partitions the available space into cells and places the child widgets there. The partitioning configuration should be explicity set by creating Proportion objects, setting their properties and adding to either RowsProportions or ColumnsProportions property.
 
 Every child Widget should also explicity specify which cell(s) it would occupy by setting properties GridColumn, GridRow, GridColumnSpan and GridRowSpan.
 
@@ -14,10 +14,10 @@ I.e. following code describes simple 2x2 grid with 8 pixels spacing beetween row
     };
 
     // Set partitioning configuration
-    grid.ColumnsProportions.Add(new Grid.Proportion());
-    grid.ColumnsProportions.Add(new Grid.Proportion());
-    grid.RowsProportions.Add(new Grid.Proportion());
-    grid.RowsProportions.Add(new Grid.Proportion());
+    grid.ColumnsProportions.Add(new Proportion());
+    grid.ColumnsProportions.Add(new Proportion());
+    grid.RowsProportions.Add(new Proportion());
+    grid.RowsProportions.Add(new Proportion());
 
     // Add widgets
     var button = new TextButton();
@@ -61,7 +61,7 @@ It would result in following:
 *Note.* There are white lines separating cells, because "ShowGridLines" is set to "True". It's useful property to debug the grid behavior.
 
 # Proportion Types
-Grid.Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
+Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
 
 Name|Description
 ----|-----------
@@ -82,29 +82,29 @@ The following code demonstrates different proportion types:
 
     // Set partitioning configuration
     // First column uses default proportion type(Auto)
-    grid.ColumnsProportions.Add(new Grid.Proportion());
+    grid.ColumnsProportions.Add(new Proportion());
 
     // Second column width is 200 pixels
-    grid.ColumnsProportions.Add(new Grid.Proportion
+    grid.ColumnsProportions.Add(new Proportion
     {
         Type = ProportionType.Pixels,
         Value = 200,
     });
 
     // Third column will occupy rest of available space
-    grid.ColumnsProportions.Add(new Grid.Proportion
+    grid.ColumnsProportions.Add(new Proportion
     {
         Type = ProportionType.Fill,
     });
 
     // First row will take 1/3 of available height
-    grid.RowsProportions.Add(new Grid.Proportion
+    grid.RowsProportions.Add(new Proportion
     {
         Type = ProportionType.Part,
     });
 
     // Second row will take 2/3 of available height
-    grid.RowsProportions.Add(new Grid.Proportion
+    grid.RowsProportions.Add(new Proportion
     {
         Type = ProportionType.Part,
         Value = 2,
