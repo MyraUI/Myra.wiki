@@ -12,9 +12,9 @@
 
 [[Basic Layout and Panel]]
 
-[[Box Layout]]
-
 [[Grid Layout]]
+
+[[Box Layout]]
 
 [[Buttons]]
 
