@@ -49,7 +49,7 @@ I.e. following code will make 2nd cell fill all available height:
     verticalBox.Proportions.Add(new Proportion());
     verticalBox.Proportions.Add(new Proportion
     {
-        Type = Myra.Graphics2D.UI.ProportionType.Fill,
+        Type = ProportionType.Fill,
     });
 
     var textBlock1 = new TextBlock();
