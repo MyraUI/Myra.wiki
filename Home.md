@@ -14,7 +14,7 @@
 
 [[Grid Layout]]
 
-[[HorizontalBox and VerticalBox]]
+[[Box Layout]]
 
 [[Buttons]]
 
