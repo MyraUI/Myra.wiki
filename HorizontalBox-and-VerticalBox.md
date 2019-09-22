@@ -1,3 +1,4 @@
+# Basics
 HorizontalBox/VerticalBox is container that layouts children horizontally/vertically in one line/row.
 I.e. following code layouts 3 widgets:
 ```c#
@@ -33,3 +34,50 @@ It is equivalent to the following MML:
 It would result in following:
 
 [[images/Box1.png]]
+
+# Proportions
+It is possible to specify proportions for Box's cells same way as for [Grid](Grid-Layout#proportion-types).
+I.e. following code will make 2nd cell fill all available height:
+```c#
+    var verticalBox = new VerticalBox
+    {
+        ShowGridLines = true,
+        Spacing = 8
+    };
+
+    verticalBox.Proportions.Add(new Proportion());
+    verticalBox.Proportions.Add(new Proportion
+    {
+        Type = Myra.Graphics2D.UI.ProportionType.Fill,
+    });
+
+    var textBlock1 = new TextBlock();
+    textBlock1.Text = "First Text";
+    verticalBox.Widgets.Add(textBlock1);
+
+    var textButton1 = new TextButton();
+    textButton1.Text = "Second Button";
+    textButton1.VerticalAlignment = Myra.Graphics2D.UI.VerticalAlignment.Center;
+    verticalBox.Widgets.Add(textButton1);
+
+    var checkBox1 = new CheckBox();
+    checkBox1.Text = "Third Checkbox";
+    verticalBox.Widgets.Add(checkBox1);
+```
+It is equivalent to the following MML:
+```xml
+    <Project>
+      <VerticalBox ShowGridLines="True" Spacing="8">
+        <Proportions>
+          <Proportion />
+          <Proportion Type="Fill" />
+        </Proportions>
+        <TextBlock Text="First Text" />
+        <TextButton Text="Second Button" VerticalAlignment="Center" />
+        <CheckBox Text="Third Checkbox" />
+      </VerticalBox>
+    </Project>
+```
+It would result in following:
+
+[[images/Box2.png]]
