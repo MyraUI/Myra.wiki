@@ -18,10 +18,10 @@
 	ColumnSpacing = 8
   };
 
-  grid.ColumnsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-  grid.ColumnsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-  grid.RowsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
-  grid.RowsProportions.Add(new Grid.Proportion(Grid.ProportionType.Auto));
+  grid.ColumnsProportions.Add(new Proportion(ProportionType.Auto));
+  grid.ColumnsProportions.Add(new Proportion(ProportionType.Auto));
+  grid.RowsProportions.Add(new Proportion(ProportionType.Auto));
+  grid.RowsProportions.Add(new Proportion(ProportionType.Auto));
 
   // TextBlock
   var helloWorld = new TextBlock
