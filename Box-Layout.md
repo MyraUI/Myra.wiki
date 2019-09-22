@@ -1,6 +1,6 @@
 # Basics
 HorizontalBox/VerticalBox are containers that layouts children horizontally/vertically in one line/row.
-I.e. following code layouts 3 widgets:
+I.e. following code layouts 3 widgets in one line:
 ```c#
     var horizontalBox = new HorizontalBox
     {
