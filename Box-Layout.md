@@ -38,6 +38,7 @@ Note. There are white lines separating cells, because "ShowGridLines" is set to 
 
 # Proportions
 It is possible to specify proportions for Box's cells same way as for [Grid](Grid-Layout#proportion-types).
+
 I.e. following code will make 2nd cell fill all available height:
 ```c#
     var verticalBox = new VerticalBox
