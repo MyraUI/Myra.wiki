@@ -32,6 +32,12 @@ string data = File.ReadAllText(filePath);
 Project project = Project.LoadFromXml(data);
 ```
 
+Following code saves it:	
+```c#	
+string data = project.Save();	
+File.WriteAllText(filePath, data);	
+```
+
 Following code could be used to obtain reference to the element by id:
 ```c#
 TextBlock label = (TextBlock) project.Root.FindWidgetById("label");
