@@ -28,4 +28,4 @@
 
 [[Utilities]]
 
-[[TextField In MonoGame]]
+[[TextField and MonoGame TextInput]]
