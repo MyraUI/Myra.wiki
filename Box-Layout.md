@@ -70,10 +70,10 @@ It is equivalent to the following [[MML]]:
 ```xml
     <Project>
       <VerticalBox ShowGridLines="True" Spacing="8">
-        <Proportions>
+        <VerticalBox.Proportions>
           <Proportion />
           <Proportion Type="Fill" />
-        </Proportions>
+        </VerticalBox.Proportions>
         <TextBlock Text="First Text" />
         <TextButton Text="Second Button" VerticalAlignment="Center" />
         <CheckBox Text="Third Checkbox" />
@@ -83,3 +83,23 @@ It is equivalent to the following [[MML]]:
 It would result in following:
 
 [[images/Box2.png]]
+
+# Default Proportions
+
+It is possible to set default value for proportions.
+So following MML:
+```xml
+  <HorizontalBox ColumnSpacing="8" RowSpacing="8">
+      <HorizontalBox.DefaultProportion Type="Auto" />
+  </HorizontalBox>
+```
+would be equivalent to:
+```xml
+  <HorizontalBox ColumnSpacing="8" RowSpacing="8">
+      <HorizontalBox.Proportions>
+        <Proportion Type="Auto" />
+        <Proportion Type="Auto" />
+        <Proportion Type="Auto" />
+      </HorizontalBox.Proportions>
+  </HorizontalBox>
+```
