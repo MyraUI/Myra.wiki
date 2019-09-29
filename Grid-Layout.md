@@ -40,14 +40,14 @@ It is equivalent to the [[MML]]:
 ```xml
 <Project>
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
-    <ColumnsProportions>
+    <Grid.ColumnsProportions>
       <Proportion/>
       <Proportion/>
-    </ColumnsProportions>
-    <RowsProportions>
+    </Grid.ColumnsProportions>
+    <Grid.RowsProportions>
       <Proportion/>
       <Proportion/>
-    </RowsProportions>
+    </Grid.RowsProportions>
     <TextButton Text="Button" />
     <TextButton Text="Long Button" GridColumn="1" />
     <TextButton Text="Very Long Button" GridRow="1" GridColumnSpan="2" />
@@ -144,20 +144,20 @@ It is equivalent to [[MML]]:
 ```xml
 <Project>
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
-    <ColumnsProportions>
+    <Grid.ColumnsProportions>
       <!-- First column uses default proportion type(Auto) -->
       <Proportion />
       <!-- Second column width is 200 pixels -->
       <Proportion Type="Pixels" Value="200" />
       <!-- Third column will occupy rest of available space -->
       <Proportion Type="Fill" />
-    </ColumnsProportions>
-    <RowsProportions>
+    </Grid.ColumnsProportions>
+    <Grid.RowsProportions>
       <!-- First row will take 1/3 of available height -->
       <Proportion Type="Part" />
       <!-- Second row will take 2/3 of available height -->
       <Proportion Type="Part" Value="2" />
-    </RowsProportions>
+    </Grid.RowsProportions>
     <TextButton Text="Button" />
     <TextButton Text="Long Button" Width="150" GridColumn="1" />
     <TextButton Text="Very Long Button" Left="-10" Top="-10" HorizontalAlignment="Right" VerticalAlignment="Bottom" GridRow="1" GridColumnSpan="2" />
