@@ -39,7 +39,7 @@ I.e. following code describes simple 2x2 grid with 8 pixels spacing beetween row
 It is equivalent to the [[MML]]:
 ```xml
 <Project>
-  <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8" >
+  <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
     <ColumnsProportions>
       <Proportion/>
       <Proportion/>
@@ -170,3 +170,23 @@ It would result in following:
 [[images/Grid2.png]]
 
 *Note*. We have set Left/Top/HorizontalAlignment/VerticalAlignment in the child widgets, hovewer their behavior is different than in the [Panel](Basic-Layout-and-Panel) container. In Panel those properties applied relative to the whole container, while in the grid it is applied to the widget's cell.
+
+# Default Propotions
+
+It is possible to set default value for both horizontal and vertical proportions.
+So following MML:
+```xml
+  <Grid ColumnSpacing="8" RowSpacing="8">
+      <Grid.DefaultRowProportion Type="Auto" />
+  </Grid>
+```
+would be equivalent to:
+```xml
+  <Grid ColumnSpacing="8" RowSpacing="8">
+      <Grid.RowsProportions>
+        <Proportion Type="Auto" />
+        <Proportion Type="Auto" />
+        <Proportion Type="Auto" />
+      </Grid.RowsProportions>
+  </Grid>
+```
