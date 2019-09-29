@@ -171,7 +171,7 @@ It would result in following:
 
 *Note*. We have set Left/Top/HorizontalAlignment/VerticalAlignment in the child widgets, hovewer their behavior is different than in the [Panel](Basic-Layout-and-Panel) container. In Panel those properties applied relative to the whole container, while in the grid it is applied to the widget's cell.
 
-# Default Propotions
+# Default Proportions
 
 It is possible to set default value for both horizontal and vertical proportions.
 So following MML:
