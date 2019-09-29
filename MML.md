@@ -4,14 +4,14 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 ```xml
 <Project>
   <Grid ColumnSpacing="8" RowSpacing="8" >
-    <ColumnsProportions>
+    <Grid.ColumnsProportions>
       <Proportion/>
       <Proportion/>
-    </ColumnsProportions>
-    <RowsProportions>
+    </Grid.ColumnsProportions>
+    <Grid.RowsProportions>
       <Proportion/>
       <Proportion/>
-    </RowsProportions>
+    </Grid.RowsProportions>
     <TextBlock Id="label" Text="Hello, World!" />
     <ComboBox GridColumn="1" >
       <ListItem Text="Red" Color="#FF0000FF" />
