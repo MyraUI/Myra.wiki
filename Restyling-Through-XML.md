@@ -21,7 +21,47 @@ Following code sets loaded stylesheet as current:
 to **Stylesheet.Current** should be done before the UI is created._
 
 # CustomUIStylesheet Sample
-This section destribes in detail CustomUIStylesheet sample that is included in the Myra binary distribution.
+This section destribes how CustomUIStylesheet sample works.
+
 CustomUIStylesheet stores its assets as ordinary resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
-It's important to notice that it uses one image to store both custom font glyphs and ui images:
-[[https://raw.githubusercontent.com/rds1983/Myra/master/samples/Myra.Samples.CustomUIStylesheet/Resources/ui_stylesheet_atlas.png]]
+
+It's important to notice that it uses one image to store both custom font glyphs and ui images(see ui_stylesheet_atlas.png). That is good solution performance-wise, as UI rendering wouldn't need to switch beetween different textures.
+
+The region containing font glyphs is specified in the TextureRegionAtlas(ui_stylesheet_atlas.xml):
+```xml
+  <TextureRegion Id="commodore-64" Left="1" Top="165" Width="512" Height="64" />
+```
+
+Now actual custom stylesheet loading code should be quite obvious:
+```c#
+    var assembly = typeof(CustomUIStylesheetGame).Assembly;
+
+    // Load image containing font & ui spritesheet
+    Texture2D texture;
+    using (var stream = assembly.OpenResourceStream("Resources.ui_stylesheet_atlas.png"))
+    {
+        texture = Texture2D.FromStream(GraphicsDevice, stream);
+    }
+
+    // Load ui text atlas
+    var textureAtlas = TextureRegionAtlas.FromXml(assembly.ReadResourceAsString("Resources.ui_stylesheet_atlas.xml"), texture);
+
+    // Load ui font(s)
+    var region = textureAtlas["commodore-64"];
+    var fonts = new Dictionary<string, SpriteFont>
+    {
+        ["commodore-64"] = 
+            BMFontLoader.LoadText(
+                assembly.ReadResourceAsString("Resources.commodore-64.fnt"),
+                s => new TextureWithOffset(region.Texture, region.Bounds.Location)
+            )
+    };
+
+    // Load stylesheet
+    var stylesheet = Stylesheet.LoadFromSource(
+        assembly.ReadResourceAsString("Resources.ui_stylesheet.xml"),
+        s => textureAtlas[s],
+        s => fonts[s]);
+
+    Stylesheet.Current = stylesheet;
+```
