@@ -27,7 +27,7 @@ CustomUIStylesheet stores its assets as ordinary resources: https://github.com/r
 
 It's important to notice that it uses one image to store both custom font glyphs and ui images(see ui_stylesheet_atlas.png). That is good solution performance-wise, as UI rendering wouldn't need to switch beetween different textures.
 
-The region containing font glyphs is specified in the TextureRegionAtlas(ui_stylesheet_atlas.xml):
+The region containing font glyphs is specified in the [TextureRegionAtlas](Images#textureregionatlas)(ui_stylesheet_atlas.xml):
 ```xml
   <TextureRegion Id="commodore-64" Left="1" Top="165" Width="512" Height="64" />
 ```
