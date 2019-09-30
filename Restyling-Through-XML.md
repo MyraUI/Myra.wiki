@@ -21,3 +21,7 @@ Following code sets loaded stylesheet as current:
 to **Stylesheet.Current** should be done before the UI is created._
 
 # CustomUIStylesheet Sample
+This section destribes in detail CustomUIStylesheet sample that is included in the Myra binary distribution.
+CustomUIStylesheet stores its assets as ordinary resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
+It's important to notice that it uses one image to store both custom font glyphs and ui images:
+https://raw.githubusercontent.com/rds1983/Myra/master/samples/Myra.Samples.CustomUIStylesheet/Resources/ui_stylesheet_atlas.png
