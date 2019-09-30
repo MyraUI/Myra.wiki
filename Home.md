@@ -28,4 +28,4 @@
 
 [[TextField and MonoGame TextInput]]
 
-[[TextField and Clipboard under Linux]]
+[[TextField and Clipboard on Linux]]
