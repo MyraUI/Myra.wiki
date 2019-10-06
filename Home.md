@@ -26,6 +26,6 @@
 
 [[Restyling Through XML]]
 
-[[TextField and MonoGame TextInput]]
+[[TextBox and MonoGame TextInput]]
 
-[[TextField and Clipboard on Linux]]
+[[TextBox and Clipboard on Linux]]
