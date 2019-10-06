@@ -16,7 +16,7 @@ GridColumnSpan/GridRowSpan|int|1|Span in the grid
 Panel is simple container. Following code demonstrates usage of layout properties with it:
 ```C#
     var panel = new Panel();
-    var positionedText = new TextBlock();
+    var positionedText = new Label();
     positionedText.Text = "Positioned Text";
     positionedText.Left = 50;
     positionedText.Top = 100;
@@ -32,7 +32,7 @@ Panel is simple container. Following code demonstrates usage of layout propertie
     paddedCenteredButton.VerticalAlignment = VerticalAlignment.Center;
     panel.Widgets.Add(paddedCenteredButton);
 
-    var rightBottomText = new TextBlock();
+    var rightBottomText = new Label();
     rightBottomText.Text = "Right Bottom Text";
     rightBottomText.Left = -30;
     rightBottomText.Top = -20;
@@ -51,9 +51,9 @@ It is equivalent to the following [[MML]]:
 ```xml
 <Project>
   <Panel>
-    <TextBlock Text="Positioned Text" Left="50" Top="100" />
+    <Label Text="Positioned Text" Left="50" Top="100" />
     <TextButton Text="Padded Centered Button" PaddingLeft="8" PaddingRight="8" PaddingTop="8" PaddingBottom="8" HorizontalAlignment="Center" VerticalAlignment="Center" />
-    <TextBlock Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
+    <Label Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
     <TextButton Text="Fixed Size Button" Width="110" Height="80" />
   </Panel>
 </Project>
