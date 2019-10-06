@@ -23,7 +23,6 @@
   grid.RowsProportions.Add(new Proportion(ProportionType.Auto));
   grid.RowsProportions.Add(new Proportion(ProportionType.Auto));
 
-  // TextBlock
   var helloWorld = new Label
   {
     Id = "label",
