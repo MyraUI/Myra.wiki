@@ -8,7 +8,7 @@ I.e. following code layouts 3 widgets in one line:
         horizontalStackPanel.Spacing = 8
     };
 
-    var textBlock1 = new TextBlock();
+    var textBlock1 = new Label();
     textBlock1.Text = "First Text";
     horizontalStackPanel.Widgets.Add(textBlock1);
 
@@ -16,7 +16,7 @@ I.e. following code layouts 3 widgets in one line:
     textButton1.Text = "Second Button";
     horizontalStackPanel.Widgets.Add(textButton1);
 
-    var checkStackPanel1 = new CheckStackPanel();
+    var checkStackPanel1 = new CheckBox();
     checkStackPanel1.Text = "Third Checkbox";
 
     horizontalStackPanel.Widgets.Add(checkStackPanel1);
@@ -25,9 +25,9 @@ It is equivalent to the following [[MML]]:
 ```xml
     <Project>
       <HorizontalStackPanel ShowGridLines="True" Spacing="8">
-        <TextBlock Text="First Text" />
+        <Label Text="First Text" />
         <TextButton Text="Second Button" />
-        <CheckStackPanel Text="Third Checkbox" />
+        <CheckBox Text="Third Checkbox" />
       </HorizontalStackPanel>
     </Project>
 ```
@@ -53,7 +53,7 @@ I.e. following code will make 2nd cell fill all available height:
         Type = ProportionType.Fill,
     });
 
-    var textBlock1 = new TextBlock();
+    var textBlock1 = new Label();
     textBlock1.Text = "First Text";
     verticalStackPanel.Widgets.Add(textBlock1);
 
@@ -62,7 +62,7 @@ I.e. following code will make 2nd cell fill all available height:
     textButton1.VerticalAlignment = VerticalAlignment.Center;
     verticalStackPanel.Widgets.Add(textButton1);
 
-    var checkStackPanel1 = new CheckStackPanel();
+    var checkStackPanel1 = new CheckBox();
     checkStackPanel1.Text = "Third Checkbox";
     verticalStackPanel.Widgets.Add(checkStackPanel1);
 ```
@@ -74,9 +74,9 @@ It is equivalent to the following [[MML]]:
           <Proportion />
           <Proportion Type="Fill" />
         </VerticalStackPanel.Proportions>
-        <TextBlock Text="First Text" />
+        <Label Text="First Text" />
         <TextButton Text="Second Button" VerticalAlignment="Center" />
-        <CheckStackPanel Text="Third Checkbox" />
+        <CheckBox Text="Third Checkbox" />
       </VerticalStackPanel>
     </Project>
 ```
