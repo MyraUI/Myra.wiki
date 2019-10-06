@@ -12,7 +12,7 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
       <Proportion/>
       <Proportion/>
     </Grid.RowsProportions>
-    <TextBlock Id="label" Text="Hello, World!" />
+    <Label Id="label" Text="Hello, World!" />
     <ComboBox GridColumn="1" >
       <ListItem Text="Red" Color="#FF0000FF" />
       <ListItem Text="Green" Color="#008000FF" />
