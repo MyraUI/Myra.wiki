@@ -40,5 +40,5 @@ File.WriteAllText(filePath, data);
 
 Following code could be used to obtain reference to the element by id:
 ```c#
-TextBlock label = (TextBlock) project.Root.FindWidgetById("label");
+Label label = (Label) project.Root.FindWidgetById("label");
 ```
