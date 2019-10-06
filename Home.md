@@ -14,11 +14,11 @@
 
 [[Grid Layout]]
 
-[[Box Layout]]
+[[StackPanel Layout]]
 
 [[Buttons]]
 
-[[ScrollPane]]
+[[ScrollViewer]]
 
 [[Windows and Dialogs]]
 
