@@ -1,4 +1,4 @@
-By default Myra translates Keys to chars in the TextField widget, which basically limits accepted chars to ASCII only.
+By default Myra translates Keys to chars in the TextBox widget, which basically limits accepted chars to ASCII only.
 
 Add following code to the Game.LoadContent to make Myra accept any chars by utilizing MonoGame TextInput:
 ```c#
