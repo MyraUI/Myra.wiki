@@ -32,5 +32,7 @@ Or pass it to StyleName property when using [[MML]]:
 ```xml
   <TextButton StyleName="blue" Text="My button"/>
 ```
-
   _**Note**. It's also possible to create a widget without any applied style. If you want to archieve that, then pass null to constructor: `var button = new TextButton(null);`_
+
+# MyraPad Support
+[[images/MyraPadStyleVariants.gif]]
