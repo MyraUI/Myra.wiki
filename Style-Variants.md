@@ -1,4 +1,5 @@
 Every widget can have more than one possible style defined in XML.
+
 I.e. consider following fragment from the [default stylesheet](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml):
 ```XML
   <ButtonStyles>
