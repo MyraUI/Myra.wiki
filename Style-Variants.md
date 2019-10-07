@@ -28,7 +28,7 @@ In order to create button with named style, pass it to constructor. I.e.
     Text = "My button"
   };
 ```
-Or pass to StyleName property when using MML:
+Or pass it to StyleName property when using MML:
 ```xml
   <TextButton StyleName="blue" Text="My button"/>
 ```
