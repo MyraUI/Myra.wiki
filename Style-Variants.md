@@ -32,5 +32,4 @@ Or pass to StyleName property when using MML:
   <TextButton StyleName="blue" Text="My button"/>
 ```
 
-  _**Note**. It's also possible to create a widget without any applied style. If you want to archieve that, then pass null to constructor: `var button = new TextButton(null);`
-to **Stylesheet.Current** should be done before the UI is created._
+  _**Note**. It's also possible to create a widget without any applied style. If you want to archieve that, then pass null to constructor: `var button = new TextButton(null);`_
