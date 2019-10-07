@@ -7,6 +7,7 @@ I.e. consider following fragment from the [default stylesheet](https://github.co
   </ButtonStyles>
 ```
 It defines two button styles: default(without Id) and "blue" style.
+
 In order to create button with default style, simply call its constructor without parameters:
 ```c#
   var button = new TextButton
