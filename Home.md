@@ -22,6 +22,8 @@
 
 [[Windows and Dialogs]]
 
+[[Context Menus]]
+
 [[Restyling Through Code]]
 
 [[Restyling Through XML]]
