@@ -78,9 +78,10 @@ protected override void LoadContent()
 ```
 
 It will show the context menu wherever the click/touch will be made:
+[[images/ContextMenu.png]]
 
 # Desktop.ContextMenuClosing
-By default a context menu is closed when a touch/click is made outside of its bounds or when _desktop.HideContextMenu is called explicitly. Event **Desktop.ContextMenuClosing** allows to override this behavior.
+By default a context menu is closed when a touch/click is made outside of its bounds or when _desktop.HideContextMenu is called explicitly. Event **Desktop.ContextMenuClosing** allows to change this behavior.
 
 I.e. if we take above example, following code will prevent recreation of the context menu if a click/touch is done outside of its bounds:
 ```c#
