@@ -11,3 +11,5 @@ Which is equivalent to the following MML:
 ```
 It would result in following:
 [[images/MultiColoredText.png]]
+
+As seen in the sample, a color could be set either by hex code or by name. Latter way is case insensitive. Static property **ColorStorage.Colors** contains supported colors.
