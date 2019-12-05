@@ -33,3 +33,5 @@
 [[TextBox and MonoGame TextInput]]
 
 [[TextBox and Clipboard on Linux]]
+
+[[Multi Colored Text]]
