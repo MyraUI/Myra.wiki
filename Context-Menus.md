@@ -10,7 +10,7 @@ Following code demonstrates usage of the context menu:
 ```c#
 private void ShowContextMenu()
 {
-    if (_desktop.ContextMenu != null)
+    if (Desktop.ContextMenu != null)
     {
         // Dont show if it's already shown
         return;
@@ -57,7 +57,7 @@ private void ShowContextMenu()
 
     container.Widgets.Add(verticalMenu);
 
-    _desktop.ShowContextMenu(container, _desktop.TouchPosition);
+    Desktop.ShowContextMenu(container, _desktop.TouchPosition);
 }
 
 /// <summary>
@@ -72,8 +72,7 @@ protected override void LoadContent()
     // TODO: use this.Content to load your game content here
     MyraEnvironment.Game = this;
 
-    _desktop = new Desktop();
-    _desktop.TouchDown += (s, a) => ShowContextMenu();
+    Desktop.TouchDown += (s, a) => ShowContextMenu();
 }
 ```
 
@@ -85,7 +84,7 @@ By default a context menu is closed when a touch/click is made outside of its bo
 
 I.e. if we take above example, following code will prevent recreation of the context menu if a click/touch is done outside of its bounds:
 ```c#
-    _desktop.ContextMenuClosing += (s, a) =>
+    Desktop.ContextMenuClosing += (s, a) =>
     {
         if (!_desktop.ContextMenu.Bounds.Contains(_desktop.TouchPosition))
         {
