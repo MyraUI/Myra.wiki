@@ -1,14 +1,10 @@
 1. Create MonoGame/FNA project.
 2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
-3. Add following field in the Game class:
-  ```c#
-  private Desktop _desktop;
-  ```
-4. Add following code to the constructor to make the mouse cursor visible:
+3. Add following code to the constructor to make the mouse cursor visible:
   ```c#
   IsMouseVisible = true;
   ```
-5. Add following code in the LoadContent method, which will create 2x2 grid and populate it with some widgets:
+4. Add following code in the LoadContent method, which will create 2x2 grid and populate it with some widgets:
   ```c# 
   MyraEnvironment.Game = this;
 
@@ -69,14 +65,12 @@
   grid.Widgets.Add(spinButton);
 
   // Add it to the desktop
-  _desktop = new Desktop();
-  _desktop.Widgets.Add(grid);
+  Desktop.Widgets.Add(grid);
   ```
-6. Add following code to the Draw method:
+5. Add following code to the Draw method:
   ```c#
   GraphicsDevice.Clear(Color.Black);
-
-  _desktop.Render();
+  Desktop.Render();
  ```
 
 It would result in following:
