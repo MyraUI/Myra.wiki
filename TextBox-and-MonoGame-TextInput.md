@@ -4,11 +4,11 @@ Add following code to the Game.LoadContent to make Myra accept any chars by util
 ```c#
     // Inform Myra that external text input is available
     // So it stops translating Keys to chars
-    _desktop.HasExternalTextInput = true;
+    Desktop.HasExternalTextInput = true;
 
     // Provide that text input
     Window.TextInput += (s, a) =>
     {
-        _desktop.OnChar(a.Character);
+        Desktop.OnChar(a.Character);
     };
 ```
