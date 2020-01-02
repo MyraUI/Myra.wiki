@@ -30,7 +30,7 @@ Texture2D texture = assetManager.Load<Texture2D>("texture.png");
 ```
 Or this code loads SpriteFont from asset 'myFont.fnt'(BMFont):
 ```c#
-BitmapFont font = assetManager.Load<SpriteFont>("myFont.fnt");
+SpriteFont font = assetManager.Load<SpriteFont>("myFont.fnt");
 ```
 
 Every asset type is associated with it's own AssetLoader. Following AssetLoaders are available out of the box:
