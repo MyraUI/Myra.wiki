@@ -1,5 +1,5 @@
 ### Overview
-Myra has its own system of the asset management that - unlike MonoGame Content Pipeline - loads raw assets.
+Myra has its own system of the asset management which - unlike MonoGame Content Pipeline - loads raw assets.
 
 ### Assets Storage
 First of all you would need to choose way of the assets storage. There are 2 common choices:
