@@ -14,7 +14,7 @@ IAssetResolver's purpose is to open a Stream for the specified assetName(i.e. 't
 If you had chosen first variant of the assets storage(file system) then [FileAssetResolver](https://github.com/rds1983/Myra/blob/master/src/Myra/Assets/FileAssetResolver.cs) should be used.
 And the AssetManager creation code would be(assuming that the asset files are stored in folder 'Assets'):
 ```c#
-AssetManager assetManager = new AssetManager(new FileAssetResolver("Assets"));
+AssetManager assetManager = new AssetManager(new FileAssetResolver(Path.Combine(PathUtils.ExecutingAssemblyDirectory, "Assets")););
 ```
 
 Or if you had chosen second variant(resources) then [ResourceAssetResolver](https://github.com/rds1983/Myra/blob/master/src/Myra/Assets/ResourceAssetResolver.cs) should be used. And AssetManager creation code would look like following:
