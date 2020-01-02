@@ -24,6 +24,8 @@
 
 [[Context Menus]]
 
+[[Asset Management]]
+
 [[Restyling Through Code]]
 
 [[Restyling Through XML]]
