@@ -56,7 +56,7 @@ private void ShowContextMenu()
 
     container.Widgets.Add(verticalMenu);
 
-    Desktop.ShowContextMenu(container, _desktop.TouchPosition);
+    Desktop.ShowContextMenu(container, Desktop.TouchPosition);
 }
 
 /// <summary>
