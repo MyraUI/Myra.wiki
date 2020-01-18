@@ -21,16 +21,19 @@ Any condition begins with this.N =, where N is the value that we will calculate.
 The following external variables are available for use:
 
 **This widget:**
+
 "this.h" or "this.height" - get current widget height.
 "this.w" or "this.width" - get current widget width.
 "this.X" or "this.left" or "this.l" - get current widget left.
 "this.Y" or "this.top" or "this.t" - get current widget top.
 
 **Window variables:**
+
 "W.h" or "W.height" - get window height.
 "W.w" or "W.width" -get window width.
 
 **Parrent variables:**
+
 "&.w" or "&.width" - get parent width.
 "&.h" or "&.height" - get parent height.
 "&.X" or "&.l" or "&.left" - get parent left.
