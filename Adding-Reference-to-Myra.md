@@ -8,6 +8,8 @@ There are two ways of referencing Myra in the project:
     
     c. Copy SolutionDefines.targets from Myra/build/MonoGame(or Myra/build/FNA) to your solution folder.
 
-      * If FNA is used, SolutionDefines.targets needs to be edited and FNAProj variable should be updated to the location of FNA.csproj next to the Myra location.
+      * If FNA is used, SolutionDefines.targets needs to be edited and FNAProj variable should be updated to the location of FNA.csproj.
     
     d. Add Myra/src/Myra/Myra.csproj to the solution.
+
+      * If FNA is used, add deps/XNAssets/src/XNAssets/XNAssets.csproj too
