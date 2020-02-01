@@ -1,5 +1,5 @@
 There are two ways of referencing Myra in the project:
-1. Through nuget: `install-package Myra`(works only for MonoGame)
+1. Through nuget: https://www.nuget.org/packages/myra (works only for MonoGame)
 2. As submodule(works for all supported platforms):
     
     a. `git submodule add https://github.com/rds1983/Myra.git`
