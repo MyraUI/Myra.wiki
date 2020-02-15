@@ -63,3 +63,6 @@ So the loading code is:
       ...
     }
 ```
+
+  _**Note**. The default style is being applied to the widget in the moment of the creation. Therefore all changes 
+to **Stylesheet.Current** should be done before the UI is created._
