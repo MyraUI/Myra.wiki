@@ -1,4 +1,30 @@
 # Overview
+A complete UI stylesheet consists of following essential files: stylesheet file in XML format, texture atlas file in XML format, font(s) in AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
+
+Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
+
+It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch beetween textures.
+
+Now let's go over rest of files:
+[default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file. 
+
+Notice that it explicitly references texture atlas file in following string:
+```xml
+<Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
+```
+
+Similarly it references both fonts:
+```xml
+  <Fonts>
+    <Font Id="default-font" File="default_font.fnt"/>
+    <Font Id="default-font-small" File="default_font_small.fnt"/>
+  </Fonts>
+```
+
+[default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file
+
+
+
 Method `Stylesheet.LoadFromSource` loads a stylesheet. 
 
 It has following signature:
