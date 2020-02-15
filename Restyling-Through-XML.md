@@ -3,14 +3,15 @@ A complete UI stylesheet consists of following essential files: stylesheet file 
 
 Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
 
-It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch beetween textures.
+It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
 
-Now let's go over rest of files:
+Now let's go over rest of files.
+
 [default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file. 
 
 Notice that it explicitly references texture atlas file in following string:
 ```xml
-<Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
+  <Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
 ```
 
 Similarly it references both fonts:
@@ -21,73 +22,44 @@ Similarly it references both fonts:
   </Fonts>
 ```
 
-[default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file
+[default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file. Thorough specs on Myra texture atlases is available here: [[Images]].
 
-
-
-Method `Stylesheet.LoadFromSource` loads a stylesheet. 
-
-It has following signature:
-```c#
-    public static Stylesheet LoadFromSource(string stylesheetXml,
-        Func<string, IRenderable> textureGetter,
-        Func<string, SpriteFont> fontGetter);
+[default_font.fnt](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font.fnt) and [default_font_small.fnt](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font_small.fnt) are fonts.
+Notice how default_font.fnt references the texture region in default_ui_skin_atlas.xml as underlying images:
+```
+  file="default_ui_skin_atlas.xml:default"
 ```
 
-`stylesheetXml` is string, containing stylesheet XML. Following link is example of such XML(default Myra UI stylesheet): https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml
- 
-`textureGetter` and `fontGetter` are methods, returning correspondengly [images](Images) and fonts by their ids.
+Actual stylesheet loading is done through [XNAssets](https://github.com/rds1983/XNAssets).
 
-Following code sets loaded stylesheet as current:
+The loading code is located here: https://github.com/rds1983/Myra/blob/master/src/Myra/DefaultAssets.cs
+
+Since the default stylesheet files are stored as resources the AssetManager creation code is:
 ```c#
-    Stylesheet.Current = stylesheet;
+  private static readonly AssetManager _assetManager = new AssetManager(MyraEnvironment.GraphicsDevice, new ResourceAssetResolver(typeof(DefaultAssets).Assembly, "Resources."));
+```
+And the actual stylesheet loading code:
+```c#
+  _uiStylesheet = _assetManager.Load<Stylesheet>("default_ui_skin.xml");
 ```
 
-  _**Note**. The default style is being applied to the widget in the moment of the creation. Therefore all changes 
-to **Stylesheet.Current** should be done before the UI is created._
+# Myra.Samples.CustomUIStylesheet
+Myra.Samples.CustomUIStylesheet is another example of full Myra stylesheet.
+Again stylesheet files are stored as resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
 
-# CustomUIStylesheet Sample
-This section destribes how CustomUIStylesheet sample works.
-
-CustomUIStylesheet stores its assets as ordinary resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
-
-It's important to notice that it uses one image to store both custom font glyphs and ui images(see ui_stylesheet_atlas.png). That is good solution performance-wise, as UI rendering wouldn't need to switch beetween different textures.
-
-The region containing font glyphs is specified in the [TextureRegionAtlas](Images#textureregionatlas)(see ui_stylesheet_atlas.xml):
-```xml
-  <TextureRegion Id="commodore-64" Left="1" Top="165" Width="512" Height="64" />
-```
-
-Now actual custom stylesheet loading code should be quite obvious:
+So the loading code is:
 ```c#
-    var assembly = typeof(CustomUIStylesheetGame).Assembly;
+  protected override void LoadContent()
+  {
+      base.LoadContent();
 
-    // Load image containing font & ui spritesheet
-    Texture2D texture;
-    using (var stream = assembly.OpenResourceStream("Resources.ui_stylesheet_atlas.png"))
-    {
-        texture = Texture2D.FromStream(GraphicsDevice, stream);
+      MyraEnvironment.Game = this;
+
+      // Create asset manager
+      var assetManager = new AssetManager(GraphicsDevice, new ResourceAssetResolver(typeof(CustomUIStylesheetGame).Assembly, "Resources"));
+
+      // Load stylesheet
+      Stylesheet.Current = assetManager.Load<Stylesheet>("ui_stylesheet.xml");
+      ...
     }
-
-    // Load ui text atlas
-    var textureAtlas = TextureRegionAtlas.FromXml(assembly.ReadResourceAsString("Resources.ui_stylesheet_atlas.xml"), texture);
-
-    // Load ui font(s)
-    var region = textureAtlas["commodore-64"];
-    var fonts = new Dictionary<string, SpriteFont>
-    {
-        ["commodore-64"] = 
-            BMFontLoader.LoadText(
-                assembly.ReadResourceAsString("Resources.commodore-64.fnt"),
-                s => new TextureWithOffset(region.Texture, region.Bounds.Location)
-            )
-    };
-
-    // Load stylesheet
-    var stylesheet = Stylesheet.LoadFromSource(
-        assembly.ReadResourceAsString("Resources.ui_stylesheet.xml"),
-        s => textureAtlas[s],
-        s => fonts[s]);
-
-    Stylesheet.Current = stylesheet;
 ```
