@@ -4,7 +4,7 @@ There are two ways of referencing Myra in the project:
     
     a. Clone this repo.
 
-    b. Add src/Myra/Myra.<platform>.csproj to the solution.
+    b. Add src/Myra/Myra.\<platform\>.csproj to the solution.
 
-      * If FNA is used, then you would need to clone [XNAssets](https://github.com/rds1983/XNAssets) repository too. And overall folder structure is expected to be following:
+      * If FNA is used, then you would need to clone [XNAssets](https://github.com/rds1983/XNAssets) repository too. And overall folder structure is expected to be following: ![](/images/FolderStructure.png)
    
