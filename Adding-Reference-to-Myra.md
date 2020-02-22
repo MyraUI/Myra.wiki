@@ -1,15 +1,10 @@
 There are two ways of referencing Myra in the project:
 1. Through nuget: https://www.nuget.org/packages/myra (works only for MonoGame)
-2. As submodule(works for all supported platforms):
+2. As source code(works for all supported platforms):
     
-    a. `git submodule add https://github.com/rds1983/Myra.git`
+    a. Clone this repo.
 
-    b. `git submodule update --init --recursive`
-    
-    c. Copy SolutionDefines.targets from Myra/build/MonoGame(or Myra/build/FNA) to your solution folder.
+    b. Add src/Myra/Myra.<platform>.csproj to the solution.
 
-      * If FNA is used, SolutionDefines.targets needs to be edited and FNAProj variable should be updated to the location of FNA.csproj.
-    
-    d. Add Myra/src/Myra/Myra.csproj to the solution.
-
-      * If FNA is used, add deps/XNAssets/src/XNAssets/XNAssets.csproj too
+      * If FNA is used, then you would need to clone [XNAssets](https://github.com/rds1983/XNAssets) repository too. And overall folder structure is expected to be following:
+   
