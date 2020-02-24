@@ -46,6 +46,7 @@ Would result in following image:
   }
 ```
 Widgets properties such as Image.Renderable or TextBox.Cursor have IImage type.
+
 Myra provides 2 IImage implementation: TextureRegion and NinePatchRegion.
 
 ### TextureRegion
