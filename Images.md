@@ -19,6 +19,22 @@ I.e. following code sets SolidBrush as widget.Background:
   widget.Background = new SolidBrush("#808000FF"); // SolidBrush from RGBA string
   widget.Background = new SolidBrush("#FFA500"); // SolidBrush from RGB string
 ```
+Also it could be set through [[MML]].
+I.e. following MML:
+```xml
+  <Project>
+    <Panel>
+      <HorizontalStackPanel Spacing="8" >
+        <Panel Width="100" Height="50" Background="#FF0000FF" >
+        </Panel>
+        <Label Text="Label" Background="#0000FF" />
+        <TextButton Text="Push Me" Background="YellowGreen" />
+      </HorizontalStackPanel>
+    </Panel>
+  </Project>
+```
+Would result in following image:
+[[images/Images1.png]]
 
 ### IImage
 [IImage](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IImage.cs) extends IBrush with Size property:
