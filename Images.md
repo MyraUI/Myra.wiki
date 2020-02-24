@@ -1,8 +1,27 @@
 ### Overview
 This entry describes in detail how Myra deals with images.
 
-### IRenderable
-[IRenderable](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IRenderable.cs) represents something with size that can draw itself in the specified rectangle with the specified color. Many widgets properties such as Widget.Background or Image.Renderable have IRenderable type.
+### IBrush
+[IBrush](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IBrush.cs) represents something that can draw itself in the specified rectangle with the specified color:
+```c#
+  public interface IBrush
+  {
+    void Draw(SpriteBatch batch, Rectangle dest, Color color);
+  }
+```
+
+Many widgets properties such as Widget.Background or Menu.SelectionBackground have IBrush type.
+The most simple implementation of IBrush is SolidBrush.
+Thus following code sets SolidBrush as widget.Background:
+```c#
+  widget.Background = new SolidBrush(Color.Red); // SolidBrush from Color
+  widget.Background = new SolidBrush("#808000FF"); // SolidBrush from RGBA string
+  widget.Background = new SolidBrush("#FFA500"); // SolidBrush from RGB string
+```
+
+### IImage
+[IImage](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IImage.cs) extends IBrush with Size property:
+
 
 Myra provides 3 IRenderable implementation: TextureRegion, NinePatchRegion and ColoredRegion.
 
