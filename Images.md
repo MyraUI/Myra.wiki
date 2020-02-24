@@ -20,6 +20,7 @@ I.e. following code sets SolidBrush as widget.Background:
   widget.Background = new SolidBrush("#FFA500"); // SolidBrush from RGB string
 ```
 Also it could be set through [[MML]].
+
 I.e. following MML:
 ```xml
   <Project>
