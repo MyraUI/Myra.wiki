@@ -63,7 +63,7 @@ Also following:
 // If 2nd parameter is omitted, then TextureRegion covers the whole texture
 image.Renderable = new TextureRegion(texture);
 ```
-  _**Note**. It's also possible to use TextureRegion as IBrush. However usually it wont make much sense, since it would result in the TextureRegion streched over the rectangle IBrush is drawn at.
+  _**Note**. It's also possible to use TextureRegion as IBrush. However usually it wont make much sense, since it would result in the TextureRegion streched over the rectangle IBrush is drawn at._
 
 ### NinePatchRegion
 [NinePatchRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. 
@@ -74,7 +74,7 @@ widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50),
                                         new PaddingInfo {Left = 2, Right = 2, 
                                                          Top = 2, Bottom = 2});
 ```
-  _**Note**. Since NinePatchRegion is stretchable, it makes a lot of sense to use it as IBrush. In fact all backgrounds of the Myra widgets are NinePatchRegion.
+  _**Note**. Since NinePatchRegion is stretchable, it makes a lot of sense to use it as IBrush. In fact all backgrounds of the Myra widgets are NinePatchRegion._
 
 ### TextureRegionAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
