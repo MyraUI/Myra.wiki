@@ -12,7 +12,8 @@ This entry describes in detail how Myra deals with images.
 
 Many widgets properties such as Widget.Background or Menu.SelectionBackground have IBrush type.
 The most simple implementation of IBrush is SolidBrush.
-Thus following code sets SolidBrush as widget.Background:
+
+I.e. following code sets SolidBrush as widget.Background:
 ```c#
   widget.Background = new SolidBrush(Color.Red); // SolidBrush from Color
   widget.Background = new SolidBrush("#808000FF"); // SolidBrush from RGBA string
@@ -31,11 +32,14 @@ Widgets properties such as Image.Renderable or TextBox.Cursor have IImage type.
 Myra provides 2 IImage implementation: TextureRegion and NinePatchRegion.
 
 ### TextureRegion
-[TextureRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IImage. Therefore following code will work:
+[TextureRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IImage. 
+
+Therefore following code will work:
 ```c#
 // 'texture' is object of type Texture2D
 image.Renderable = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 ```
+
 Also following:
 ```c#
 // If 2nd parameter is omitted, then TextureRegion covers the whole texture
@@ -44,7 +48,9 @@ image.Renderable = new TextureRegion(texture);
   _**Note**. It's also possible to use TextureRegion as IBrush. However usually it wont make much sense, since it would result in the TextureRegion streched over the rectangle IBrush is drawn at.
 
 ### NinePatchRegion
-[NinePatchRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. It could be used following way:
+[NinePatchRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. 
+
+It could be used following way:
 ```c#
 widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50), 
                                         new PaddingInfo {Left = 2, Right = 2, 
