@@ -21,21 +21,28 @@ Thus following code sets SolidBrush as widget.Background:
 
 ### IImage
 [IImage](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/IImage.cs) extends IBrush with Size property:
-
-
-Myra provides 3 IRenderable implementation: TextureRegion, NinePatchRegion and ColoredRegion.
+```c#
+  public interface IImage: IBrush
+  {
+    Point Size { get; }
+  }
+```
+Widgets properties such as Image.Renderable or TextBox.Cursor have IImage type.
+Myra provides 2 IImage implementation: TextureRegion and NinePatchRegion.
 
 ### TextureRegion
-[TextureRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IRenderable. Therefore following code will work:
+[TextureRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegion.cs) describes rectangle in the texture. TextureRegion implements IImage. Therefore following code will work:
 ```c#
 // 'texture' is object of type Texture2D
-widget.Background = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
+image.Renderable = new TextureRegion(texture, new Rectangle(10, 10, 50, 50));
 ```
 Also following:
 ```c#
 // If 2nd parameter is omitted, then TextureRegion covers the whole texture
 image.Renderable = new TextureRegion(texture);
 ```
+  _**Note**. It's also possible to use TextureRegion as IBrush. However usually it wont make much sense, since it would result in the TextureRegion streched over the rectangle IBrush is drawn at.
+
 ### NinePatchRegion
 [NinePatchRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/NinePatchRegion.cs) represents region with unstrechable border and strechable center. It could be used following way:
 ```c#
@@ -43,20 +50,8 @@ widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50),
                                         new PaddingInfo {Left = 2, Right = 2, 
                                                          Top = 2, Bottom = 2});
 ```
-### ColoredRegion
-[ColoredRegion](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/ColoredRegion.cs) represents TextureRegion and Color. It could be used when one needs to draw single TextureRegion in multiple colors.
-I.e. following code will work:
-```c#
-widget.Background = new ColoredRegion(textureRegion, Color.Blue);
-```
-And following
-```c#
-image.Renderable = new ColoredRegion(ninePatchRegion, Color.Red);
-```
-Myra default assets contain white TextureRegion. It could be used if one needs to make solid renderable filled with specified color. I.e. following code will make widget's background violet:
-```c#
-widget.Background = new ColoredRegion(DefaultAssets.WhiteRegion, Color.Violet);
-```
+  _**Note**. Since NinePatchRegion is stretchable, it makes a lot of sense to use it as IBrush. In fact all backgrounds of the Myra widgets are NinePatchRegion.
+
 ### TextureRegionAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
 
