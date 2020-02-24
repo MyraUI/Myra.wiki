@@ -11,7 +11,7 @@ This entry describes in detail how Myra deals with images.
 ```
 
 Many widgets properties such as Widget.Background or Menu.SelectionBackground have IBrush type.
-The most simple implementation of IBrush is SolidBrush.
+The most simple implementation of IBrush is [SolidBrush](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/Brushes/SolidBrush.cs).
 
 I.e. following code sets SolidBrush as widget.Background:
 ```c#
