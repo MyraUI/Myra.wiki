@@ -71,8 +71,8 @@ image.Renderable = new TextureRegion(texture);
 It could be used following way:
 ```c#
 widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50), 
-                                        new PaddingInfo {Left = 2, Right = 2, 
-                                                         Top = 2, Bottom = 2});
+                                        new Thickness {Left = 2, Right = 2, 
+                                                       Top = 2, Bottom = 2});
 ```
   _**Note**. Since NinePatchRegion is stretchable, it makes a lot of sense to use it as IBrush. In fact all backgrounds of the Myra widgets are NinePatchRegion._
 
