@@ -21,6 +21,9 @@ Similarly it references both fonts:
     <Font Id="default-font-small" File="default_font_small.fnt"/>
   </Fonts>
 ```
+Now if any style references an image, it resolves it through the Texture Atlas. 
+
+If the style references font - through <Fonts>. 
 
 [default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file. Thorough specs on Myra texture atlases is available here: [[Images]].
 
