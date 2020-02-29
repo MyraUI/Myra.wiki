@@ -1,12 +1,12 @@
 All static text widgets(i.e. Label) support multi-colored text through special command '\c{}'.
 I.e.
 ```c#
-  _label.Text = @"This is \c{red}colored \c{#00f0fa}text, \c{white}color could be set either \c{lightGreen}by name or \c{#fa9000}by hex code";
+  _label.Text = @"This is \c[red]colored \c[#00f0fa]ext, \c[white]color could be set either \c[lightGreen]by name or \c[#fa9000]by hex code";
 ```
 Which is equivalent to the following MML:
 ```xml
 <Project>
-  <Label Text="This is \c{red}colored \c{#00f0fa}text, \c{white}color could be set either \c{lightGreen}by name or \c{#fa9000}by hex code" />
+  <Label Text="This is \c[red]colored \c[#00f0fa]ext, \c[white]color could be set either \c[lightGreen]by name or \c[#fa9000]by hex code" />
 </Project>
 ```
 It would result in following:
