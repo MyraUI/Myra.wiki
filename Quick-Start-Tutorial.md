@@ -65,7 +65,7 @@
   grid.Widgets.Add(spinButton);
 
   // Add it to the desktop
-  Desktop.Widgets.Add(grid);
+  Desktop.Root = grid;
   ```
 5. Add following code to the Draw method:
   ```c#
