@@ -33,7 +33,6 @@ Consider following code:
 It would be equivalent to following [[MML]]:
 ```xml
     <Project>
-      <Project.ExportOptions Namespace="Test" Class="Test" OutputPath="D:\Temp" />
       <Panel Background="#ADD8E6FF">
         <Panel Margin="36" BorderThickness="24, 0" Padding="20, 20, 0, 0" Background="#FFA500FF" Border="#008000">
           <Label Text="Some Text" TextColor="#FF0000FF" />
