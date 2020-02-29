@@ -14,16 +14,20 @@ Notice that it explicitly references texture atlas file in following string:
   <Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
 ```
 
-Similarly it references both fonts:
+Now if any style references an image, it resolves it through the Texture Atlas. 
+I.e. 
+````
+  <ButtonStyle Background="button" OverBackground="button-over" PressedBackground="button-down" />
+``` 
+It references 3 images: 'button', 'button-over' and 'button-down'. All of them are present in the texture atlas.
+
+Similarly the stylesheet references and resolves fonts:
 ```xml
   <Fonts>
     <Font Id="default-font" File="default_font.fnt"/>
     <Font Id="default-font-small" File="default_font_small.fnt"/>
   </Fonts>
 ```
-Now if any style references an image, it resolves it through the Texture Atlas. 
-
-If the style references font - through <Fonts>. 
 
 [default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file. Thorough specs on Myra texture atlases is available here: [[Images]].
 
