@@ -2,6 +2,7 @@ Myra uses following box model:
 [[images/MarginBorderPadding1.png]]
 
 Background is being rendered at Content+Padding.
+
 [Thickness](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/Thickness.cs) is structure that sets size of all four sides. It could be initialized either with one parameter(one size for all sides), two parameters(first for Left and Right, second for Top and Bottom) and four parameters(Left, Top, Right, Bottom).
 
 Consider following code:
