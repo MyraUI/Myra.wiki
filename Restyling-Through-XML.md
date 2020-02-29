@@ -14,12 +14,13 @@ Notice that it explicitly references texture atlas file in following string:
   <Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
 ```
 
-Now if any style references an image, it resolves it through the Texture Atlas. 
+Now if any style references an image, it resolves it through the Texture Atlas.
+
 I.e. 
 ```xml
   <ButtonStyle Background="button" OverBackground="button-over" PressedBackground="button-down" />
 ``` 
-It references 3 images: 'button', 'button-over' and 'button-down'. All of them are present in the texture atlas.
+Above string references 3 images: 'button', 'button-over' and 'button-down'. All of them are present in the texture atlas.
 
 Similarly the stylesheet references and resolves fonts:
 ```xml
