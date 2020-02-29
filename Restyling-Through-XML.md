@@ -5,7 +5,7 @@ Default UI stylesheet is example of all those files: https://github.com/rds1983/
 
 It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
 
-Now let's go over rest of files.
+Now let's go over the files.
 
 [default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file. 
 
