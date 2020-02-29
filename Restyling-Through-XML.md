@@ -34,7 +34,7 @@ Similarly the stylesheet references and resolves fonts:
 
 [default_font.fnt](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font.fnt) and [default_font_small.fnt](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font_small.fnt) are fonts.
 
-Notice that default_font.fnt references the texture region in default_ui_skin_atlas.xml as the image with character glyphs:
+Notice that default_font.fnt references the texture region in default_ui_skin_atlas.xml with id 'default' as the image with character glyphs:
 ```
   file="default_ui_skin_atlas.xml:default"
 ```
