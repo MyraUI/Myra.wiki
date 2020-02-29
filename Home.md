@@ -12,6 +12,8 @@
 
 [[Basic Layout and Panel]]
 
+[[Margin, Border, Padding]]
+
 [[Grid Layout]]
 
 [[StackPanel Layout]]
