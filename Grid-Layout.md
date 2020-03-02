@@ -67,7 +67,7 @@ Name|Description
 ----|-----------
 Auto(default)|The column/row is sized automatically based on the widget with the biggest width/height
 Pixels|The column/row has fixed size in pixels specified by the Value property
-Part|The column/row size is calculated by following formula: size=(Value*availableSpace)/totalParts. Where availableSpace is space left after processing Auto and Pixels columns/rows. And totalParts is sum of all columns/rows' Value where Type is Part. totalParts could be explicity set by setting Grid.TotalColProportionPart/Grid.TotalRowProportionPart
+Part|The column/row size is calculated by following formula: size=(Value*availableSpace)/totalParts. Where availableSpace is space left after processing Auto and Pixels columns/rows. And totalParts is sum of all columns/rows' Value where Type is Part.
 Fill|The column/row takes all unused space
 
 The following code demonstrates different proportion types:
