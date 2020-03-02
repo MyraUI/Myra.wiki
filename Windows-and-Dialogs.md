@@ -75,7 +75,7 @@ Following code creates simple "Enter Your Name" dialog:
         }
 
         // "Ok" was clicked or Enter key pressed
-        //
+        // ...
     };
 
     dialog.ShowModal();
@@ -120,8 +120,46 @@ Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with th
         }
 
         // "Ok" or Enter
+        // ...
     };
 ```
 It would result in following:
 [[images/WindowDialogs3.png]]
 
+### ColorPickerDialog
+ColorPickerDialog helps to choose a color.
+
+Following code opens it and sets initial color to Red:
+```c#
+    ColorPickerDialog dialog = new ColorPickerDialog
+    {
+        Color = Color.Red
+    };
+
+    dialog.Closed += (s, a) =>
+    {
+        if (!dialog.Result)
+        {
+            // "Cancel" or Escape
+            return;
+        }
+
+        // "Ok" or Enter
+        // ...
+    };
+
+    dialog.ShowModal();
+```
+It would result in following:
+[[images/WindowDialogs4.png]]
+
+### DebugOptionsWindow
+DebugOptionsWindow helps to turn on and off various Myra debugging options(they also could be set in runtime through MyraEnvironment static class).
+
+Following code creates DebugOptionsWindow:
+```c#
+    DebugOptionsWindow debugOptions = new DebugOptionsWindow();
+    debugOptions.ShowModal();
+```
+It would result in following:
+[[images/WindowDialogs5.png]]
