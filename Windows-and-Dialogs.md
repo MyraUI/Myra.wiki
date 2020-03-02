@@ -174,7 +174,7 @@ It would result in following:
 [[images/WindowsDialogs4.png]]
 
 ### DebugOptionsWindow
-DebugOptionsWindow helps to turn on and off various Myra debugging options(they also could be set in runtime through MyraEnvironment static class).
+DebugOptionsWindow helps to turn on and off various Myra debugging options(they also could be set in the code through MyraEnvironment static class).
 
 Following code creates DebugOptionsWindow:
 ```c#
