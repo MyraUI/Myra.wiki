@@ -32,7 +32,7 @@ It is equivalent to the [[MML]]:
     </Project>
 ```
 And would result in following:
-[[images/WindowDialogs1.png]]
+[[images/WindowsDialogs1.png]]
 
 ### Dialog
 Dialog is enhanced version of Window that also have "Ok" and "Cancel" button. It has Result(bool) property that indicates whether "Ok"(it also fires if Enter key is down) or "Cancel" was clicked.
@@ -96,7 +96,7 @@ It is equivalent to the following [[MML]]:
     </Project>
 ```
 And would result in following:
-[[images/WindowDialogs2.png]]
+[[images/WindowsDialogs2.png]]
 
 ### FileDialog
 FileDialog operates with files. It could work in one of three modes(chosen mode should be passed to the constructor): OpenFile, SaveFile, ChooseFolder.
@@ -124,7 +124,7 @@ Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with th
     };
 ```
 It would result in following:
-[[images/WindowDialogs3.png]]
+[[images/WindowsDialogs3.png]]
 
 ### ColorPickerDialog
 ColorPickerDialog helps to choose a color.
@@ -151,7 +151,7 @@ Following code opens it and sets initial color to Red:
     dialog.ShowModal();
 ```
 It would result in following:
-[[images/WindowDialogs4.png]]
+[[images/WindowsDialogs4.png]]
 
 ### DebugOptionsWindow
 DebugOptionsWindow helps to turn on and off various Myra debugging options(they also could be set in runtime through MyraEnvironment static class).
@@ -162,4 +162,4 @@ Following code creates DebugOptionsWindow:
     debugOptions.ShowModal();
 ```
 It would result in following:
-[[images/WindowDialogs5.png]]
+[[images/WindowsDialogs5.png]]
