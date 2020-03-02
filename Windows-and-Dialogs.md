@@ -97,3 +97,31 @@ It is equivalent to the following [[MML]]:
 ```
 And would result in following:
 [[images/WindowDialogs2.png]]
+
+### FileDialog
+FileDialog operates with files. It could work in one of three modes(chosen mode should be passed to the constructor): OpenFile, SaveFile, ChooseFolder.
+
+FileDialog has Filter(string) property, which value is passed to the [Directory.EnumerateFiles](https://docs.microsoft.com/en-us/dotnet/api/system.io.directory.enumeratefiles?view=netframework-4.8).
+
+Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with the filter set to XML files:
+```c#
+    FileDialog dialog = new FileDialog(FileDialogMode.OpenFile)
+    {
+        Filter = "*.xml",
+        Folder = @"D:\Temp"
+    };
+
+    dialog.Closed += (s, a) =>
+    {
+        if (!dialog.Result)
+        {
+            // "Cancel" or Escape
+            return;
+        }
+
+        // "Ok" or Enter
+    };
+```
+It would result in following:
+[[images/WindowDialogs3.png]]
+
