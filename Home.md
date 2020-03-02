@@ -26,6 +26,8 @@
 
 [[Context Menus]]
 
+[[PropertyGrid]]
+
 [[Asset Management]]
 
 [[Restyling Through Code]]
