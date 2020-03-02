@@ -121,7 +121,7 @@ It could be used following way:
 ### FileDialog
 FileDialog operates with files. It could work in one of three modes(chosen mode should be passed to the constructor): OpenFile, SaveFile, ChooseFolder.
 
-FileDialog has Filter(string) property, which value is passed to the [Directory.EnumerateFiles](https://docs.microsoft.com/en-us/dotnet/api/system.io.directory.enumeratefiles?view=netframework-4.8).
+FileDialog has Filter(string) property, which - if not null/empty - is passed to the [Directory.EnumerateFiles](https://docs.microsoft.com/en-us/dotnet/api/system.io.directory.enumeratefiles?view=netframework-4.8).
 
 Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with the filter set to XML files:
 ```c#
