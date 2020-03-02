@@ -98,6 +98,26 @@ It is equivalent to the following [[MML]]:
 And would result in following:
 [[images/WindowsDialogs2.png]]
 
+Also Dialog contains static method CreateMessageBox that creates dialog with Content set to Label.
+It could be used following way:
+```c#
+    Dialog dialog = Dialog.CreateMessageBox("Quit?", "Would you like to quit?");
+
+    dialog.Closed += (s, a) =>
+    {
+        if (!dialog.Result)
+        {
+            // Escape or "Cancel"
+            return;
+        }
+
+        // Enter or "Ok"
+        Exit();
+    };
+
+    dialog.ShowModal();
+```
+
 ### FileDialog
 FileDialog operates with files. It could work in one of three modes(chosen mode should be passed to the constructor): OpenFile, SaveFile, ChooseFolder.
 
