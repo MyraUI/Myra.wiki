@@ -21,9 +21,9 @@ I.e.
 ```xml
     <TextBoxStyle Background="textfield" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
 ``` 
-This style references 3 images: 'textfield', 'cursor' and selection. All of them are present in the texture atlas.
+This style references 3 images: 'textfield', 'cursor' and 'selection'. All of them are present in the texture atlas.
 
-It is possible to set style properties of [IBrush](Images) type to explicit color values.
+It is possible to set style properties of type [IBrush](Images) to explicit color values.
 
 I.e. see VerticalMenuStyle declaration:
 ```
@@ -31,7 +31,7 @@ I.e. see VerticalMenuStyle declaration:
                        SelectionHoverBackground="button-over" SelectionBackground="button-down"
                        SpecialCharColor="red">
 ```
-VerticalMenuStyle Border Brush is explicitly set to color "#1BA1E2".
+VerticalMenuStyle Border brush is explicitly set to color "#1BA1E2".
 
 In order to find what properties can be set for each style see following code: https://github.com/rds1983/Myra/tree/master/src/Myra/Graphics2D/UI/Styles
 
