@@ -32,7 +32,7 @@ I.e. we could change above xml to following:
 Then TextBox background would become olive.
 
 ## Fonts
-The stylesheet references and resolves fonts:
+This is how stylesheet references and resolves fonts:
 ```xml
   <Fonts>
     <Font Id="default-font" File="default_font.fnt"/>
