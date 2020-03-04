@@ -18,9 +18,17 @@ Now if any style references an image, it resolves it through the Texture Atlas.
 
 I.e. 
 ```xml
-  <ButtonStyle Background="button" OverBackground="button-over" PressedBackground="button-down" />
+    <TextBoxStyle Background="textfield" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
 ``` 
-Above string references 3 images: 'button', 'button-over' and 'button-down'. All of them are present in the texture atlas.
+Above string references 2 images: 'textfield' and 'cursor'. Both of them are present in the texture atlas.
+
+It's also important to notice that it is possible to set style properties of [IBrush](Images] type to explicit color values.
+
+I.e. we could change above xml to following:
+```
+    <TextBoxStyle Background="#808000" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
+```
+Then TextBox background would become olive.
 
 Similarly the stylesheet references and resolves fonts:
 ```xml
