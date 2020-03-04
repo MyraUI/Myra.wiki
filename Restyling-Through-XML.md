@@ -1,4 +1,4 @@
-# Overview
+## Overview
 A complete UI stylesheet consists of following essential files: stylesheet file in XML format, texture atlas file in XML format, font(s) in AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
 
 Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
@@ -7,6 +7,7 @@ It's important to notice that it uses single [underlying image](https://raw.gith
 
 Now let's go over the files.
 
+## default_ui_skin.xml
 [default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file. 
 
 Notice that it explicitly references texture atlas file in following string:
@@ -30,7 +31,8 @@ I.e. we could change above xml to following:
 ```
 Then TextBox background would become olive.
 
-Similarly the stylesheet references and resolves fonts:
+## Fonts
+The stylesheet references and resolves fonts:
 ```xml
   <Fonts>
     <Font Id="default-font" File="default_font.fnt"/>
@@ -47,6 +49,7 @@ Notice that default_font.fnt references the texture region in default_ui_skin_at
   file="default_ui_skin_atlas.xml:default"
 ```
 
+## Loading
 Actual stylesheet loading is done through [XNAssets](https://github.com/rds1983/XNAssets).
 
 The loading code is located here: https://github.com/rds1983/Myra/blob/master/src/Myra/DefaultAssets.cs
@@ -60,7 +63,7 @@ And the actual stylesheet loading code:
   _uiStylesheet = _assetManager.Load<Stylesheet>("default_ui_skin.xml");
 ```
 
-# Myra.Samples.CustomUIStylesheet
+## Myra.Samples.CustomUIStylesheet
 Myra.Samples.CustomUIStylesheet is another example of full Myra stylesheet.
 Again stylesheet files are stored as resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
 
