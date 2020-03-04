@@ -34,6 +34,8 @@
 
 [[Restyling Through XML]]
 
+[[Tutorial: Editing Stylesheet Using MyraPad]]
+
 [[Style Variants]]
 
 [[TextBox and MonoGame TextInput]]
