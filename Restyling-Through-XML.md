@@ -23,7 +23,7 @@ I.e.
 ``` 
 Above string references 2 images: 'textfield' and 'cursor'. Both of them are present in the texture atlas.
 
-It's also important to notice that it is possible to set style properties of [IBrush](Images] type to explicit color values.
+It's also important to notice that it is possible to set style properties of [IBrush](Images) type to explicit color values.
 
 I.e. we could change above xml to following:
 ```
