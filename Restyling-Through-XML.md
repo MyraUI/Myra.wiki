@@ -31,7 +31,7 @@ I.e. see VerticalMenuStyle declaration:
                        SelectionHoverBackground="button-over" SelectionBackground="button-down"
                        SpecialCharColor="red">
 ```
-VerticalMenuStyle Border Brush is explicitly set to color.
+VerticalMenuStyle Border Brush is explicitly set to color "#1BA1E2".
 
 In order to find what properties can be set for each style see following code: https://github.com/rds1983/Myra/tree/master/src/Myra/Graphics2D/UI/Styles
 
