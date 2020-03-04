@@ -21,15 +21,23 @@ I.e.
 ```xml
     <TextBoxStyle Background="textfield" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
 ``` 
-Above string references 2 images: 'textfield' and 'cursor'. Both of them are present in the texture atlas.
+This style references 3 images: 'textfield', 'cursor' and selection. All of them are present in the texture atlas.
 
-It's also important to notice that it is possible to set style properties of [IBrush](Images) type to explicit color values.
+It is possible to set style properties of [IBrush](Images) type to explicit color values.
 
-I.e. we could change above xml to following:
+I.e. see VerticalMenuStyle declaration:
 ```
-    <TextBoxStyle Background="#808000" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
+    <VerticalMenuStyle Background="button" Border="#1BA1E2" BorderThickness="1"
+                       SelectionHoverBackground="button-over" SelectionBackground="button-down"
+                       SpecialCharColor="red">
 ```
-Then TextBox background would become olive.
+VerticalMenuStyle Border Brush is explicitly set to color.
+
+In order to find what properties can be set for each style see following code: https://github.com/rds1983/Myra/tree/master/src/Myra/Graphics2D/UI/Styles
+
+Every widget style corresponds to some style class and loading itself is done through reflection.
+
+I.e. above VerticalMenuStyle is defined in [MenuStyle.cs](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/MenuStyle.cs). MenuStyle inherits [WidgetStyle](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/WidgetStyle.cs). So VerticalMenuStyle has properies of both these classes.
 
 ## Fonts
 This is how stylesheet references and resolves fonts:
