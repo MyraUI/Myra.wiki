@@ -1,4 +1,4 @@
-PropertyGrid uses reflection to browse through the provided object's public fields and properties and place them on the grid.
+PropertyGrid uses reflection to browse through the provided object's public fields and properties and places them on the editing grid.
 
 This process could be controlled by assigning the fields and properties following attributes:
 
