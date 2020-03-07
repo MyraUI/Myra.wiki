@@ -125,3 +125,5 @@ Now if we provide Profile object to the PropertyGrid:
 
 It would result in following:
 [[images/PropertyGrid.png]]
+
+Full sample is available here: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.ObjectEditor
