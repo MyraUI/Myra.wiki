@@ -1,6 +1,7 @@
 PropertyGrid uses reflection to browse through the provided object's public fields and properties and place them on the grid.
 
 This process could be controlled by assigning the fields and properties following attributes:
+
 Attribute|Description
 ---------|-----------
 [Browsable(false)]|Ignores a field/property
