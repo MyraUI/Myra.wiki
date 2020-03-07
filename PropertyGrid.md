@@ -105,7 +105,7 @@ I.e. consider following class definition:
 	}
 ```
 
-Now if we provide Profile object to the PropertyGrid:
+Now if we provide Player object to the PropertyGrid:
 ```c#
 	Player player = new Player();
 	PropertyGrid propertyGrid = new PropertyGrid
