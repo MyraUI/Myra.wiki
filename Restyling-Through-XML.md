@@ -39,6 +39,9 @@ Every widget style corresponds to some style class and loading itself is done th
 
 I.e. above VerticalMenuStyle is defined in [MenuStyle.cs](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/MenuStyle.cs). MenuStyle inherits [WidgetStyle](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/WidgetStyle.cs). So VerticalMenuStyle has properies of both these classes.
 
+## default_ui_skin_atlas.xml
+[default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file. Thorough specs on Myra texture atlases is available here: [[Images]].
+
 ## Fonts
 This is how stylesheet references and resolves fonts:
 ```xml
