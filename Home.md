@@ -34,7 +34,7 @@
 
 [[Restyling Through XML]]
 
-[[Tutorial: Editing Stylesheet Using MyraPad]]
+[[Editing Stylesheet Using MyraPad]]
 
 [[Style Variants]]
 
