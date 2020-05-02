@@ -5,17 +5,15 @@ Default UI stylesheet is example of all those files: https://github.com/rds1983/
 
 It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
 
-Now let's go over the files.
+## Images
+[default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file.
 
-## default_ui_skin.xml
-[default_ui_skin.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xml) is stylesheet file. 
-
-Notice that it explicitly references texture atlas file in following string:
+Notice that it explicitly references [texture atlas](Images#textureregionatlas) in the following string:
 ```xml
   <Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
 ```
 
-Now if any style references an image, it resolves it through the Texture Atlas.
+Now if any style references an image, it is being resolved through the texture atlas.
 
 I.e. 
 ```xml
@@ -39,9 +37,6 @@ Every widget style corresponds to some style class and loading itself is done th
 
 I.e. above VerticalMenuStyle is defined in [MenuStyle.cs](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/MenuStyle.cs). MenuStyle inherits [WidgetStyle](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/UI/Styles/WidgetStyle.cs). So VerticalMenuStyle has properies of both these classes.
 
-## default_ui_skin_atlas.xml
-[default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml) is texture atlas file. Thorough specs on Myra texture atlases is available here: [[Images]].
-
 ## Fonts
 This is how stylesheet references and resolves fonts:
 ```xml
@@ -51,10 +46,12 @@ This is how stylesheet references and resolves fonts:
   </Fonts>
 ```
 
-Remember we talked earlier that fonts and images share one underlying texture. Now notice that default_font.fnt references the texture region in default_ui_skin_atlas.xml with id 'default' as the image with character glyphs:
+Remember we talked earlier that fonts and images share one underlying texture. 
+Now if you view default_font.fnt, you would see how it is put into action: 
 ```
   file="default_ui_skin_atlas.xml:default"
 ```
+So the font references the texture region in default_ui_skin_atlas.xml with id 'default' as the image with character glyphs.
 
 ## Loading
 Actual stylesheet loading is done through [XNAssets](https://github.com/rds1983/XNAssets).
