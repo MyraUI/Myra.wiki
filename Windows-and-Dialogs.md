@@ -142,6 +142,8 @@ Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with th
         // "Ok" or Enter
         // ...
     };
+
+    dialog.ShowModal();
 ```
 It would result in following:
 [[images/WindowsDialogs3.png]]
