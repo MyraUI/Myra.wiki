@@ -112,7 +112,9 @@ It would initialize Myra and create basic 2x2 grid with some widgets.
 7. Edit Assets/Graphics Compositor and MyraRenderer to the Entry points:
 [[images/Stride4.png]]
 
-8. Myra UI should appear on top of the scene:
+8. Run the project.
+
+9. Myra UI should appear on top of the scene:
 [[images/Stride5.png]]
 
 Full Sample Source Code: [MyGame.zip](files/MyGame.zip)
