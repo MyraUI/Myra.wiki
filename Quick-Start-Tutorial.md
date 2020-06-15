@@ -51,7 +51,7 @@
   button.Click += (s, a) =>
   {
 	var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-	messageBox.ShowModal();
+	messageBox.ShowModal(_desktop);
   };
 
   grid.Widgets.Add(button);
