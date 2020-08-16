@@ -5,7 +5,9 @@
   IsMouseVisible = true;
   ```
 4. Add following field to the Game class:
+  ```c#
   private Desktop _desktop;
+  ```
 5. Add following code in the LoadContent method, which will create 2x2 grid and populate it with some widgets:
   ```c# 
   MyraEnvironment.Game = this;
