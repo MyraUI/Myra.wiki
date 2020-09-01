@@ -10,7 +10,7 @@ It's important to notice that it uses single [underlying image](https://raw.gith
 
 Notice that it explicitly references [texture atlas](Images#textureregionatlas) in the following string:
 ```xml
-  <Stylesheet TextureRegionAtlas="default_ui_skin_atlas.xml">
+  <Stylesheet TextureRegionAtlas="default_ui_skin.atlas">
 ```
 
 Now if any style references an image, it is being resolved through the texture atlas.
@@ -42,16 +42,15 @@ This is how stylesheet references and resolves fonts:
 ```xml
   <Fonts>
     <Font Id="default-font" File="default_font.fnt"/>
-    <Font Id="default-font-small" File="default_font_small.fnt"/>
   </Fonts>
 ```
 
 Remember we talked earlier that fonts and images share one underlying texture. 
 Now if you view default_font.fnt, you would see how it is put into action: 
 ```
-  file="default_ui_skin_atlas.xml:default"
+  file="default_ui_skin.atlas:default"
 ```
-So the font references the texture region in default_ui_skin_atlas.xml with id 'default' as the image with character glyphs.
+So the font references the texture region in default_ui_skin.atlas with id 'default' as the image with character glyphs.
 
 ## Loading
 Actual stylesheet loading is done through [XNAssets](https://github.com/rds1983/XNAssets).
