@@ -79,15 +79,9 @@ widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50),
 ### TextureRegionAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
 
-It could be serialized to xml with following look: [default_ui_skin_atlas.xml](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin_atlas.xml)
-
-Following code loads it from xml:
+It could be loaded from [LibGDX atlas format] using following code:
 ```c#
-// 'xml' is string
-TextureRegionAtlas spriteSheet = TextureRegionAtlas.FromXml(xml, UIBitmap);
-```
-
-And following code saves it to xml:
-```c#
-string xml = spriteSheet.ToXml();
+// 'data' is string containing contents of .atlas file
+// 'textures' is dictionary that maps texture file names to actual textures
+TextureRegionAtlas spriteSheet = TextureRegionAtlas.Load(data, name => textures[name]);
 ```
