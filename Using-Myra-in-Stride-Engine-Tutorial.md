@@ -26,6 +26,8 @@ namespace MyGame
 {
     public class MyraRenderer : SceneRendererBase
     {
+        private Desktop _desktop;
+
         // Declared public member fields and properties will show in the game studio
         protected override void InitializeCore()
         {
@@ -90,7 +92,8 @@ namespace MyGame
             grid.Widgets.Add(spinButton);
             
             // Add it to the desktop
-            Desktop.Root = grid;            
+            _desktop = new Desktop();
+            _desktop.Root = grid;            
         }
 
         protected override void DrawCore(RenderContext context, RenderDrawContext drawContext)
@@ -99,7 +102,7 @@ namespace MyGame
             drawContext.CommandList.Clear(GraphicsDevice.Presenter.DepthStencilBuffer, DepthStencilClearOptions.DepthBuffer);
            
             // Render UI
-            Desktop.Render();
+            _desktop.Render();
         }
     }
 }
