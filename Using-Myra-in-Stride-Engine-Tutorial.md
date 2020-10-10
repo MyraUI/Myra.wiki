@@ -3,7 +3,7 @@
 
 2. Open MyGame.csproj in the text editor and add Myra package reference:
 ```
-<PackageReference Include="Myra.Stride" Version="0.9.9.202" />
+<PackageReference Include="Myra.Stride" Version="1.0.2.211" />
 ```
 
 3. Reload project(File->Reload Project) in order for new dependency to show up:
