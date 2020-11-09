@@ -9,6 +9,7 @@ https://youtu.be/6rKZMoExN_Q
 
 # Loading MML with external assets in runtime
 If MML project with external assets is loaded through `Project.LoadFromXml`, then the loading code would need to include AssetManager as parameter.
+
 I.e.
 ```c#
 FileAssetResolver assetResolver = new FileAssetResolver(Path.Combine(PathUtils.ExecutingAssemblyDirectory, "Assets"));
@@ -16,7 +17,7 @@ AssetManager assetManager = new AssetManager(GraphicsDevice, assetResolver);
 string data = File.ReadAllText(filePath);
 Project project = Project.LoadFromXml(data, assetResolver);
 ``
-See https://github.com/rds1983/XNAssets for more information on what is AssetManager and how to create it.
+See https://github.com/rds1983/XNAssets for more information regarding what AssetManager is and how to create it.
 
 # Exporting MML with external assets to C#
 If MML created in the above video will be exported to C#, then it would result in following:
