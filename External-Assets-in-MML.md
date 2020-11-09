@@ -16,7 +16,7 @@ FileAssetResolver assetResolver = new FileAssetResolver(Path.Combine(PathUtils.E
 AssetManager assetManager = new AssetManager(GraphicsDevice, assetResolver);
 string data = File.ReadAllText(filePath);
 Project project = Project.LoadFromXml(data, assetResolver);
-``
+```
 See https://github.com/rds1983/XNAssets for more information regarding what AssetManager is and how to create it.
 
 # Exporting MML with external assets to C#
