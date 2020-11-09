@@ -28,7 +28,7 @@
 
 [[PropertyGrid]]
 
-[[Asset Management]]
+[[External Assets in MML]]
 
 [[Restyling Through Code]]
 
