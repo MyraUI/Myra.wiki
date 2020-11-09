@@ -4,6 +4,7 @@ It is possible to reference external assets (images, fonts, etc) in the MML proj
 # MyraPad
 Following video demonstrates how external assets could be referenced when editing a project in the MyraPad:
 https://youtu.be/6rKZMoExN_Q
+
   **Note**. It is recommended to save the file before referencing external assets. Then assets would be referenced relative to the MML file path. Otherwise assets would have absolute paths.
 
 # Loading MML with external assets in runtime
