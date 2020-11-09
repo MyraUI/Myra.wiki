@@ -24,7 +24,7 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 </Project>
 ```
 
-".xml" is preferred extension for files with MML.
+".xmmp" is preferred extension for files with MML.
 
 Following code loads Project from MML:
 ```c#
