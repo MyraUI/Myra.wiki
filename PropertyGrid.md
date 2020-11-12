@@ -1,3 +1,4 @@
+## Overview
 PropertyGrid uses reflection to browse through the provided object's public fields and properties and places them on the editing grid.
 
 This process could be controlled by assigning the fields and properties following attributes:
@@ -23,6 +24,22 @@ I.e. consider following class definition:
 		public int Maximum
 		{
 			get; set;
+		}
+	}
+
+	public class CollectionItem
+	{
+		public string Text;
+
+		[Category("Layout")]
+		public int X;
+
+		[Category("Layout")]
+		public int Y;
+
+		public override string ToString()
+		{
+			return string.Format("Text={0}, X={1}, Y={2}", Text, X, Y);
 		}
 	}
 
@@ -84,6 +101,9 @@ I.e. consider following class definition:
 		[Browsable(false)]
 		public int Ignored;
 
+		[Category("Data")]
+		public List<CollectionItem> Collection { get; } = new List<CollectionItem>();
+
 		public Player()
 		{
 			Name = "Player";
@@ -101,6 +121,20 @@ I.e. consider following class definition:
 
 			HitPoints.Current = 100;
 			HitPoints.Maximum = 150;
+
+			Collection.Add(new CollectionItem
+			{
+				Text = "Item 1",
+				X = 10,
+				Y = 20
+			});
+
+			Collection.Add(new CollectionItem
+			{
+				Text = "Item 2",
+				X = 30,
+				Y = 40
+			});
 		}
 	}
 ```
@@ -125,4 +159,8 @@ Now if we provide Player object to the PropertyGrid:
 
 It would result in following:
 [[images/PropertyGrid.png]]
+
+## CollectionEditor
+
+
 Full sample is available here: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.ObjectEditor
