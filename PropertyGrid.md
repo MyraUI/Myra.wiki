@@ -9,7 +9,8 @@ Attribute|Description
 [Category(_categoryName_)]|Puts a field/property under the specified category
 [DisplayName(_displayName_)]|Uses provided _displayName_ as name
 
-I.e. consider following class definition:
+## Example
+Consider following definition:
 ```c#
 	public enum State
 	{
