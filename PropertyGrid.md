@@ -165,6 +165,6 @@ It would result in following:
 As you may have noticed, Player.Collection is also present on the PropertyGrid. Now if we click on "Change...", it would show following:
 [[images/PropertyGrid2.png]]
 
-It's important to note that in order for the CollectionEditor to work, the property must implemented System.Collections.IList interface.
+It's important to note that in order for the CollectionEditor to work, the property must implemented System.Collections.Generic.ICollection<T> interface.
 
 Full sample is available here: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.ObjectEditor
