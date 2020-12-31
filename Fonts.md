@@ -2,6 +2,8 @@ Myra uses [FontStashSharp](https://github.com/rds1983/FontStashSharp) for the te
 
 Sample code for setting font:
 ```c#
+byte[] ttfData = File.ReadAllBytes("DroidSans.ttf");
+
 // Ordinary DynamicSpriteFont
 FontSystem ordinaryFontSystem = FontSystemFactory.Create(GraphicsDevice, 1024, 1024);
 ordinaryFontSystem.AddFont(ttfData);
