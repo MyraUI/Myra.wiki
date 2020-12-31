@@ -10,6 +10,8 @@
 
 [[Images]]
 
+[[Fonts]]
+
 [[Basic Layout and Panel]]
 
 [[Margin, Border, Padding]]
