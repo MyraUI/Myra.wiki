@@ -1,5 +1,5 @@
 ## Overview
-A complete UI stylesheet consists of following essential files: stylesheet file in XML format, texture atlas file in XML format, font(s) in AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
+A complete UI stylesheet consists of following essential files: stylesheet file in XML format, texture atlas file in libgdx atlas format, font(s) in TTF or AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
 
 Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
 
