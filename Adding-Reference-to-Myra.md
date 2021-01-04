@@ -6,5 +6,5 @@ There are two ways of referencing Myra in the project:
 
     b. Add src/Myra/Myra.\<platform\>.csproj to the solution.
 
-      * If FNA is used, then you would need to clone [FontStashSharp](https://github.com/rds1983/FontStashSharp) and [XNAssets](https://github.com/rds1983/XNAssets) repositories too. And overall folder structure is expected to be following: [[images/FolderStructure.png]]
+      * If FNA is used, then you would need to clone [FontStashSharp](https://github.com/rds1983/FontStashSharp) too. And overall folder structure is expected to be following: [[images/FolderStructure.png]]
    
