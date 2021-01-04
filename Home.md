@@ -48,4 +48,4 @@
 
 [[Using Myra in Stride Engine Tutorial]]
 
-[[Using Myra.PlatformAgnostic]]
+[[Using platform agnostic version of Myra]]
