@@ -47,3 +47,5 @@
 [[Multi Colored Text]]
 
 [[Using Myra in Stride Engine Tutorial]]
+
+[[Using Myra.PlatformAgnostic]]
