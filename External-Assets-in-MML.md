@@ -17,7 +17,7 @@ AssetManager assetManager = new AssetManager(GraphicsDevice, assetResolver);
 string data = File.ReadAllText(filePath);
 Project project = Project.LoadFromXml(data, assetManager);
 ```
-See https://github.com/rds1983/XNAssets for more information regarding what AssetManager is and how to create it.
+See https://github.com/rds1983/AssetManagementBase for more information regarding what AssetManager is and how to create it.
 
 # Exporting MML with external assets to C#
 If MML created in the above video will be exported to C#, then it would result in following:
