@@ -3,7 +3,7 @@ A complete UI stylesheet consists of following essential files: stylesheet file 
 
 Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
 
-It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
+It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
 
 ## Images
 [default_ui_skin.xmms](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xmms) is stylesheet file.
