@@ -79,7 +79,7 @@ widget.Background = new NinePatchRegion(texture, new Rectangle(10, 10, 50, 50),
 ### TextureRegionAtlas
 [TextureRegionAtlas](https://github.com/rds1983/Myra/blob/master/src/Myra/Graphics2D/TextureAtlases/TextureRegionAtlas.cs) is collection of texture regions(each could be nine patch) accessible by string key.
 
-It could be loaded from [MyraTexturePacker](https://github.com/rds1983/MyraTexturePacker)(.xmat) format using following code:
+It could be loaded from [MyraTexturePacker](https://github.com/rds1983/MyraTexturePacker) format(.xmat) using following code:
 ```c#
 // 'data' is string containing contents of .atlas file
 // 'textures' is dictionary that maps texture file names to actual textures
