@@ -6,7 +6,7 @@ This entry describes in detail how Myra deals with images.
 ```c#
   public interface IBrush
   {
-    void Draw(SpriteBatch batch, Rectangle dest, Color color);
+    void Draw(RenderContext context, Rectangle dest, Color color);
   }
 ```
 
