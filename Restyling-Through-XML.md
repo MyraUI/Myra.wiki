@@ -10,7 +10,7 @@ It's important to notice that it uses single [underlying image](https://raw.gith
 
 Notice that it explicitly references [texture atlas](Images#textureregionatlas) in the following string:
 ```xml
-  <Stylesheet TextureRegionAtlas="default_ui_skin.atlas">
+  <Stylesheet TextureRegionAtlas="default_ui_skin.xmat">
 ```
 
 Now if any style references an image, it is being resolved through the texture atlas.
@@ -46,14 +46,14 @@ This is how stylesheet references and resolves fonts:
 ```
 
 Remember we talked earlier that fonts and images share one underlying texture. 
-Now if you view default_font.fnt, you would see how it is put into action: 
+Now if you view [default_font.fnt]((https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font.fnt)), you would see how it is put into action: 
 ```
-  file="default_ui_skin.atlas:default"
+  file="default_ui_skin.xmat:default"
 ```
-So the font references the texture region in default_ui_skin.atlas with id 'default' as the image with character glyphs.
+So the font references the texture region in default_ui_skin.xmat with id 'default' as the image with character glyphs.
 
 ## Loading
-Actual stylesheet loading is done through [XNAssets](https://github.com/rds1983/XNAssets).
+Actual stylesheet loading is done through [AssetManagementBase](https://github.com/rds1983/AssetManagementBase).
 
 The loading code is located here: https://github.com/rds1983/Myra/blob/master/src/Myra/DefaultAssets.cs
 
