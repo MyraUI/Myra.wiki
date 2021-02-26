@@ -1,5 +1,5 @@
 There are two ways of referencing Myra in the project:
-1. Through nuget: https://www.nuget.org/packages/myra (works only for MonoGame and Stride)
+1. Through nuget: https://www.nuget.org/packages/myra (works only for MonoGame)
 2. As source code(works for all supported platforms):
     
     a. Clone this repo.
