@@ -4,10 +4,10 @@ This tutorial demonstrates how a stylesheet could be edited using the MyraPad.
 ### Tutorial.
 1. Download and unpack file: [stylesheetEdit.zip](Files/stylesheetEdit.zip). 
 
-   It consists from UI in MML(allControls.xml) and linked stylesheet(which is copy of Myra default stylesheet).
-2. Open allControls.xml in the [[MyraPad]]:
+   It consists from UI in MML(allControls.xmmp) and linked stylesheet(which is copy of Myra default stylesheet).
+2. Open allControls.xmmp in the [[MyraPad]]:
 [[images/StylesheetEdit1.png]]
-3. Open stylesheet/default_ui_skin.xml in any text editor.
+3. Open stylesheet/default_ui_skin.xmms in any text editor.
 4. Now let's make button background - lightcoral. 
 
    Find following line:
