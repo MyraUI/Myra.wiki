@@ -20,7 +20,7 @@ I.e. following code creates and show simple window with button inside:
       // Called when window is closed
     };
 
-    window.ShowModal();
+    window.ShowModal(_desktop);
 ```
 It is equivalent to the [[MML]]:
 ```xml
@@ -78,7 +78,7 @@ Following code creates simple "Enter Your Name" dialog:
         // ...
     };
 
-    dialog.ShowModal();
+    dialog.ShowModal(_desktop);
 ```
 It is equivalent to the following [[MML]]:
 ```xml
@@ -115,7 +115,7 @@ It could be used following way:
         Exit();
     };
 
-    dialog.ShowModal();
+    dialog.ShowModal(_desktop);
 ```
 
 ### FileDialog
@@ -143,7 +143,7 @@ Following code opens FileDialog in OpenFile mode in the folder "D:\Temp" with th
         // ...
     };
 
-    dialog.ShowModal();
+    dialog.ShowModal(_desktop);
 ```
 It would result in following:
 [[images/WindowsDialogs3.png]]
@@ -170,7 +170,7 @@ Following code opens it and sets initial color to Red:
         // ...
     };
 
-    dialog.ShowModal();
+    dialog.ShowModal(_desktop);
 ```
 It would result in following:
 [[images/WindowsDialogs4.png]]
@@ -181,7 +181,7 @@ DebugOptionsWindow helps to turn on and off various Myra debugging options(they 
 Following code creates DebugOptionsWindow:
 ```c#
     DebugOptionsWindow debugOptions = new DebugOptionsWindow();
-    debugOptions.ShowModal();
+    debugOptions.ShowModal(_desktop);
 ```
 It would result in following:
 [[images/WindowsDialogs5.png]]
