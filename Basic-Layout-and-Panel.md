@@ -49,7 +49,7 @@ It is equivalent to the following [[MML]]:
   <Panel>
     <Label Text="Positioned Text" Left="50" Top="100" />
     <TextButton Text="Padded Centered Button" HorizontalAlignment="Center" VerticalAlignment="Center" />
-    <Label Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
+    <Label Text="Right Bottom Text" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
     <TextButton Text="Fixed Size Button" Width="110" Height="80" />
   </Panel>
 </Project>
