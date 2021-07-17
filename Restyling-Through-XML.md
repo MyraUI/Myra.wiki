@@ -43,8 +43,9 @@ This is how stylesheet references and resolves fonts:
     <Font Id="default-font" File="Inter-Regular.ttf" Size="20"/>
   </Fonts>
 ```
-`UsedSpace` declares rectangle in the texture atlas that stores all of the UI images. Now the font system will omit that rectangle when rendering the font glyphs.
-It's important to note that `UsedSpace` property is optional. If it is not declared, then the font system will create separate texture atlas to store the font glyphs. Which would result in texture swaps(the renderer would have to switch between the texture containing UI images and the texture containing font glyphs). Hence it is recommended to use `UsedSpace`. See FontStashSharp's [How To Use Existing Texture As Font Glyphs Atlas](https://github.com/rds1983/FontStashSharp/wiki/How-To-Use-Existing-Texture-As-Font-Glyphs-Atlas) for more details.
+`UsedSpace` declares rectangle in the texture atlas that stores all of the UI images. Now the font system will use the texture atlas to store the font glyphs, omitting the that rectangle.
+
+It's important to note that `UsedSpace` property is optional. If it is not declared, then the font system will create separate texture to store the font glyphs. Which would result in texture swaps(the renderer would have to switch between the texture containing UI images and the texture containing font glyphs). Hence it is recommended to use `UsedSpace`. See FontStashSharp's [How To Use Existing Texture As Font Glyphs Atlas](https://github.com/rds1983/FontStashSharp/wiki/How-To-Use-Existing-Texture-As-Font-Glyphs-Atlas) for more details.
 
 ## Loading
 Actual stylesheet loading is done through [AssetManagementBase](https://github.com/rds1983/AssetManagementBase).
@@ -77,10 +78,8 @@ Now if you view [commodore-64.fnt](https://github.com/rds1983/Myra/blob/master/s
 ```
 file="ui_stylesheet.xmat:commodore-64"
 ```
-So the font references the texture region in default_ui_skin.xmat with id 'default' as the image with character glyphs.
 
-
-So the loading code is:
+And the loading code is:
 ```c#
   protected override void LoadContent()
   {
