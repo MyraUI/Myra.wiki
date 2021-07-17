@@ -1,14 +1,12 @@
 ## Overview
-A complete UI stylesheet consists of following essential files: stylesheet file in XML format(.xmms), texture atlas file in [MyraTexturePacker](https://github.com/rds1983/MyraTexturePacker) XML format(.xmat), font(s) in TTF or AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
+A complete UI stylesheet consists of following essential files: stylesheet file in XML format(.xmms), texture atlas file in [MyraTexturePacker](https://github.com/rds1983/MyraTexturePacker) XML format(.xmat), font(s) in TTF/OTF/TTC or AngelCode FNT format, underlying image(s) in BMP, TGA, PNG, JPG, GIF or PSD format.
 
 Default UI stylesheet is example of all those files: https://github.com/rds1983/Myra/tree/master/src/Myra/Resources
 
-It's important to notice that it uses single [underlying image](https://raw.githubusercontent.com/rds1983/Myra/master/src/Myra/Resources/default_ui_skin.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
+Below is the detailed explanation of the [default_ui_skin.xmms](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xmms) contents.
 
 ## Images
-[default_ui_skin.xmms](https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_ui_skin.xmms) is stylesheet file.
-
-Notice that it explicitly references [texture atlas](Images#textureregionatlas) in the following string:
+Notice how the stylesheet explicitly references [texture atlas](Images#textureregionatlas) in the following string:
 ```xml
   <Stylesheet TextureRegionAtlas="default_ui_skin.xmat">
 ```
@@ -20,6 +18,7 @@ I.e.
     <TextBoxStyle Background="textfield" TextColor="white" DisabledTextColor="grey" Font="default-font" Cursor="cursor" Selection="selection" />
 ``` 
 This style references 3 images: 'textfield', 'cursor' and 'selection'. All of them are present in the texture atlas.
+Also it references two colors by their names ('white' and 'grey').
 
 It is possible to set style properties of type [IBrush](Images) to explicit color values.
 
@@ -40,17 +39,12 @@ I.e. above VerticalMenuStyle is defined in [MenuStyle.cs](https://github.com/rds
 ## Fonts
 This is how stylesheet references and resolves fonts:
 ```xml
-  <Fonts>
-    <Font Id="default-font" File="default_font.fnt"/>
+  <Fonts UsedSpace="0, 0, 1024, 160">
+    <Font Id="default-font" File="Inter-Regular.ttf" Size="20"/>
   </Fonts>
 ```
-
-Remember we talked earlier that fonts and images share one underlying texture. 
-Now if you view [default_font.fnt]((https://github.com/rds1983/Myra/blob/master/src/Myra/Resources/default_font.fnt)), you would see how it is put into action: 
-```
-  file="default_ui_skin.xmat:default"
-```
-So the font references the texture region in default_ui_skin.xmat with id 'default' as the image with character glyphs.
+`UsedSpace` declares rectangle in the texture atlas that stores all of the UI images. Now the font system will omit that rectangle when rendering the font glyphs.
+It's important to note that `UsedSpace` property is optional. If it is not declared, then the font system will create separate texture atlas to store the font glyphs. Which would result in texture swaps(the renderer would have to switch between the texture containing UI images and the texture containing font glyphs). Hence it is recommended to use `UsedSpace`. See FontStashSharp's [How To Use Existing Texture As Font Glyphs Atlas](https://github.com/rds1983/FontStashSharp/wiki/How-To-Use-Existing-Texture-As-Font-Glyphs-Atlas) for more details.
 
 ## Loading
 Actual stylesheet loading is done through [AssetManagementBase](https://github.com/rds1983/AssetManagementBase).
@@ -69,6 +63,22 @@ And the actual stylesheet loading code:
 ## Myra.Samples.CustomUIStylesheet
 Myra.Samples.CustomUIStylesheet is another example of full Myra stylesheet.
 Again stylesheet files are stored as resources: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.CustomUIStylesheet/Resources
+
+The major difference with the default stylesheet is that custom stylesheet uses static font in AngelCode .FNT format:
+```xml
+  <Fonts>
+    <Font Id="commodore-64" File="commodore-64.fnt"/>
+  </Fonts>
+```
+
+It's important to notice that it uses single [underlying image](https://github.com/rds1983/Myra/blob/master/samples/Myra.Samples.CustomUIStylesheet/Resources/ui_stylesheet_atlas.png) to store both texture atlas images and font glyphs. It's good solution performance-wise as the renderer doesnt need to switch between textures.
+
+Now if you view [commodore-64.fnt](https://github.com/rds1983/Myra/blob/master/samples/Myra.Samples.CustomUIStylesheet/Resources/commodore-64.fnt), you would see how .fnt references the texture region in default_ui_skin.xmat with id 'default' as the image with character glyphs: 
+```
+file="ui_stylesheet.xmat:commodore-64"
+```
+So the font references the texture region in default_ui_skin.xmat with id 'default' as the image with character glyphs.
+
 
 So the loading code is:
 ```c#
