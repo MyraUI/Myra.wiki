@@ -6,7 +6,7 @@ Name|Type|Default|Description
 Left/Top|int|0|X/Y Addition
 Width/Height|int?|null|Width/Height of the widget, if set to null, then it is automatically calculated
 HorizontalAlignment/VerticalAlignment|enum|Depends on a widget, it's either Stretch or Left/Top|How control is horizontally/vertically aligned in the container
-Margin/Border/Padding|int|0|[[Margin, Border, Padding]]
+Margin/Border/Padding|Thickness||[[Margin, Border, Padding]]
 GridColumn/GridRow|int|0|Position in the grid
 GridColumnSpan/GridRowSpan|int|1|Span in the grid
 
