@@ -6,7 +6,7 @@ Name|Type|Default|Description
 Left/Top|int|0|X/Y Addition
 Width/Height|int?|null|Width/Height of the widget, if set to null, then it is automatically calculated
 HorizontalAlignment/VerticalAlignment|enum|Depends on a widget, it's either Stretch or Left/Top|How control is horizontally/vertically aligned in the container
-PaddingLeft/PaddingTop PaddingBottom/PaddingRight|int|0|Padding
+Margin/Border/Padding|int|0|[[Margin, Border, Padding]]
 GridColumn/GridRow|int|0|Position in the grid
 GridColumnSpan/GridRowSpan|int|1|Span in the grid
 
@@ -24,10 +24,6 @@ Panel is simple container. Following code demonstrates usage of layout propertie
 
     var paddedCenteredButton = new TextButton();
     paddedCenteredButton.Text = "Padded Centered Button";
-    paddedCenteredButton.PaddingLeft = 8;
-    paddedCenteredButton.PaddingRight = 8;
-    paddedCenteredButton.PaddingTop = 8;
-    paddedCenteredButton.PaddingBottom = 8;
     paddedCenteredButton.HorizontalAlignment = HorizontalAlignment.Center;
     paddedCenteredButton.VerticalAlignment = VerticalAlignment.Center;
     panel.Widgets.Add(paddedCenteredButton);
@@ -52,7 +48,7 @@ It is equivalent to the following [[MML]]:
 <Project>
   <Panel>
     <Label Text="Positioned Text" Left="50" Top="100" />
-    <TextButton Text="Padded Centered Button" PaddingLeft="8" PaddingRight="8" PaddingTop="8" PaddingBottom="8" HorizontalAlignment="Center" VerticalAlignment="Center" />
+    <TextButton Text="Padded Centered Button" HorizontalAlignment="Center" VerticalAlignment="Center" />
     <Label Text="Right Bottom Button" Left="-30" Top="-20" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
     <TextButton Text="Fixed Size Button" Width="110" Height="80" />
   </Panel>
