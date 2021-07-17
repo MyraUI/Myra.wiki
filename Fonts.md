@@ -5,17 +5,27 @@ Sample code for setting font:
 byte[] ttfData = File.ReadAllBytes("DroidSans.ttf");
 
 // Ordinary DynamicSpriteFont
-FontSystem ordinaryFontSystem = FontSystemFactory.Create(GraphicsDevice);
+FontSystem ordinaryFontSystem = new FontSystem();
 ordinaryFontSystem.AddFont(ttfData);
 _label1.Font = ordinaryFontSystem.GetFont(32);
 
 // Stroked DynamicSpriteFont
-FontSystem strokedFontSystem = FontSystemFactory.CreateStroked(GraphicsDevice, 1);
+FontSystemSettings strokedSettings = new FontSystemSettings
+{
+    Effect = FontSystemEffect.Stroked,
+    EffectAmount = 1
+};
+FontSystem strokedFontSystem = new FontSystem(strokedSettings);
 strokedFontSystem.AddFont(ttfData);
 _label2.Font = strokedFontSystem.GetFont(24);
 
 // Blurry DynamicSpriteFont
-FontSystem blurryFontSystem = FontSystemFactory.CreateBlurry(GraphicsDevice, 2);
+FontSystemSettings blurrySettings = new FontSystemSettings
+{
+    Effect = FontSystemEffect.Blurry,
+    EffectAmount = 1
+};
+FontSystem blurryFontSystem = new FontSystem(blurrySettings);
 blurryFontSystem.AddFont(ttfData);
 _label3.Font = blurryFontSystem.GetFont(48);
 
