@@ -1,5 +1,9 @@
 1. Create MonoGame/FNA project.
-2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra).
+2. [Reference Myra](https://github.com/rds1983/Myra/wiki/Adding-Reference-to-Myra). Then add the following using statements:
+  ```c#
+  using Myra;
+  using Myra.Graphics2D.UI;
+  ```
 3. Add following code to the constructor to make the mouse cursor visible:
   ```c#
   IsMouseVisible = true;
