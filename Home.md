@@ -16,6 +16,8 @@
 
 [[Margin, Border, Padding]]
 
+[[Widget Transformations]]
+
 [[Grid Layout]]
 
 [[StackPanel Layout]]
