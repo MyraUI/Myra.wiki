@@ -1,4 +1,4 @@
-Every widget has following transformation properties
+Every widget has following transformation properties:
 
 Name|Type|Default|Description
 ----|----|-------|-----------
