@@ -12,6 +12,8 @@
 
 [[Fonts]]
 
+[[Rich Text]]
+
 [[Basic Layout and Panel]]
 
 [[Margin, Border, Padding]]
