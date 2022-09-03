@@ -58,5 +58,4 @@ I.e. if we load following MML:
 It would render following:
 ![image](https://user-images.githubusercontent.com/1057289/188290507-6c4c20d6-e098-4a78-801a-84ae4695a212.png)
 
-  **Note**. Above resources resolving works only in MyraPad.
-
+  **Note**. Above resource resolving rules work in the MyraPad. The property DesignerRtfAssetsPath is ignored in run-time. And thus its developer responsibility to set RichTextDefaults.FontResolver and RichTextDefaults.ImageResolver, if they want to use external resource in the rich text.
