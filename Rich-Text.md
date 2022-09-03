@@ -1,5 +1,6 @@
 All widgets except TextBox do support [FontStashSharp rich text syntax](https://github.com/FontStashSharp/FontStashSharp/wiki/Rich-Text).
-I.e. if we following MML:
+
+I.e. if we take following MML:
 ```xml
 <Project>
   <Panel>
