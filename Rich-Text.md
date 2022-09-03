@@ -25,7 +25,7 @@ It would result in:
 
 ![image](https://user-images.githubusercontent.com/1057289/188290196-56f9fbd4-67ed-436b-9924-6c04a790bbda.png)
 
-If we want to use commands that require external resources('/f' and '/f'), then we would need to set RichTextDefaults.FontResolver and RichTextDefaults.ImageResolver.
+If we want to use commands that require external resources('/f' and '/i'), then we would need to set RichTextDefaults.FontResolver and RichTextDefaults.ImageResolver.
 
 However there are special rules for the rtf resource resolving when using MyraPad. It requires resources to be either available in the same folder as the edited xmmp file. Or the resource folder path must be specified in the attribute DesignerRtfAssetsPath of the root tag Project. The resource folder path could be either absolute or relative to the location of the edited xmmp.
 I.e. if we load following MML in the MyraPad:
