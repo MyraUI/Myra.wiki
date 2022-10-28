@@ -4,8 +4,11 @@ It is available at the nuget: https://www.nuget.org/packages/Myra.PlatformAgnost
 
 In order to use it, it is required to implement interfaces [IMyraPlatform](https://github.com/rds1983/Myra/blob/master/src/Myra/Platform/IMyraPlatform.cs) and [IMyraRenderer](https://github.com/rds1983/Myra/blob/master/src/Myra/Platform/IMyraRenderer.cs). 
 
-Parent interface of IMyraPlatform is [ITexture2DManager](https://github.com/rds1983/FontStashSharp/blob/main/src/FontStashSharp/Interfaces/ITexture2DManager.cs).
+For the latter, among methods DrawSprite and DrawQuad, only one should be implemented. The other could throw NotImplementedException. The property RendererType should return which method is implemented.
 
-There's a sample demonstrating usage of Myra.PlatformAgnostic for the MonoGame: https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.PlatformAgnostic
+Samples that work through DrawSprite:
+https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.PlatformAgnostic
+https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.Silk.NET.TrippyGL
 
-Also there's more complicated sample for the Silk.NET: https://github.com/rds1983/Myra.Silk.NET
+Sample that work through DrawQuad:
+https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.Silk.NET
