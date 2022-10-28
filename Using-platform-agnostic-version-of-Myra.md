@@ -7,10 +7,9 @@ In order to use it, it is required to implement interfaces [IMyraPlatform](https
 For the latter, among methods DrawSprite and DrawQuad, only one should be implemented. The other could throw NotImplementedException. The property RendererType should return which method is implemented.
 
 Samples that work through DrawSprite:
-
 https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.PlatformAgnostic
 https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.Silk.NET.TrippyGL
 
-Sample that work through DrawQuad:
 
+Sample that work through DrawQuad:
 https://github.com/rds1983/Myra/tree/master/samples/Myra.Samples.Silk.NET
