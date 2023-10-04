@@ -16,6 +16,7 @@ using Stride.Graphics;
 using Stride.Engine;
 using Stride.Rendering.Compositing;
 using Stride.Games;
+using Stride.Core;
 using Stride.Core.Mathematics;
 using RenderContext = Stride.Rendering.RenderContext;
 
@@ -24,7 +25,7 @@ using Myra.Graphics2D.UI;
 
 namespace MyGame
 {
-    public class MyraRenderer : SceneRendererBase
+    public class MyraRenderer : SceneRendererBase, IIdentifiable
     {
         private Desktop _desktop;
 
