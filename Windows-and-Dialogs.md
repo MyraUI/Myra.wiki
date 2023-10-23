@@ -47,14 +47,6 @@ Following code creates simple "Enter Your Name" dialog:
     {
         Spacing = 8
     };
-    stackPanel.Proportions.Add(new Proportion
-    {
-        Type = ProportionType.Auto,
-    });
-    stackPanel.Proportions.Add(new Proportion
-    {
-        Type = ProportionType.Fill,
-    });
 
     var label1 = new Label
     {
@@ -63,6 +55,7 @@ Following code creates simple "Enter Your Name" dialog:
     stackPanel.Widgets.Add(label1);
 
     var textBox1 = new TextBox();
+    StackPanel.SetProportionType(textBox1, ProportionType.Fill);
     stackPanel.Widgets.Add(textBox1);
 
     dialog.Content = stackPanel;
@@ -82,18 +75,15 @@ Following code creates simple "Enter Your Name" dialog:
 ```
 It is equivalent to the following [[MML]]:
 ```xml
-    <Project>
-      <Dialog Title="Enter Your Name">
-        <HorizontalStackPanel Spacing="8">
-          <HorizontalStackPanel.Proportions>
-            <Proportion Type="Auto" />
-            <Proportion Type="Fill" />
-          </HorizontalStackPanel.Proportions>
-          <Label Text="Name:" />
-          <TextBox />
-        </HorizontalStackPanel>
-      </Dialog>
-    </Project>
+<Project>
+  <Project.ExportOptions />
+  <Dialog Title="Enter Your Name" Left="387" Top="193">
+    <HorizontalStackPanel Spacing="8">
+      <Label Text="Name:" />
+      <TextBox StackPanel.ProportionType="Fill" />
+    </HorizontalStackPanel>
+  </Dialog>
+</Project>
 ```
 And would result in following:
 [[images/WindowsDialogs2.png]]
