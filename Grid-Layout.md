@@ -1,7 +1,7 @@
 # Basics
 Grid is a container. It partitions the available space into cells and places the child widgets there. The partitioning configuration should be explicity set by creating Proportion objects, setting their properties and adding to either RowsProportions or ColumnsProportions property.
 
-Every child Widget should also explicity specify which cell(s) it would occupy by setting properties GridColumn, GridRow, GridColumnSpan and GridRowSpan.
+Every child Widget should also explicity specify which cell(s) it would occupy by setting attached properties GridColumn, GridRow, GridColumnSpan and GridRowSpan.
 
 I.e. following code describes simple 2x2 grid with 8 pixels spacing beetween rows and columns, and 3 child widgets:
 ```c#
@@ -26,31 +26,32 @@ I.e. following code describes simple 2x2 grid with 8 pixels spacing beetween row
 
     var longButton = new TextButton();
     longButton.Text = "Long Button";
-    longButton.GridColumn = 1;
+    Grid.SetColumn(longButton, 1);
     grid.Widgets.Add(longButton);
 
     var veryLongButton = new TextButton();
     veryLongButton.Text = "Very Long Button";
-    veryLongButton.GridRow = 1;
-    veryLongButton.GridColumnSpan = 2;
+    Grid.SetRow(veryLongButton, 1);
+    Grid.SetColumnSpan(veryLongButton, 2);
     grid.Widgets.Add(veryLongButton);
 ```
 
 It is equivalent to the [[MML]]:
 ```xml
 <Project>
+  <Project.ExportOptions />
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
     <Grid.ColumnsProportions>
-      <Proportion/>
-      <Proportion/>
+      <Proportion Type="Auto" />
+      <Proportion Type="Auto" />
     </Grid.ColumnsProportions>
     <Grid.RowsProportions>
-      <Proportion/>
-      <Proportion/>
+      <Proportion Type="Auto" />
+      <Proportion Type="Auto" />
     </Grid.RowsProportions>
     <TextButton Text="Button" />
-    <TextButton Text="Long Button" GridColumn="1" />
-    <TextButton Text="Very Long Button" GridRow="1" GridColumnSpan="2" />
+    <TextButton Text="Long Button" Grid.Column="1" />
+    <TextButton Text="Very Long Button" Grid.Row="1" Grid.ColumnSpan="2" />
   </Grid>
 </Project>
 ```
@@ -118,7 +119,7 @@ The following code demonstrates different proportion types:
     var longButton = new TextButton();
     longButton.Text = "Long Button";
     longButton.Width = 150;
-    longButton.GridColumn = 1;
+    Grid.SetColumn(longButton, 1);
     grid.Widgets.Add(longButton);
 
     var veryLongButton = new TextButton();
@@ -127,8 +128,8 @@ The following code demonstrates different proportion types:
     veryLongButton.Top = -10;
     veryLongButton.HorizontalAlignment = HorizontalAlignment.Right;
     veryLongButton.VerticalAlignment = VerticalAlignment.Bottom;
-    veryLongButton.GridRow = 1;
-    veryLongButton.GridColumnSpan = 2;
+    Grid.SetRow(veryLongButton, 1);
+    Grid.SetColumnSpan(veryLongButton, 2);
     grid.Widgets.Add(veryLongButton);
 
     var longestButton = new TextButton();
@@ -137,31 +138,29 @@ The following code demonstrates different proportion types:
     longestButton.VerticalAlignment = VerticalAlignment.Center;
     longestButton.GridColumn = 2;
     longestButton.GridRow = 1;
+    Grid.SetColumn(longestButton, 2);
+    Grid.SetRow(longestButton, 1);
     grid.Widgets.Add(longestButton);
 ```
 
 It is equivalent to [[MML]]:
 ```xml
 <Project>
+  <Project.ExportOptions />
   <Grid ShowGridLines="True" ColumnSpacing="8" RowSpacing="8">
     <Grid.ColumnsProportions>
-      <!-- First column uses default proportion type(Auto) -->
-      <Proportion />
-      <!-- Second column width is 200 pixels -->
+      <Proportion Type="Auto" />
       <Proportion Type="Pixels" Value="200" />
-      <!-- Third column will occupy rest of available space -->
       <Proportion Type="Fill" />
     </Grid.ColumnsProportions>
     <Grid.RowsProportions>
-      <!-- First row will take 1/3 of available height -->
       <Proportion Type="Part" />
-      <!-- Second row will take 2/3 of available height -->
       <Proportion Type="Part" Value="2" />
     </Grid.RowsProportions>
     <TextButton Text="Button" />
-    <TextButton Text="Long Button" Width="150" GridColumn="1" />
-    <TextButton Text="Very Long Button" Left="-10" Top="-10" HorizontalAlignment="Right" VerticalAlignment="Bottom" GridRow="1" GridColumnSpan="2" />
-    <TextButton Text="The Longest Button" HorizontalAlignment="Center" VerticalAlignment="Center" GridColumn="2" GridRow="1" />
+    <TextButton Text="Long Button" Width="150" Grid.Column="1" />
+    <TextButton Text="Very Long Button" Left="-10" Top="-10" HorizontalAlignment="Right" VerticalAlignment="Bottom" Grid.Row="1" Grid.ColumnSpan="2" />
+    <TextButton Text="The Longest Button" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="2" Grid.Row="1" />
   </Grid>
 </Project>
 ```
