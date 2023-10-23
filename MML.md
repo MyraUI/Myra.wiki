@@ -3,23 +3,24 @@ MML(Myra Markup Language) is XML based declarative language to describe UI.
 I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
 ```xml
 <Project>
-  <Grid ColumnSpacing="8" RowSpacing="8" >
+  <Project.ExportOptions />
+  <Grid ColumnSpacing="8" RowSpacing="8">
     <Grid.ColumnsProportions>
-      <Proportion/>
-      <Proportion/>
+      <Proportion Type="Auto" />
+      <Proportion Type="Auto" />
     </Grid.ColumnsProportions>
     <Grid.RowsProportions>
-      <Proportion/>
-      <Proportion/>
+      <Proportion Type="Auto" />
+      <Proportion Type="Auto" />
     </Grid.RowsProportions>
-    <Label Id="label" Text="Hello, World!" />
-    <ComboBox GridColumn="1" >
+    <Label Text="Hello, World!" Id="label" />
+    <ComboBox Grid.Column="1">
       <ListItem Text="Red" Color="#FF0000FF" />
       <ListItem Text="Green" Color="#008000FF" />
       <ListItem Text="Blue" Color="#0000FFFF" />
     </ComboBox>
-    <Button Text="Show" GridRow="1" />
-    <SpinButton Nullable="True" Width="100" GridColumn="1" GridRow="1" />
+    <ImageTextButton Text="Show" Grid.Row="1" />
+    <SpinButton Nullable="True" Width="100" Grid.Column="1" Grid.Row="1" />
   </Grid>
 </Project>
 ```
@@ -40,5 +41,5 @@ File.WriteAllText(filePath, data);
 
 Following code could be used to obtain reference to the element by id:
 ```c#
-Label label = (Label) project.Root.FindWidgetById("label");
+Label label = (Label) project.Root.FindChildById("label");
 ```
