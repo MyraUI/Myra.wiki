@@ -35,11 +35,9 @@
   grid.Widgets.Add(helloWorld);
 
   // ComboBox
-  var combo = new ComboBox
-  {
-	GridColumn = 1,
-	GridRow = 0
-  };
+  var combo = new ComboBox();
+  Grid.SetColumn(combo, 1);
+  Grid.SetRow(combo, 0);
 
   combo.Items.Add(new ListItem("Red", Color.Red));
   combo.Items.Add(new ListItem("Green", Color.Green));
@@ -49,10 +47,10 @@
   // Button
   var button = new TextButton
   {
-	GridColumn = 0,
-	GridRow = 1,
 	Text = "Show"
   };
+  Grid.SetColumn(button, 0);
+  Grid.SetRow(button, 1);
 
   button.Click += (s, a) =>
   {
@@ -65,11 +63,12 @@
   // Spin button
   var spinButton = new SpinButton
   {
-	GridColumn = 1,
-	GridRow = 1,
 	Width = 100,
 	Nullable = true
   };
+  Grid.SetColumn(spinButton, 1);
+  Grid.SetRow(spinButton, 1);
+
   grid.Widgets.Add(spinButton);
 
   // Add it to the desktop
