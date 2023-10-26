@@ -119,5 +119,4 @@ It would initialize Myra and create basic 2x2 grid with some widgets.
 9. Myra UI should appear on top of the scene:
 [[images/Stride5.png]]
 
-Full Sample Source Code: [MyGame.zip](files/MyGame.zip)
-
+Full Sample Source Code: [MyGame.zip](https://github.com/rds1983/Myra/files/13176954/MyGame.zip)
