@@ -55,11 +55,8 @@ namespace MyGame
             grid.Widgets.Add(helloWorld);
             
             // ComboBox
-            var combo = new ComboBox
-            {
-              GridColumn = 1,
-              GridRow = 0
-            };
+            var combo = new ComboBox();
+            Grid.SetColumn(combo, 1);
             
             combo.Items.Add(new ListItem("Red", Color.Red));
             combo.Items.Add(new ListItem("Green", Color.Green));
@@ -69,15 +66,14 @@ namespace MyGame
             // Button
             var button = new TextButton
             {
-              GridColumn = 0,
-              GridRow = 1,
               Text = "Show"
             };
+            Grid.SetRow(button, 1);
             
             button.Click += (s, a) =>
             {
               var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-              messageBox.ShowModal();
+              messageBox.ShowModal(_desktop);
             };
             
             grid.Widgets.Add(button);
@@ -85,16 +81,18 @@ namespace MyGame
             // Spin button
             var spinButton = new SpinButton
             {
-              GridColumn = 1,
-              GridRow = 1,
               Width = 100,
               Nullable = true
             };
+            Grid.SetColumn(spinButton, 1);
+            Grid.SetRow(spinButton, 1);
             grid.Widgets.Add(spinButton);
             
             // Add it to the desktop
-            _desktop = new Desktop();
-            _desktop.Root = grid;            
+            _desktop = new Desktop
+            {
+                Root = grid
+            };
         }
 
         protected override void DrawCore(RenderContext context, RenderDrawContext drawContext)
