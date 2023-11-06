@@ -45,9 +45,12 @@
   grid.Widgets.Add(combo);
 
   // Button
-  var button = new TextButton
+  var button = new Button
   {
-	Text = "Show"
+    Content = new Label
+    {
+      Text = "Show"
+    }
   };
   Grid.SetColumn(button, 0);
   Grid.SetRow(button, 1);
