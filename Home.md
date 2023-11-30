@@ -24,7 +24,7 @@
 
 [[StackPanel Layout]]
 
-[[Buttons]]
+[[Simple Widgets]]
 
 [[Windows and Dialogs]]
 
