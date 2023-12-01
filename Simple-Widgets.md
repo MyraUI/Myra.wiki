@@ -79,6 +79,7 @@ label.Text = "Test";
 label.VerticalAlignment = VerticalAlignment.Center;
 
 var horizontalStackPanel = new HorizontalStackPanel();
+horizontalStackPanel.Spacing = 8;
 horizontalStackPanel.HorizontalAlignment = HorizontalAlignment.Center;
 horizontalStackPanel.VerticalAlignment = VerticalAlignment.Center;
 horizontalStackPanel.Widgets.Add(image);
@@ -95,7 +96,7 @@ button.Content = horizontalStackPanel;
 MML:
 ```xml
 <Button Width="100" Height="40" HorizontalAlignment="Center" VerticalAlignment="Center">
-	<HorizontalStackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+	<HorizontalStackPanel Spacing="8" HorizontalAlignment="Center" VerticalAlignment="Center">
 		<Image Renderable="tree1.png" />
 		<Label Text="Test" VerticalAlignment="Center" />
 	</HorizontalStackPanel>
@@ -104,7 +105,7 @@ MML:
 
 Image:
 
-![image](https://github.com/rds1983/Myra/assets/1057289/94b9b286-7b8d-48c5-b359-94e4464997ba)
+![image](https://github.com/rds1983/Myra/assets/1057289/6620bde9-a8f5-4694-942c-2bedc16f8724)
 
 You can create click event by doing this:
 ```c#
