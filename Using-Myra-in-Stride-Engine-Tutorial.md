@@ -1,15 +1,20 @@
-1. Start Stride Game Studio.
+1. Start Stride Game Studio
 
-2. Create new Stride Engine project and save it.
+2. Create new Stride Engine project:
+
 [[images/Stride1.png]]
 
-3. Open the new solution in the Visual Studio.
+3. Close Stride Game Studio, so there won't be conflicts with Visual Studio over the MyGame.csproj
+
+4. Open MyGame in the Visual Studio:
+
 ![image](https://github.com/rds1983/Myra/assets/1057289/600643df-e6eb-4b8a-abe4-f3b424a79161)
 
-4. Add latest Myra.Stride package reference from nuget:
+5. Add latest Myra.Stride package reference to MyGame from nuget:
+
 ![image](https://github.com/rds1983/Myra/assets/1057289/920fdfa1-a958-4a23-bc34-226878f71cd7)
 
-5. Create new code file MyraRenderer.cs in the MyGame's root folder with following contents:
+6. Create new code file MyraRenderer.cs in the MyGame's root folder with following contents:
 ```c#
 using Stride.Rendering;
 using Stride.Graphics;
@@ -113,7 +118,8 @@ It would initialize Myra and create basic 2x2 grid with some widgets.
 
 6. Save the solution(Ctrl+Shift+S).
 
-7. Now return to the Stride Game Studio. Reload the project and make sure the Myra dependency is there:
+7. Now start the Stride Game Studio again and load MyGame. Make sure the Myra dependency is there:
+
 [[images/Stride2.png]]
 
 8. Add new Startup Script and call it MyraStartup:
@@ -176,12 +182,14 @@ namespace MyGame
 It would add the MyraRenderer to the Game's GraphicsCompositor
 
 10. Drag the new script to the MainScene root:
+
 ![image](https://github.com/rds1983/Myra/assets/1057289/0ef69b17-46a9-4b5f-89ef-4b2efaded8b7)
 
 11. Run the project.
 
 12. Myra UI should appear on top of the scene:
+
 [[images/Stride5.png]]
 
 Full Sample Source Code:
-[MyGame.zip](https://github.com/rds1983/Myra/files/13176964/MyGame.zip)
+[MyGame.zip](https://github.com/rds1983/Myra/files/13589609/MyGame.zip)
