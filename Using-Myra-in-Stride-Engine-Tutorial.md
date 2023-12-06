@@ -3,7 +3,7 @@
 
 2. Open MyGame.csproj in the text editor and add Myra package reference:
 ```
-<PackageReference Include="Myra.Stride" Version="1.5.1" />
+<PackageReference Include="Myra.Stride" Version="1.5.3" />
 ```
 
 3. Reload project(File->Reload Project) in order for new dependency to show up:
@@ -64,9 +64,12 @@ namespace MyGame
             grid.Widgets.Add(combo);
             
             // Button
-            var button = new TextButton
+            var button = new Button
             {
-              Text = "Show"
+                Content = new Label
+                {
+                    Text = "Show"
+                }
             };
             Grid.SetRow(button, 1);
             
