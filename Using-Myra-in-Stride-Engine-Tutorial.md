@@ -183,7 +183,7 @@ It would add the MyraRenderer to the Game's GraphicsCompositor
 
 10. Drag the new script to the MainScene root:
 
-![image](https://github.com/rds1983/Myra/assets/1057289/0ef69b17-46a9-4b5f-89ef-4b2efaded8b7)
+![dragMyraStartup](https://github.com/rds1983/Myra/assets/1057289/2e4b0265-a629-45c7-b834-895fb8a02f4b)
 
 11. Run the project.
 
