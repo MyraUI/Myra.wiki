@@ -1,15 +1,15 @@
-1. Create new Stride Engine project.
+1. Start Stride Game Studio.
+
+2. Create new Stride Engine project.
 [[images/Stride1.png]]
 
-2. Open MyGame.csproj in the text editor and add Myra package reference:
-```
-<PackageReference Include="Myra.Stride" Version="1.5.3" />
-```
+3. Open the new solution in the Visual Studio.
+![image](https://github.com/rds1983/Myra/assets/1057289/600643df-e6eb-4b8a-abe4-f3b424a79161)
 
-3. Reload project(File->Reload Project) in order for new dependency to show up:
-[[images/Stride2.png]]
+4. Add latest Myra.Stride package reference from nuget:
+![image](https://github.com/rds1983/Myra/assets/1057289/920fdfa1-a958-4a23-bc34-226878f71cd7)
 
-4. Create new code file MyraRenderer.cs with following contents:
+5. Create new code file MyraRenderer.cs in the MyGame's root folder with following contents:
 ```c#
 using Stride.Rendering;
 using Stride.Graphics;
@@ -111,15 +111,75 @@ namespace MyGame
 ```
 It would initialize Myra and create basic 2x2 grid with some widgets.
 
-6. Place MyraRenderer.cs in the same folder that contains MyGame.csproj. MyraRenderer.cs should appear in the Code:
-[[images/Stride3.png]]
+6. Save the solution(Ctrl+Shift+S).
 
-7. Edit Assets/Graphics Compositor and MyraRenderer to the Entry points:
-[[images/Stride4.png]]
+7. Now return to the Stride Game Studio. Reload the project and make sure the Myra dependency is there:
+[[images/Stride2.png]]
 
-8. Run the project.
+8. Add new Startup Script and call it MyraStartup:
+![image](https://github.com/rds1983/Myra/assets/1057289/13c3f693-c010-47ed-b92a-0b34f29f6194)
 
-9. Myra UI should appear on top of the scene:
+9. Paste following code to the new script:
+```c#
+using Stride.Engine;
+using Stride.Rendering.Compositing;
+using Stride.Games;
+
+namespace MyGame
+{
+	public class MyraStartup : StartupScript
+	{
+		/// <summary>
+		/// This method code had been borrowed from here: https://github.com/stride3d/stride-community-toolkit
+		/// Adds a new scene renderer to the given GraphicsCompositor's game. If the game is already a collection of scene renderers,
+		/// the new scene renderer is added to that collection. Otherwise, a new scene renderer collection is created to house both
+		/// the existing game and the new scene renderer.
+		/// </summary>
+		/// <param name="graphicsCompositor">The GraphicsCompositor to which the scene renderer will be added.</param>
+		/// <param name="sceneRenderer">The new <see cref="SceneRendererBase"/> instance that will be added to the GraphicsCompositor's game.</param>
+		/// <remarks>
+		/// This method will either add the scene renderer to an existing SceneRendererCollection or create a new one to house both
+		/// the existing game and the new scene renderer. In either case, the GraphicsCompositor's game will end up with the new scene renderer added.
+		/// </remarks>
+		/// <returns>Returns the modified GraphicsCompositor instance, allowing for method chaining.</returns>
+		private static GraphicsCompositor AddSceneRenderer(GraphicsCompositor graphicsCompositor, SceneRendererBase sceneRenderer)
+		{
+			if (graphicsCompositor.Game is SceneRendererCollection sceneRendererCollection)
+			{
+				sceneRendererCollection.Children.Add(sceneRenderer);
+			}
+			else
+			{
+				var newSceneRendererCollection = new SceneRendererCollection();
+
+				newSceneRendererCollection.Children.Add(graphicsCompositor.Game);
+				newSceneRendererCollection.Children.Add(sceneRenderer);
+
+				graphicsCompositor.Game = newSceneRendererCollection;
+			}
+
+			return graphicsCompositor;
+		}
+
+		public override void Start()
+		{
+			// Initialization of the script.
+			var game = (Game)Services.GetService<IGame>();
+
+			AddSceneRenderer(game.SceneSystem.GraphicsCompositor, new MyraRenderer());
+		}
+	}
+}
+
+```
+It would add the MyraRenderer to the Game's GraphicsCompositor
+
+10. Drag the new script to the MainScene root:
+![image](https://github.com/rds1983/Myra/assets/1057289/0ef69b17-46a9-4b5f-89ef-4b2efaded8b7)
+
+11. Run the project.
+
+12. Myra UI should appear on top of the scene:
 [[images/Stride5.png]]
 
 Full Sample Source Code:
