@@ -1,6 +1,6 @@
 1. Start Stride Game Studio.
 
-2. Create new Stride Engine project.
+2. Create new Stride Engine project and save it.
 [[images/Stride1.png]]
 
 3. Open the new solution in the Visual Studio.
