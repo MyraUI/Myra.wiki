@@ -117,6 +117,7 @@ It would initialize Myra and create basic 2x2 grid with some widgets.
 [[images/Stride2.png]]
 
 8. Add new Startup Script and call it MyraStartup:
+
 ![image](https://github.com/rds1983/Myra/assets/1057289/13c3f693-c010-47ed-b92a-0b34f29f6194)
 
 9. Paste following code to the new script:
