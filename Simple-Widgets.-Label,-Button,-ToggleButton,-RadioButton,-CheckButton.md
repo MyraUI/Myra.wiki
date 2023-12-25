@@ -107,12 +107,25 @@ Image:
 
 ![image](https://github.com/rds1983/Myra/assets/1057289/6620bde9-a8f5-4694-942c-2bedc16f8724)
 
-You can create click event by doing this:
-```c#
-// Button event
-button.TouchDown += (s, a) =>
-{
-  var messageBox = Dialog.CreateMessageBox("Message", "Some message!");
-  messageBox.ShowModal(_desktop);
-};
-```
+Button has property IsPressed that determines whether it is pressed.
+
+Button has following events related to mouse clicks and touches:
+Name|Description
+----|-----------
+TouchDown|Occurs when the mouse click or touch hits the button
+TouchUp|Occurs when the mouse click or touch releases the button
+Click|Occurs if mouse or touch first hit and then releases the button
+IsPressedChanged|Occurs when IsPressed changes its value
+
+## ToggleButton
+ToggleButton has similar API as Button, but different behavior.
+If it is touched/mouse clicked, then it becomes pressed. And another touch/mouse click is required to return the unpressed state.
+
+## CheckButton
+CheckButton has similar API and behavior as ToggleButton, but different appearance.
+
+It has check image rendered next to the content. It's possible to control the position(to the left/to the right) of the check image and the spacing, through the properties CheckPosition and CheckContentSpacing.
+
+## RadioButton
+RadioButton also has the check image, however its behavior is different.
+Only one radio button can be pressed within one container.
