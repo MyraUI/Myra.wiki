@@ -24,7 +24,7 @@
 
 [[StackPanel Layout]]
 
-[[Simple Widgets]]
+[[Simple Widgets. Label, Button, ToggleButton, RadioButton, CheckButton]]
 
 [[Windows and Dialogs]]
 
