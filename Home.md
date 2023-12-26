@@ -26,6 +26,8 @@
 
 [[Simple Widgets. Label, Button, ToggleButton, RadioButton, CheckButton]]
 
+[[Simple Widgets. Part 2. Image, Separator, TextBox]]
+
 [[Windows and Dialogs]]
 
 [[Context Menus]]
