@@ -112,10 +112,10 @@ Button has property IsPressed that determines whether it is pressed.
 Button has following events related to mouse clicks and touches:
 Name|Description
 ----|-----------
-TouchDown|Occurs when the mouse click or touch hits the button
-TouchUp|Occurs when the mouse click or touch releases the button
-Click|Occurs if mouse or touch first hit and then releases the button
-IsPressedChanged|Occurs when IsPressed changes its value
+TouchDown|Fired when the mouse or touch is down over the button
+TouchUp|Fired when the mouse or touch is released over the button
+Click|Fired when the mouse or touch is down and then released over the button
+IsPressedChanged|Fired when IsPressed changes its value
 
 ## ToggleButton
 ToggleButton has similar API as Button, but different behavior.
