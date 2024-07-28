@@ -19,7 +19,7 @@ I.e. following MML is equivalent to the UI from [[Quick Start Tutorial]]:
       <ListItem Text="Green" Color="#008000FF" />
       <ListItem Text="Blue" Color="#0000FFFF" />
     </ComboBox>
-    <ImageTextButton Text="Show" Grid.Row="1" />
+    <Button Grid.Row="1"><Label Text="Show"/></Button>
     <SpinButton Nullable="True" Width="100" Grid.Column="1" Grid.Row="1" />
   </Grid>
 </Project>
