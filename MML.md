@@ -39,7 +39,7 @@ string data = project.Save();
 File.WriteAllText(filePath, data);	
 ```
 
-Following code could be used to obtain reference to the element by id:
+Following code is used to obtain reference to the element by id (used to attach event handlers):
 ```c#
 Label label = (Label) project.Root.FindChildById("label");
 ```
