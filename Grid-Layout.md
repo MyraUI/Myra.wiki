@@ -59,7 +59,7 @@ It would result in following:
 
 [[images/Grid1.png]]
 
-*Note.* There are white lines separating cells, because "ShowGridLines" is set to "True". It's useful property to debug the grid behavior.
+*Note.* There are white lines separating the cells because "ShowGridLines" is set to "True". It's a useful property to debug the grid behavior.
 
 # Proportion Types
 Proportion class contains two properties: Type(enum) and Value(float). The Type could have following values:
