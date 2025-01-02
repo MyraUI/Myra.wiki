@@ -4,7 +4,7 @@
   using Myra;
   using Myra.Graphics2D.UI;
   ```
-3. Add following code to the constructor to make the mouse cursor visible:
+3. Add following code to the `Game1` constructor to make the mouse cursor visible:
   ```c#
   IsMouseVisible = true;
   ```
